@@ -306,7 +306,10 @@ test('passive tone control preserves the rheostat wiper and isolates the unused 
  assert.match(exported.files['BOM.csv'],/3296W-1-103LF/);
  assert.match(exported.files['BOM.csv'],/B32529C1104K189/);
  assert.match(exported.files['board-F_Cu.gbr'],/M02\*/);
- assert.match(exported.files['board-PTH.drl'],/T01/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
  const analysis=runProjectAnalysis(project);
  assert.equal(analysis.state,'complete');
  assert.equal(analysis.scopeRecording.preferredNet,'OUTPUT');
