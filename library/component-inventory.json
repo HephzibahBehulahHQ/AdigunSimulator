@@ -836677,7 +836677,38 @@
       "package": "Single-row through-hole header, 5 positions, 2.54 mm pitch",
       "category": "Connectors and interconnects",
       "function": "Tin-plated square-post header",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Pin 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Pin 2",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Pin 3",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "Pin 4",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "Pin 5",
+          "electricalType": "passive",
+          "pad": "5"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -836690,7 +836721,9 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
-        "https://www.samtec.com/products/tsw-105-07-t-s"
+        "https://www.samtec.com/products/tsw-105-07-t-s",
+        "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -836699,16 +836732,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836717,14 +836745,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836741,7 +836764,44 @@
       "package": "Single-row through-hole header, 6 positions, 2.54 mm pitch",
       "category": "Connectors and interconnects",
       "function": "Tin-plated square-post header",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Pin 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Pin 2",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Pin 3",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "Pin 4",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "Pin 5",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "Pin 6",
+          "electricalType": "passive",
+          "pad": "6"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -836754,7 +836814,9 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
-        "https://www.samtec.com/products/tsw-106-07-t-s"
+        "https://www.samtec.com/products/tsw-106-07-t-s",
+        "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -836763,16 +836825,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836781,14 +836838,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836805,7 +836857,56 @@
       "package": "Single-row through-hole header, 8 positions, 2.54 mm pitch",
       "category": "Connectors and interconnects",
       "function": "Tin-plated square-post header",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Pin 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Pin 2",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Pin 3",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "Pin 4",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "Pin 5",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "Pin 6",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "Pin 7",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Pin 8",
+          "electricalType": "passive",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -836818,7 +836919,9 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
-        "https://www.samtec.com/products/tsw-108-07-t-s"
+        "https://www.samtec.com/products/tsw-108-07-t-s",
+        "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -836827,16 +836930,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836845,14 +836943,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836869,7 +836962,68 @@
       "package": "Single-row through-hole header, 10 positions, 2.54 mm pitch",
       "category": "Connectors and interconnects",
       "function": "Tin-plated square-post header",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Pin 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Pin 2",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Pin 3",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "Pin 4",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "Pin 5",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "Pin 6",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "Pin 7",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Pin 8",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "Pin 9",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "Pin 10",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -836882,7 +837036,9 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
-        "https://www.samtec.com/products/tsw-110-07-t-s"
+        "https://www.samtec.com/products/tsw-110-07-t-s",
+        "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -836891,16 +837047,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -836909,14 +837060,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
-          "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"

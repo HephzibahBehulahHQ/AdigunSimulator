@@ -343407,6 +343407,14 @@
         {
           "url": "https://www.samtec.com/products/tsw-105-07-t-s",
           "kind": "exact-manufacturer-product-and-drawings"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+          "kind": "manufacturer-recommended-pcb-hole-layout"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf",
+          "kind": "manufacturer-series-catalogue"
         }
       ],
       "packageEvidence": {
@@ -343417,7 +343425,41 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "No contact resistance or parasitic model attached."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Pin 1",
+        "2": "Pin 2",
+        "3": "Pin 3",
+        "4": "Pin 4",
+        "5": "Pin 5"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
     },
     {
       "id": "samtec.tsw-106-07-t-s",
@@ -343437,6 +343479,14 @@
         {
           "url": "https://www.samtec.com/products/tsw-106-07-t-s",
           "kind": "exact-manufacturer-product-and-drawings"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+          "kind": "manufacturer-recommended-pcb-hole-layout"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf",
+          "kind": "manufacturer-series-catalogue"
         }
       ],
       "packageEvidence": {
@@ -343447,7 +343497,44 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "No contact resistance or parasitic model attached."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Pin 1",
+        "2": "Pin 2",
+        "3": "Pin 3",
+        "4": "Pin 4",
+        "5": "Pin 5",
+        "6": "Pin 6"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6"
+      },
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
     },
     {
       "id": "samtec.tsw-108-07-t-s",
@@ -343467,6 +343554,14 @@
         {
           "url": "https://www.samtec.com/products/tsw-108-07-t-s",
           "kind": "exact-manufacturer-product-and-drawings"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+          "kind": "manufacturer-recommended-pcb-hole-layout"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf",
+          "kind": "manufacturer-series-catalogue"
         }
       ],
       "packageEvidence": {
@@ -343477,7 +343572,50 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "No contact resistance or parasitic model attached."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Pin 1",
+        "2": "Pin 2",
+        "3": "Pin 3",
+        "4": "Pin 4",
+        "5": "Pin 5",
+        "6": "Pin 6",
+        "7": "Pin 7",
+        "8": "Pin 8"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      },
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
     },
     {
       "id": "samtec.tsw-110-07-t-s",
@@ -343497,6 +343635,14 @@
         {
           "url": "https://www.samtec.com/products/tsw-110-07-t-s",
           "kind": "exact-manufacturer-product-and-drawings"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+          "kind": "manufacturer-recommended-pcb-hole-layout"
+        },
+        {
+          "url": "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf",
+          "kind": "manufacturer-series-catalogue"
         }
       ],
       "packageEvidence": {
@@ -343507,7 +343653,56 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "No contact resistance or parasitic model attached."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Pin 1",
+        "2": "Pin 2",
+        "3": "Pin 3",
+        "4": "Pin 4",
+        "5": "Pin 5",
+        "6": "Pin 6",
+        "7": "Pin 7",
+        "8": "Pin 8",
+        "9": "Pin 9",
+        "10": "Pin 10"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
     }
   ],
   "lastUpdated": "2026-11-13"
