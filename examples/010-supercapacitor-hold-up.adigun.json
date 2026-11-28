@@ -207,8 +207,8 @@
       { "instanceId": "load-1", "reference": "RLOAD", "footprint": "Vishay_MRS25000C1000FCT00_Axial_P10.00mm", "technology": "through-hole", "manufacturer": "Vishay", "manufacturerPartNumber": "MRS25000C1000FCT00", "sourceUrl": "https://www.vishay.com/docs/28724/mrs16m25.pdf" }
     ],
     "pads": [
-      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "SUPPLY", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
-      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "SUPPLY", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
       { "instanceId": "diode-1", "reference": "D1", "pin": "A", "number": "1", "bridgeEndpoint": "diode-1:A", "netId": "SUPPLY", "xMm": 15, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
       { "instanceId": "diode-1", "reference": "D1", "pin": "K", "number": "2", "bridgeEndpoint": "diode-1:K", "netId": "CAP_LOAD", "xMm": 25, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
       { "instanceId": "cap-1", "reference": "C1", "pin": "+", "number": "1", "bridgeEndpoint": "cap-1:+", "netId": "CAP_LOAD", "xMm": 42.4, "yMm": 8, "technology": "through-hole", "diameterMm": 2.5, "drillMm": 1.5 },
