@@ -160,6 +160,18 @@ test('PWM LED dimmer carries a source-backed physical PCB map without changing i
  assert.deepEqual(project.pcbFabrication.nonPhysicalItems.map(item=>item.reference),['PWM1','GND']);
  assert.equal(validatePcbFabrication(project).status,'passed');
  assert.equal(runProjectAnalysis(project).result.kind,'pwm-led-average');
+ for(const view of ['schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ const [adapterIssue]=projectComponentsForView(project,'breadboard').reconciliationItems;
+ assert.equal(adapterIssue.instanceId,'mosfet-1');
+ assert.match(adapterIssue.reason,/requires an adapter/);
+ const getPartPins=id=>findLibraryPart(id)?.pins??[];
+ assert.equal(validateBreadboardTopology(project,{getPartPins}).state,'complete');
+ const fabrication=exportPcbFabrication(project);
+ assert.equal(fabrication.status,'passed');
+ const drill=fabrication.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const y of ['0008000000','0010540000','0013080000'])assert.ok(drill.includes(`${tool}\nX0004000000Y${y}\n`));
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="mosfet-1"/);
  assert.deepEqual(project.pcbFabrication.physicalEvidence.map(item=>item.reference),['J1','R1','D1','Q1']);
  assert.ok(project.pcbFabrication.fabricationNotes.some(note=>/not a manufacturing DRC/.test(note)));
