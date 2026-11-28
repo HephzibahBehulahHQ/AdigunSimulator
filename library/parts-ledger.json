@@ -343786,6 +343786,26 @@
           "name": "Reverse stand-off voltage",
           "value": 5,
           "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage minimum at 10 mA and 25 °C",
+          "value": 6.4,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage maximum at 10 mA and 25 °C",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Clamping voltage maximum at 65.3 A, 10/1000 µs, initial 25 °C",
+          "value": 9.2,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 5 V and 25 °C",
+          "value": 800,
+          "unit": "µA"
         }
       ],
       "simulationModel": {
@@ -343859,6 +343879,26 @@
           "name": "Reverse stand-off voltage",
           "value": 5,
           "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage minimum at 10 mA and 25 °C",
+          "value": 6.4,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage maximum at 10 mA and 25 °C",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Clamping voltage maximum at 65.3 A, 10/1000 µs, initial 25 °C",
+          "value": 9.2,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 5 V and 25 °C",
+          "value": 1600,
+          "unit": "µA"
         }
       ],
       "simulationModel": {
