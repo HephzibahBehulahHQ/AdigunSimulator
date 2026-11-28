@@ -194,6 +194,10 @@ test('5 V RC step response reconciles its polarized capacitor, BB400 assembly, s
  const failed=runProjectAnalysis(disconnected);assert.equal(failed.state,'blocked');assert.match(failed.message,/source positive → resistor → capacitor → ground/);assert.equal(failed.scopeRecording,undefined);
  const exported=exportPcbFabrication(project);assert.equal(exported.status,'passed');assert.match(exported.files['BOM.csv'],/ECA1VMH101I/);assert.match(exported.files['board-F_Cu.gbr'],/X/);assert.match(exported.files['board-PTH.drl'],/T01/);
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="capacitor-1"/);assert.match(renderBreadboardAssemblySvg(project),/radial-capacitor/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
 });
 test('switched RC example maps the switch and polarized capacitor across views and exports',async()=>{
  const entry=index.entries.find(item=>item.file==='011-rc-charge-discharge.adigun.json');
