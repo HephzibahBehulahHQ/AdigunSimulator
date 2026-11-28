@@ -1,5 +1,11 @@
 # Nexperia BSS138BK evidence
 
+## BOB-00717 breadboard adapter candidate
+
+Nexperia lists pin 1 as gate, pin 2 as source, and pin 3 as drain. SparkFun lists BOB-00717 as compatible with SOT-23-3 and specifies a 7.62 mm span between header rows. The vendor Eagle board connects U1 pads 1, 2, and 3 to JP1 pins 1, 2, and 3 respectively. U1 pads 4–6 route to JP2 pins 1–3 and are unused with the three-lead device. [Nexperia pin table](https://assets.nexperia.com/documents/data-sheet/BSS138BK.pdf) · [SparkFun product specifications](https://www.sparkfun.com/sparkfun-sot23-to-dip-adapter.html) · [SparkFun v10 Eagle board](https://github.com/sparkfun/SOT23_DIP_Adapter/blob/master/Hardware/SparkFun_SOT23-DIP-Adapter-v10.brd)
+
+The artwork measures 10.16 × 7.62 mm with 2.54 mm pin pitch along each header row. Check the package orientation on the top side, seat the populated header on BB400, and measure continuity from each device lead to its intended hole before accepting a physical mapping. Example 005 continues to show a breadboard reconciliation diagnostic.
+
 - Exact order code and production status: Nexperia product data sheet, https://assets.nexperia.com/documents/data-sheet/BSS138BK.pdf, revision 1 (2011-08-04), sections 2–3.
 - Pin map: pin 1 Gate, pin 2 Source, pin 3 Drain (section 2, table 2).
 - Package: SOT23 / TO-236AB, three leads (section 3, table 3).
