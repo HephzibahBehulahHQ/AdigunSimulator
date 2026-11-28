@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "littelfuse.smbj5.0a",
+  "package": "DO-214AA (SMB)",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+    "drawing": "Littelfuse SMBJ datasheet page 5, DO-214AA solder-pad drawing I–L."
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -2.45,
+      "yMm": 0,
+      "widthMm": 2.16,
+      "heightMm": 2.26,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": 2.45,
+      "yMm": 0,
+      "widthMm": 2.16,
+      "heightMm": 2.26,
+      "shape": "rectangle"
+    }
+  ],
+  "orientation": "Pad 1 is the banded cathode end.",
+  "limitations": [
+    "Geometry uses the tabulated minimum pad width and height and maximum inner gap. Verify assembly tolerances and fabrication rules."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
