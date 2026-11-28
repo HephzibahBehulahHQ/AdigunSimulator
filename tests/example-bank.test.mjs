@@ -871,6 +871,10 @@ test('USB-powered LED maps its isolated 5 V breakout across the BB400 and routed
  assert.deepEqual(Object.keys(pack.files).sort(),['BOM.csv','board-B_Cu.gbr','board-Edge_Cuts.gbr','board-F_Cu.gbr','board-PTH.drl'].sort());
  const disconnected=structuredClone(project);disconnected.nets.find(net=>net.id==='USB_VBUS').endpoints=disconnected.nets.find(net=>net.id==='USB_VBUS').endpoints.filter(endpoint=>endpoint!=='usb-input-1:VUSB');
  assert.equal(runProjectAnalysis(disconnected).state,'blocked');assert.match(runProjectAnalysis(disconnected).message,/J1 VUSB/);
+ const drill=pack.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
 });
 test('LM2577 boost example has a routed, source-backed PCB and exportable fabrication pack',async()=>{
  const entry=index.entries.find(item=>item.file==='102-boost-converter-baseline.adigun.json');
