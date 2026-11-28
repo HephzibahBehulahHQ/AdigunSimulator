@@ -1,8 +1,12 @@
 import two from "../library/assets/footprints/samtec.tsw-102-07-t-s/footprint.json" with { type: "json" };
 import three from "../library/assets/footprints/samtec.tsw-103-07-t-s/footprint.json" with { type: "json" };
 import four from "../library/assets/footprints/samtec.tsw-104-07-t-s/footprint.json" with { type: "json" };
+import five from "../library/assets/footprints/samtec.tsw-105-07-t-s/footprint.json" with { type: "json" };
+import six from "../library/assets/footprints/samtec.tsw-106-07-t-s/footprint.json" with { type: "json" };
+import eight from "../library/assets/footprints/samtec.tsw-108-07-t-s/footprint.json" with { type: "json" };
+import ten from "../library/assets/footprints/samtec.tsw-110-07-t-s/footprint.json" with { type: "json" };
 
-const headers = new Map([two, three, four].map(asset => {
+const headers = new Map([two, three, four, five, six, eight, ten].map(asset => {
   const pins = Object.freeze(asset.pads.map(pad => pad.number));
   const orderCode = asset.partId.slice("samtec.".length).toUpperCase();
   const footprint = {
