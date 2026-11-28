@@ -23,7 +23,8 @@ export function placeNativeCatalogueFootprint(project, component, definition) {
   };
   const clearance = board.minimumClearanceMm;
   const occupied = [...current.pads, ...(current.vias ?? [])].flatMap(padCopperSections);
-  for (let y = 5; y <= board.heightMm - 5 && y <= 205; y += 10) {
+  const rowStep = land.padPattern?.shape === "circle" ? 5 : 10;
+  for (let y = 5; y <= board.heightMm - 5 && y <= 205; y += rowStep) {
     for (let x = 5; x <= board.widthMm - 5 && x <= 205; x += 10) {
       const pads = land.pads.map(({ number, xMm, yMm, ...geometry }) => ({
         ...(plated ? { diameterMm: geometry.widthMm, drillMm: geometry.drillMm, copperShape: geometry.shape === "rectangle" ? "square" : "round" } : structuredClone(geometry)),
@@ -32,12 +33,12 @@ export function placeNativeCatalogueFootprint(project, component, definition) {
       }));
       const sections = pads.flatMap(padCopperSections);
       const overlaps = sections.some(pad => occupied.some(other =>
-        Math.abs(pad.xMm - other.xMm) < (pad.widthMm + (other.widthMm ?? other.diameterMm)) / 2 + clearance &&
-        Math.abs(pad.yMm - other.yMm) < (pad.heightMm + (other.heightMm ?? other.diameterMm)) / 2 + clearance
+        Math.abs(pad.xMm - other.xMm) < ((pad.widthMm ?? pad.diameterMm) + (other.widthMm ?? other.diameterMm)) / 2 + clearance &&
+        Math.abs(pad.yMm - other.yMm) < ((pad.heightMm ?? pad.diameterMm) + (other.heightMm ?? other.diameterMm)) / 2 + clearance
       ));
       const keepoutConflict = sections.some(pad => (current.keepouts ?? []).some(box =>
-        Math.abs(pad.xMm - box.xMm - box.widthMm / 2) <= (pad.widthMm + box.widthMm) / 2 + clearance &&
-        Math.abs(pad.yMm - box.yMm - box.heightMm / 2) <= (pad.heightMm + box.heightMm) / 2 + clearance
+        Math.abs(pad.xMm - box.xMm - box.widthMm / 2) <= ((pad.widthMm ?? pad.diameterMm) + box.widthMm) / 2 + clearance &&
+        Math.abs(pad.yMm - box.yMm - box.heightMm / 2) <= ((pad.heightMm ?? pad.diameterMm) + box.heightMm) / 2 + clearance
       ));
       if (overlaps || keepoutConflict) continue;
       const next = { ...current, parts: [...current.parts, part], pads: [...current.pads, ...pads] };
