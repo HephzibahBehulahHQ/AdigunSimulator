@@ -343388,6 +343388,126 @@
         "licenseUrl": "https://www.kicad.org/libraries/license/",
         "designStatus": "educational-candidate"
       }
+    },
+    {
+      "id": "samtec.tsw-105-07-t-s",
+      "manufacturer": "Samtec",
+      "manufacturerPartNumber": "TSW-105-07-T-S",
+      "category": "Connectors and interconnects",
+      "type": "Tin-plated square-post header",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "Single-row through-hole header, 5 positions, 2.54 mm pitch",
+      "datasheet": {
+        "url": "https://www.samtec.com/products/tsw-105-07-t-s",
+        "title": "Samtec TSW-105-07-T-S product specification and drawings",
+        "accessedAt": "2026-11-28"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.samtec.com/products/tsw-105-07-t-s",
+          "kind": "exact-manufacturer-product-and-drawings"
+        }
+      ],
+      "packageEvidence": {
+        "package": "Single-row through-hole header, 5 positions, 2.54 mm pitch",
+        "pinCount": 5,
+        "sourceUrl": "https://www.samtec.com/products/tsw-105-07-t-s"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No contact resistance or parasitic model attached."
+      }
+    },
+    {
+      "id": "samtec.tsw-106-07-t-s",
+      "manufacturer": "Samtec",
+      "manufacturerPartNumber": "TSW-106-07-T-S",
+      "category": "Connectors and interconnects",
+      "type": "Tin-plated square-post header",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "Single-row through-hole header, 6 positions, 2.54 mm pitch",
+      "datasheet": {
+        "url": "https://www.samtec.com/products/tsw-106-07-t-s",
+        "title": "Samtec TSW-106-07-T-S product specification and drawings",
+        "accessedAt": "2026-11-28"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.samtec.com/products/tsw-106-07-t-s",
+          "kind": "exact-manufacturer-product-and-drawings"
+        }
+      ],
+      "packageEvidence": {
+        "package": "Single-row through-hole header, 6 positions, 2.54 mm pitch",
+        "pinCount": 6,
+        "sourceUrl": "https://www.samtec.com/products/tsw-106-07-t-s"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No contact resistance or parasitic model attached."
+      }
+    },
+    {
+      "id": "samtec.tsw-108-07-t-s",
+      "manufacturer": "Samtec",
+      "manufacturerPartNumber": "TSW-108-07-T-S",
+      "category": "Connectors and interconnects",
+      "type": "Tin-plated square-post header",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "Single-row through-hole header, 8 positions, 2.54 mm pitch",
+      "datasheet": {
+        "url": "https://www.samtec.com/products/tsw-108-07-t-s",
+        "title": "Samtec TSW-108-07-T-S product specification and drawings",
+        "accessedAt": "2026-11-28"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.samtec.com/products/tsw-108-07-t-s",
+          "kind": "exact-manufacturer-product-and-drawings"
+        }
+      ],
+      "packageEvidence": {
+        "package": "Single-row through-hole header, 8 positions, 2.54 mm pitch",
+        "pinCount": 8,
+        "sourceUrl": "https://www.samtec.com/products/tsw-108-07-t-s"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No contact resistance or parasitic model attached."
+      }
+    },
+    {
+      "id": "samtec.tsw-110-07-t-s",
+      "manufacturer": "Samtec",
+      "manufacturerPartNumber": "TSW-110-07-T-S",
+      "category": "Connectors and interconnects",
+      "type": "Tin-plated square-post header",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "Single-row through-hole header, 10 positions, 2.54 mm pitch",
+      "datasheet": {
+        "url": "https://www.samtec.com/products/tsw-110-07-t-s",
+        "title": "Samtec TSW-110-07-T-S product specification and drawings",
+        "accessedAt": "2026-11-28"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.samtec.com/products/tsw-110-07-t-s",
+          "kind": "exact-manufacturer-product-and-drawings"
+        }
+      ],
+      "packageEvidence": {
+        "package": "Single-row through-hole header, 10 positions, 2.54 mm pitch",
+        "pinCount": 10,
+        "sourceUrl": "https://www.samtec.com/products/tsw-110-07-t-s"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No contact resistance or parasitic model attached."
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
