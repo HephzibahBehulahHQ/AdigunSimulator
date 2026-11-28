@@ -229,6 +229,10 @@ test('switched RC example maps the switch and polarized capacitor across views a
  assert.match(renderBreadboardAssemblySvg(project),/radial-capacitor/);
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="switch-1"/);
  const analysis=runProjectAnalysis(project);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
  assert.equal(analysis.state,'complete');
  assert.equal(analysis.scopeRecording.preferredNet,'RC_NODE');
  assert.equal(analysis.scopeRecording.samples[0].nodeVoltages.RC_NODE,0);
