@@ -815,6 +815,10 @@ test('9 V Battery Discharge Monitor maps its TPS3710 across BB400 and routed fab
  assert.deepEqual(project.pcbFabrication.nonPhysicalItems.map(item=>item.reference),['GND']);
  assert.deepEqual(project.pcbFabrication.physicalEvidence.map(item=>item.reference),['J1','R1','R2','U1','R3','D1','C1']);
  assert.equal(project.pcbFabrication.vias.length,6);assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="comparator-1"/);
+ const drill=exportPcbFabrication(project).files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0005000000Y0005000000\n${tool}\nX0005000000Y0007540000\n`));
 });
 test('230 V to 5 V linear supply keeps the simulated primary off hardware and maps the isolated low-voltage views',async()=>{
  const entry=index.entries.find(item=>item.file==='007-linear-regulated-supply.adigun.json');
