@@ -775,6 +775,12 @@ test('non-inverting amplifier maps the TL071CP with isolated trim and unused pin
  assert.deepEqual(pads.map(pad=>pad.netId),['NC','FEEDBACK','INPUT','VMINUS','NC','OUTPUT','VPLUS','NC']);
  const exported=exportPcbFabrication(project);
  assert.equal(exported.status,'passed');
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const point of ['X0006000000Y0035000000','X0006000000Y0032460000','X0050000000Y0012540000','X0050000000Y0010000000','X0006000000Y0010000000','X0006000000Y0012540000']){
+  assert.ok(drill.includes(`${tool}\n${point}\n`),point);
+ }
  assert.match(exported.files['BOM.csv'],/TL071CP/);
  for(const layer of ['F','B'])assert.match(exported.files[`board-${layer}_Cu.gbr`],/M02\*/);
 });
