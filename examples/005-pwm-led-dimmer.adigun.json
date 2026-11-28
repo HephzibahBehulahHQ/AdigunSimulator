@@ -190,7 +190,7 @@
       { "from": "A25", "to": "BM10" }
     ],
     "physicalNotes": [
-      "Q1 adapter candidate: SparkFun BOB-00717. The vendor board maps BSS138BK gate, source and drain to JP1 pins 1, 2 and 3 respectively. Confirm pad orientation and continuity on the assembled adapter before assigning BB400 holes. The adapter is not included in the project parts."
+      "Q1 requires a SOT-23-to-2.54 mm through-hole breakout adapter. Candidate: SparkFun BOB-00717. The vendor board maps BSS138BK gate, source and drain to JP1 pins 1, 2 and 3 respectively. Confirm pad orientation and continuity on the assembled adapter before assigning BB400 holes. The adapter is not included in the project parts."
     ]
   },
   "pcbFabrication": {
