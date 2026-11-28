@@ -6,6 +6,10 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12015,
     "verifiedManufacturerRecords": 0,
+    "manufacturerRecordsReadyForHumanReview": 13,
+    "manufacturerRecordsWithSymbolAssets": 1606,
+    "manufacturerRecordsWithFootprintAssets": 1586,
+    "manufacturerRecordsWithSupportedRuntimeModels": 4,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -836310,7 +836314,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -836426,7 +836431,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -836542,7 +836548,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -836658,7 +836665,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     }
   ]

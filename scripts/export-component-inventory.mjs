@@ -49,7 +49,8 @@ const manufacturerRows = MANUFACTURER_PART_RECORDS.map(part => {
       missingEvidence: evidence.missingEvidenceCodes,
       blockers: evidence.evidenceBlockerCodes,
       footprintEvidence: evidence.footprintEvidenceStatus,
-      simulation: evidence.simulationStatus
+      simulation: evidence.simulationStatus,
+      ...(evidence.runtimeModel?.status === "supported" ? { supportedRuntimeModel: true } : {})
     }
   };
 });
@@ -65,6 +66,10 @@ const inventory = {
     taxonomyCategories: taxonomy.categories.length,
     manufacturerRecords: manufacturerRows.length,
     verifiedManufacturerRecords: manufacturerRows.filter(row => row.readiness.verification === "verified").length,
+    manufacturerRecordsReadyForHumanReview: manufacturerRows.filter(row => row.readiness.readyForHumanReview).length,
+    manufacturerRecordsWithSymbolAssets: manufacturerRows.filter(row => row.symbolAsset).length,
+    manufacturerRecordsWithFootprintAssets: manufacturerRows.filter(row => row.footprintAsset).length,
+    manufacturerRecordsWithSupportedRuntimeModels: manufacturerRows.filter(row => row.readiness.supportedRuntimeModel).length,
     byKind,
     manufacturerByStatus: Object.fromEntries(Object.entries(Object.groupBy(manufacturerRows, row => row.readiness.verification))
       .map(([status, rows]) => [status, rows.length]))
