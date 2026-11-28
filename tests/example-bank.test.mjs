@@ -328,7 +328,10 @@ test('full-wave bridge keeps the floating AC input separate from the rectified r
  assert.equal(exported.status,'passed');
  assert.match(exported.files['BOM.csv'],/Vishay_W0G_4pin/);
  assert.match(exported.files['board-F_Cu.gbr'],/M02\*/);
- assert.match(exported.files['board-PTH.drl'],/T01/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
  const analysis=runProjectAnalysis(project);
  assert.equal(analysis.state,'complete');
  assert.equal(analysis.scopeRecording.preferredNet,'RECT_POS');
