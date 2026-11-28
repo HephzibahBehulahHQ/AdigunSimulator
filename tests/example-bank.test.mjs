@@ -487,6 +487,12 @@ test('555 one-shot maps both trigger contact pairs and produces a single trigger
  assert.equal(exported.status,'passed');
  assert.match(exported.files['BOM.csv'],/B3F-1000/);
  assert.match(exported.files['BOM.csv'],/EEUFR1H100/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const point of ['X0004000000Y0005000000','X0004000000Y0007540000']){
+  assert.ok(drill.includes(`${tool}\n${point}\n`),point);
+ }
  for(const layer of ['F','B'])assert.match(exported.files[`board-${layer}_Cu.gbr`],/M02\*/);
  const idle=runProjectAnalysis(project);
  assert.equal(idle.state,'complete');
