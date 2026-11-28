@@ -397,7 +397,11 @@ test('TVS surge clamp maps the pulse resistor and banded TVS with pigtails and p
  assert.match(exported.files['BOM.csv'],/AC05000001009JAC00/);
  assert.match(exported.files['BOM.csv'],/1\.5KE18A-E3/);
  assert.match(exported.files['board-F_Cu.gbr'],/M02\*/);
- assert.match(exported.files['board-PTH.drl'],/C1\.3/);
+ const drill=exported.files['board-PTH.drl'];
+ assert.match(drill,/C1\.3/);
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
 });
 test('NTC temperature divider maps the source-backed thermistor in series with its load',async()=>{
  const project=JSON.parse(await readFile(new URL('../examples/019-ntc-temperature-divider.adigun.json',import.meta.url),'utf8'));
