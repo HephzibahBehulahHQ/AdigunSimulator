@@ -844643,7 +844643,56 @@
       "package": "VSSOP-8 (TI DGK)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844665,16 +844714,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844683,14 +844728,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844707,7 +844748,56 @@
       "package": "SOIC-8 (TI D)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844729,16 +844819,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844747,14 +844833,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844771,7 +844853,56 @@
       "package": "PDIP-8 (TI P)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844793,16 +844924,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844811,14 +844938,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844835,7 +844958,56 @@
       "package": "VSSOP-8 (TI DGK)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844857,16 +845029,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844875,14 +845043,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844899,7 +845063,56 @@
       "package": "SOIC-8 (TI D)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844921,16 +845134,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844939,14 +845148,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -844963,7 +845168,56 @@
       "package": "VSSOP-8 (TI DGK)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -844985,16 +845239,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845003,14 +845253,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845027,7 +845273,56 @@
       "package": "SOIC-8 (TI D)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -845049,16 +845344,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845067,14 +845358,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845091,7 +845378,92 @@
       "package": "SOP-14 (TI NS)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "Y",
+          "electricalType": "bidirectional",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "Z",
+          "electricalType": "bidirectional",
+          "pad": "10"
+        },
+        {
+          "pin": "11",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": "11"
+        },
+        {
+          "pin": "12",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": "12"
+        },
+        {
+          "pin": "13",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "13"
+        },
+        {
+          "pin": "14",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "14"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -845113,16 +845485,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845131,14 +845499,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845155,7 +845519,56 @@
       "package": "VSSOP-8 (TI DGK)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -845177,16 +845590,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845195,14 +845604,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845219,7 +845624,56 @@
       "package": "SOIC-8 (TI D)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -845241,16 +845695,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845259,14 +845709,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845283,7 +845729,56 @@
       "package": "PDIP-8 (TI P)",
       "category": "Interface and communication ICs",
       "function": "Half-duplex RS-485 transceiver",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "R",
+          "electricalType": "output",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "RE_N",
+          "electricalType": "input",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "DE",
+          "electricalType": "input",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "D",
+          "electricalType": "input",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "GND",
+          "electricalType": "power-in",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "A",
+          "electricalType": "bidirectional",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "B",
+          "electricalType": "bidirectional",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "VCC",
+          "electricalType": "power-in",
+          "pad": "8"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -845305,16 +845800,12 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -845323,14 +845814,10 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"

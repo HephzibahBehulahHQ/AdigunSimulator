@@ -351271,7 +351271,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3082edr",
@@ -351302,7 +351332,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3082ep",
@@ -351333,7 +351393,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3085edgkr",
@@ -351364,7 +351454,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3085edr",
@@ -351395,7 +351515,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3088edgkr",
@@ -351426,7 +351576,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3088edr",
@@ -351457,7 +351637,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn65hvd3088ensr",
@@ -351488,7 +351698,55 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "NC",
+        "2": "R",
+        "3": "RE_N",
+        "4": "DE",
+        "5": "D",
+        "6": "GND",
+        "7": "GND",
+        "8": "NC",
+        "9": "Y",
+        "10": "Z",
+        "11": "NC",
+        "12": "NC",
+        "13": "VCC",
+        "14": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "no-connect",
+        "2": "output",
+        "3": "input",
+        "4": "input",
+        "5": "input",
+        "6": "power-in",
+        "7": "power-in",
+        "8": "no-connect",
+        "9": "bidirectional",
+        "10": "bidirectional",
+        "11": "no-connect",
+        "12": "no-connect",
+        "13": "power-in",
+        "14": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14"
+      }
     },
     {
       "id": "ti.sn75hvd3082edgkr",
@@ -351519,7 +351777,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn75hvd3082edr",
@@ -351550,7 +351838,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     },
     {
       "id": "ti.sn75hvd3082ep",
@@ -351581,7 +351899,37 @@
         "status": "not-modelled",
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
-      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
+      "symbolPinMap": {
+        "1": "R",
+        "2": "RE_N",
+        "3": "DE",
+        "4": "D",
+        "5": "GND",
+        "6": "A",
+        "7": "B",
+        "8": "VCC"
+      },
+      "pinElectricalTypes": {
+        "1": "output",
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "power-in",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "power-in"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
