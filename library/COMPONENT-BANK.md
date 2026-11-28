@@ -8,9 +8,9 @@ The sourcing target is 11,400 distinct orderable manufacturer entries across the
 
 Continue in source-backed batches. Attach exact pin and package evidence, retain the existing verification gates, and validate native placement and analysis before reporting an entry ready for those uses.
 
-## Sourcing coverage after the Littelfuse SMBJ protection batch
+## Sourcing coverage after the TI RS-485 interface batch
 
-The ledger contains 12,121 manufacturer records. It has 12,119 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,708 with symbol assets, 1,692 with footprint assets, and four with a supported runtime model scoped to an ideal single-byte EEPROM fixture. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
+The ledger contains 12,132 manufacturer records. It has 12,130 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,708 with symbol assets, 1,692 with footprint assets, and four with a supported runtime model scoped to an ideal single-byte EEPROM fixture. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
 
 | Directive family | Target | Ledger records |
 | --- | ---: | ---: |
@@ -27,13 +27,13 @@ The ledger contains 12,121 manufacturer records. It has 12,119 candidates, two i
 | Digital logic ICs | 800 | 9 |
 | Memory | 400 | 4 |
 | Microcontrollers and programmable devices | 500 | 2 |
-| Interface and communication ICs | 400 | 0 |
+| Interface and communication ICs | 400 | 11 |
 | Sensors and measurement ICs | 500 | 2 |
 | Optoelectronics and isolation | 300 | 1 |
 | Displays and user-output devices | 250 | 0 |
 | Connectors and interconnects | 500 | 8 |
 | Switches and electromechanical devices | 400 | 0 |
 | Protection and related devices | 350 | 102 |
-| Total | 11,400 | 12,121 |
+| Total | 11,400 | 12,132 |
 
-The family targets cover 4,016 current records when each family is capped at its target. The other families need 7,384 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
+The family targets cover 4,027 current records when each family is capped at its target. The other families need 7,373 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
