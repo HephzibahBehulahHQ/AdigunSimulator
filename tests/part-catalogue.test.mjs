@@ -586,3 +586,31 @@ test("Native numbered pins run one- and two-address-byte EEPROM transactions", a
   supply.endpoints = supply.endpoints.filter(endpoint => endpoint !== "eeprom:3");
   assert.match(runProjectAnalysis(project).message, /Tie the EEPROM address pins/);
 });
+
+test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported-view diagnostics", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { addComponent, createEmptyProject, parseProject, serializeProject } = await import("../js/core.mjs");
+  const { findNativeSmbj } = await import("../js/native-smbj.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { schematicPinPoint } = await import("../js/schematic-pin-layout.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const records = MANUFACTURER_PART_RECORDS.filter(row => row.id.startsWith("littelfuse.smbj"));
+  assert.equal(records.length, 102);
+  for (const row of records) {
+    const part = findNativeSmbj(row.id);
+    const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
+    assert.deepEqual(part.footprint, asset);
+    const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
+    const [instance] = project.components;
+    const { parts, pads } = project.pcbFabrication;
+    assert.equal(parts[0].designStatus, "educational-candidate");
+    assert.deepEqual(pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
+    assert.equal(Number((pads[1].xMm - pads[0].xMm).toFixed(2)), 4.9);
+    const left = part.bidirectional ? "1" : "2";
+    assert.equal(schematicPinPoint(instance, part.pins, left).side, "left");
+    assert.ok(renderSchematicSymbol(part).includes('data-symbol-pin="' + left + '" d="M4'));
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /DO-214AA breakout/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "TVS_MODEL_UNAVAILABLE"));
+  }
+});
