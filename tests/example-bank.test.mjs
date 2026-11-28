@@ -762,6 +762,10 @@ test('5 V RL step response maps a current-rated radial inductor across BB400 and
  const failed=runProjectAnalysis(disconnected);assert.equal(failed.state,'blocked');assert.match(failed.message,/resistor → inductor/);assert.equal(failed.scopeRecording,undefined);
  const exported=exportPcbFabrication(project);assert.equal(exported.status,'passed');assert.match(exported.files['BOM.csv'],/7447471104/);assert.match(exported.files['board-F_Cu.gbr'],/X/);assert.match(exported.files['board-PTH.drl'],/T01/);
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="inductor-1"/);assert.match(renderBreadboardAssemblySvg(project),/radial-inductor/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
 });
 test('5 V supercapacitor hold-up maps its BB400 assembly, scope and routed PCB',async()=>{
  const entry=index.entries.find(item=>item.file==='010-supercapacitor-hold-up.adigun.json');
