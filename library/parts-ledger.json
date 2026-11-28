@@ -343792,7 +343792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj5.0ca",
@@ -343830,7 +343842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj6.0a",
@@ -343868,7 +343892,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj6.0ca",
@@ -343906,7 +343942,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj6.5a",
@@ -343944,7 +343992,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj6.5ca",
@@ -343982,7 +344042,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj7.0a",
@@ -344020,7 +344092,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj7.0ca",
@@ -344058,7 +344142,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj7.5a",
@@ -344096,7 +344192,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj7.5ca",
@@ -344134,7 +344242,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj8.0a",
@@ -344172,7 +344292,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj8.0ca",
@@ -344210,7 +344342,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj8.5a",
@@ -344248,7 +344392,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj8.5ca",
@@ -344286,7 +344442,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj9.0a",
@@ -344324,7 +344492,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj9.0ca",
@@ -344362,7 +344542,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj10a",
@@ -344400,7 +344592,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj10ca",
@@ -344438,7 +344642,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj11a",
@@ -344476,7 +344692,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj11ca",
@@ -344514,7 +344742,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj12a",
@@ -344552,7 +344792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj12ca",
@@ -344590,7 +344842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj13a",
@@ -344628,7 +344892,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj13ca",
@@ -344666,7 +344942,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj14a",
@@ -344704,7 +344992,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj14ca",
@@ -344742,7 +345042,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj15a",
@@ -344780,7 +345092,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj15ca",
@@ -344818,7 +345142,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj16a",
@@ -344856,7 +345192,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj16ca",
@@ -344894,7 +345242,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj17a",
@@ -344932,7 +345292,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj17ca",
@@ -344970,7 +345342,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj18a",
@@ -345008,7 +345392,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj18ca",
@@ -345046,7 +345442,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj20a",
@@ -345084,7 +345492,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj20ca",
@@ -345122,7 +345542,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj22a",
@@ -345160,7 +345592,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj22ca",
@@ -345198,7 +345642,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj24a",
@@ -345236,7 +345692,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj24ca",
@@ -345274,7 +345742,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj26a",
@@ -345312,7 +345792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj26ca",
@@ -345350,7 +345842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj28a",
@@ -345388,7 +345892,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj28ca",
@@ -345426,7 +345942,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj30a",
@@ -345464,7 +345992,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj30ca",
@@ -345502,7 +346042,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj33a",
@@ -345540,7 +346092,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj33ca",
@@ -345578,7 +346142,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj36a",
@@ -345616,7 +346192,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj36ca",
@@ -345654,7 +346242,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj40a",
@@ -345692,7 +346292,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj40ca",
@@ -345730,7 +346342,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj43a",
@@ -345768,7 +346392,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj43ca",
@@ -345806,7 +346442,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj45a",
@@ -345844,7 +346492,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj45ca",
@@ -345882,7 +346542,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj48a",
@@ -345920,7 +346592,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj48ca",
@@ -345958,7 +346642,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj51a",
@@ -345996,7 +346692,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj51ca",
@@ -346034,7 +346742,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj54a",
@@ -346072,7 +346792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj54ca",
@@ -346110,7 +346842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj58a",
@@ -346148,7 +346892,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj58ca",
@@ -346186,7 +346942,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj60a",
@@ -346224,7 +346992,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj60ca",
@@ -346262,7 +347042,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj64a",
@@ -346300,7 +347092,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj64ca",
@@ -346338,7 +347142,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj70a",
@@ -346376,7 +347192,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj70ca",
@@ -346414,7 +347242,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj75a",
@@ -346452,7 +347292,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj75ca",
@@ -346490,7 +347342,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj78a",
@@ -346528,7 +347392,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj78ca",
@@ -346566,7 +347442,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj85a",
@@ -346604,7 +347492,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj85ca",
@@ -346642,7 +347542,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj90a",
@@ -346680,7 +347592,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj90ca",
@@ -346718,7 +347642,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj100a",
@@ -346756,7 +347692,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj100ca",
@@ -346794,7 +347742,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj110a",
@@ -346832,7 +347792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj110ca",
@@ -346870,7 +347842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj120a",
@@ -346908,7 +347892,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj120ca",
@@ -346946,7 +347942,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj130a",
@@ -346984,7 +347992,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj130ca",
@@ -347022,7 +348042,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj150a",
@@ -347060,7 +348092,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj150ca",
@@ -347098,7 +348142,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj160a",
@@ -347136,7 +348192,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj160ca",
@@ -347174,7 +348242,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj170a",
@@ -347212,7 +348292,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj170ca",
@@ -347250,7 +348342,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj180a",
@@ -347288,7 +348392,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj180ca",
@@ -347326,7 +348442,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj188a",
@@ -347364,7 +348492,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj188ca",
@@ -347402,7 +348542,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj200a",
@@ -347440,7 +348592,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj200ca",
@@ -347478,7 +348642,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj220a",
@@ -347516,7 +348692,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj220ca",
@@ -347554,7 +348742,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj250a",
@@ -347592,7 +348792,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Cathode",
+        "2": "Anode"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     },
     {
       "id": "littelfuse.smbj250ca",
@@ -347630,7 +348842,19 @@
         "status": "not-modelled",
         "reason": "No manufacturer transient model has been evaluated for this order code."
       },
-      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md",
+      "symbolPinMap": {
+        "1": "Terminal 1",
+        "2": "Terminal 2"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"

@@ -837095,7 +837095,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837117,15 +837130,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837134,13 +837143,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837157,7 +837162,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837179,15 +837197,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837196,13 +837210,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837219,7 +837229,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837241,15 +837264,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837258,13 +837277,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837281,7 +837296,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837303,15 +837331,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837320,13 +837344,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837343,7 +837363,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837365,15 +837398,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837382,13 +837411,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837405,7 +837430,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837427,15 +837465,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837444,13 +837478,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837467,7 +837497,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837489,15 +837532,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837506,13 +837545,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837529,7 +837564,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837551,15 +837599,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837568,13 +837612,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837591,7 +837631,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837613,15 +837666,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837630,13 +837679,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837653,7 +837698,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837675,15 +837733,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837692,13 +837746,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837715,7 +837765,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837737,15 +837800,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837754,13 +837813,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837777,7 +837832,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837799,15 +837867,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837816,13 +837880,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837839,7 +837899,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837861,15 +837934,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837878,13 +837947,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837901,7 +837966,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837923,15 +838001,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837940,13 +838014,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -837963,7 +838033,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -837985,15 +838068,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838002,13 +838081,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838025,7 +838100,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838047,15 +838135,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838064,13 +838148,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838087,7 +838167,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838109,15 +838202,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838126,13 +838215,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838149,7 +838234,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838171,15 +838269,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838188,13 +838282,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838211,7 +838301,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838233,15 +838336,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838250,13 +838349,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838273,7 +838368,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838295,15 +838403,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838312,13 +838416,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838335,7 +838435,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838357,15 +838470,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838374,13 +838483,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838397,7 +838502,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838419,15 +838537,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838436,13 +838550,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838459,7 +838569,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838481,15 +838604,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838498,13 +838617,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838521,7 +838636,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838543,15 +838671,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838560,13 +838684,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838583,7 +838703,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838605,15 +838738,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838622,13 +838751,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838645,7 +838770,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838667,15 +838805,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838684,13 +838818,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838707,7 +838837,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838729,15 +838872,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838746,13 +838885,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838769,7 +838904,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838791,15 +838939,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838808,13 +838952,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838831,7 +838971,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838853,15 +839006,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838870,13 +839019,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838893,7 +839038,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838915,15 +839073,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838932,13 +839086,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838955,7 +839105,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -838977,15 +839140,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -838994,13 +839153,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839017,7 +839172,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839039,15 +839207,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839056,13 +839220,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839079,7 +839239,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839101,15 +839274,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839118,13 +839287,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839141,7 +839306,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839163,15 +839341,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839180,13 +839354,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839203,7 +839373,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839225,15 +839408,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839242,13 +839421,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839265,7 +839440,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839287,15 +839475,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839304,13 +839488,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839327,7 +839507,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839349,15 +839542,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839366,13 +839555,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839389,7 +839574,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839411,15 +839609,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839428,13 +839622,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839451,7 +839641,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839473,15 +839676,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839490,13 +839689,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839513,7 +839708,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839535,15 +839743,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839552,13 +839756,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839575,7 +839775,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839597,15 +839810,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839614,13 +839823,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839637,7 +839842,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839659,15 +839877,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839676,13 +839890,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839699,7 +839909,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839721,15 +839944,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839738,13 +839957,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839761,7 +839976,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839783,15 +840011,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839800,13 +840024,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839823,7 +840043,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839845,15 +840078,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839862,13 +840091,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839885,7 +840110,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839907,15 +840145,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839924,13 +840158,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839947,7 +840177,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -839969,15 +840212,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -839986,13 +840225,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840009,7 +840244,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840031,15 +840279,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840048,13 +840292,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840071,7 +840311,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840093,15 +840346,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840110,13 +840359,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840133,7 +840378,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840155,15 +840413,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840172,13 +840426,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840195,7 +840445,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840217,15 +840480,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840234,13 +840493,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840257,7 +840512,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840279,15 +840547,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840296,13 +840560,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840319,7 +840579,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840341,15 +840614,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840358,13 +840627,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840381,7 +840646,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840403,15 +840681,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840420,13 +840694,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840443,7 +840713,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840465,15 +840748,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840482,13 +840761,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840505,7 +840780,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840527,15 +840815,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840544,13 +840828,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840567,7 +840847,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840589,15 +840882,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840606,13 +840895,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840629,7 +840914,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840651,15 +840949,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840668,13 +840962,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840691,7 +840981,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840713,15 +841016,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840730,13 +841029,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840753,7 +841048,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840775,15 +841083,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840792,13 +841096,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840815,7 +841115,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840837,15 +841150,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840854,13 +841163,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840877,7 +841182,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840899,15 +841217,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840916,13 +841230,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840939,7 +841249,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -840961,15 +841284,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -840978,13 +841297,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841001,7 +841316,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841023,15 +841351,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841040,13 +841364,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841063,7 +841383,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841085,15 +841418,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841102,13 +841431,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841125,7 +841450,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841147,15 +841485,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841164,13 +841498,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841187,7 +841517,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841209,15 +841552,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841226,13 +841565,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841249,7 +841584,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841271,15 +841619,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841288,13 +841632,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841311,7 +841651,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841333,15 +841686,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841350,13 +841699,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841373,7 +841718,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841395,15 +841753,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841412,13 +841766,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841435,7 +841785,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841457,15 +841820,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841474,13 +841833,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841497,7 +841852,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841519,15 +841887,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841536,13 +841900,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841559,7 +841919,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841581,15 +841954,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841598,13 +841967,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841621,7 +841986,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841643,15 +842021,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841660,13 +842034,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841683,7 +842053,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841705,15 +842088,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841722,13 +842101,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841745,7 +842120,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841767,15 +842155,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841784,13 +842168,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841807,7 +842187,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841829,15 +842222,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841846,13 +842235,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841869,7 +842254,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841891,15 +842289,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841908,13 +842302,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841931,7 +842321,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -841953,15 +842356,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841970,13 +842369,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -841993,7 +842388,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842015,15 +842423,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842032,13 +842436,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842055,7 +842455,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842077,15 +842490,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842094,13 +842503,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842117,7 +842522,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842139,15 +842557,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842156,13 +842570,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842179,7 +842589,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842201,15 +842624,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842218,13 +842637,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842241,7 +842656,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842263,15 +842691,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842280,13 +842704,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842303,7 +842723,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842325,15 +842758,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842342,13 +842771,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842365,7 +842790,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842387,15 +842825,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842404,13 +842838,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842427,7 +842857,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842449,15 +842892,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842466,13 +842905,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842489,7 +842924,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842511,15 +842959,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842528,13 +842972,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842551,7 +842991,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842573,15 +843026,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842590,13 +843039,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842613,7 +843058,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842635,15 +843093,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842652,13 +843106,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842675,7 +843125,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842697,15 +843160,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842714,13 +843173,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842737,7 +843192,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842759,15 +843227,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842776,13 +843240,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842799,7 +843259,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842821,15 +843294,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842838,13 +843307,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842861,7 +843326,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842883,15 +843361,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842900,13 +843374,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842923,7 +843393,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -842945,15 +843428,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842962,13 +843441,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -842985,7 +843460,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843007,15 +843495,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843024,13 +843508,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843047,7 +843527,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843069,15 +843562,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843086,13 +843575,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843109,7 +843594,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843131,15 +843629,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843148,13 +843642,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843171,7 +843661,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843193,15 +843696,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843210,13 +843709,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843233,7 +843728,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843255,15 +843763,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843272,13 +843776,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843295,7 +843795,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Unidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Cathode",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Anode",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843317,15 +843830,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843334,13 +843843,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843357,7 +843862,20 @@
       "package": "DO-214AA (SMB)",
       "category": "Protection and related devices",
       "function": "Bidirectional TVS diode",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Terminal 1",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "Terminal 2",
+          "electricalType": "passive",
+          "pad": "2"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -843379,15 +843897,11 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -843396,13 +843910,9 @@
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
           "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
