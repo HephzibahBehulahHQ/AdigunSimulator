@@ -275,8 +275,8 @@
       { "instanceId": "led-1", "reference": "D1", "footprint": "Lite-On_LTL-307E-002A_LED_D5.0mm_P2.54mm", "technology": "through-hole", "manufacturer": "Lite-On", "manufacturerPartNumber": "LTL-307E-002A", "sourceUrl": "https://optoelectronics.liteon.com/upload/download/DS20-2000-034/307E-002A.pdf" }
     ],
     "pads": [
-      { "instanceId": "usb-input-1", "reference": "J1", "pin": "VUSB", "number": "1", "bridgeEndpoint": "usb-input-1:VUSB", "netId": "USB_VBUS", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
-      { "instanceId": "usb-input-1", "reference": "J1", "pin": "GND", "number": "2", "bridgeEndpoint": "usb-input-1:GND", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
+      { "instanceId": "usb-input-1", "reference": "J1", "pin": "VUSB", "number": "1", "bridgeEndpoint": "usb-input-1:VUSB", "netId": "USB_VBUS", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
+      { "instanceId": "usb-input-1", "reference": "J1", "pin": "GND", "number": "2", "bridgeEndpoint": "usb-input-1:GND", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
       { "instanceId": "fuse-1", "reference": "F1", "pin": "1", "number": "1", "netId": "USB_VBUS", "xMm": 12, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "fuse-1", "reference": "F1", "pin": "2", "number": "2", "netId": "FUSED_5V", "xMm": 12, "yMm": 10.08, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "resistor-1", "reference": "R1", "pin": "1", "number": "1", "netId": "FUSED_5V", "xMm": 20, "yMm": 10.08, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
