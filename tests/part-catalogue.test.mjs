@@ -477,8 +477,8 @@ test("Samtec catalogue headers map numbered schematic terminals to educational t
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { schematicPinPoint } = await import("../js/schematic-pin-layout.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
-  for (const count of [2, 3, 4]) {
-    const id = `samtec.tsw-10${count}-07-t-s`;
+  for (const count of [2, 3, 4, 5, 6, 8, 10]) {
+    const id = `samtec.tsw-${100 + count}-07-t-s`;
     const row = MANUFACTURER_PART_RECORDS.find(record => record.id === id);
     const part = findNativeSamtecHeader(id);
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), id)));
@@ -488,7 +488,7 @@ test("Samtec catalogue headers map numbered schematic terminals to educational t
     assert.equal(parts[0].designStatus, "educational-candidate");
     assert.deepEqual(pads.map(({ pin, number }) => [pin, number]), Object.entries(row.footprintPadMap));
     assert.ok(pads.every(pad => pad.drillMm === 1.02 && pad.drillMm > Math.SQRT2 * 0.635));
-    assert.deepEqual(pads.map(pad => Number((pad.xMm - pads[0].xMm).toFixed(2))), Array.from({ length: count }, (_, index) => index * 2.54));
+    assert.deepEqual(pads.map(pad => Number((pad.xMm - pads[0].xMm).toFixed(2))), Array.from({ length: count }, (_, index) => Number((index * 2.54).toFixed(2))));
     for (const pin of part.pins) {
       assert.ok(schematicPinPoint(header, part.pins, pin));
       assert.ok(renderSchematicSymbol(part).includes(`data-symbol-pin="${pin}"`));
