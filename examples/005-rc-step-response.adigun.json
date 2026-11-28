@@ -78,8 +78,8 @@
       { "instanceId": "capacitor-1", "reference": "C1", "footprint": "Panasonic_ECA1VMH101I_radial_D6.3_P2.50mm", "technology": "through-hole", "manufacturer": "Panasonic", "manufacturerPartNumber": "ECA1VMH101I", "sourceUrl": "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/series/84119/model/88360" }
     ],
     "pads": [
-      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "VCC", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
-      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "VCC", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
       { "instanceId": "resistor-1", "reference": "R1", "pin": "1", "number": "1", "bridgeEndpoint": "resistor-1:1", "netId": "VCC", "xMm": 16, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "resistor-1", "reference": "R1", "pin": "2", "number": "2", "bridgeEndpoint": "resistor-1:2", "netId": "RC_NODE", "xMm": 26, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "capacitor-1", "reference": "C1", "pin": "1", "number": "1", "bridgeEndpoint": "capacitor-1:1", "netId": "RC_NODE", "xMm": 35, "yMm": 6.25, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
