@@ -1,5 +1,6 @@
 import { eepromPinPoint, findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, samtecHeaderPinPoint } from "./native-samtec-headers.mjs";
+import { findNativeSmbj, smbjPinPoint } from "./native-smbj.mjs";
 import { findNativeMosfet } from "./native-mosfet-parts.mjs";
 import { bipolarSchematicPin, bipolarSchematicSize, findNativeBipolar } from "./bcp-native-parts.mjs";
 import { SCHEMATIC_PRIMITIVES } from "./schematic-primitives.mjs";
@@ -62,6 +63,8 @@ const customPinSides = {
 export function schematicSymbolSize(libraryId) {
   const header = findNativeSamtecHeader(libraryId);
   if (header) return header.symbolSize;
+  const smbj = findNativeSmbj(libraryId);
+  if (smbj) return smbj.symbolSize;
   const eeprom = findNativeEeprom(libraryId);
   if (eeprom) return eeprom.symbolSize;
   const mosfet = findNativeMosfet(libraryId);
@@ -95,6 +98,11 @@ function basePinPoint(component, pins, pin) {
   if (index < 0) return null;
   const [x = 120, y = 120] = component.position?.schematic ?? [];
   if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+  const smbj = findNativeSmbj(component.libraryId);
+  if (smbj) {
+    const point = smbjPinPoint(smbj, pin);
+    return { x: x + point.x, y: y + point.y, side: point.side };
+  }
   if (findNativeSamtecHeader(component.libraryId)) {
     const point = samtecHeaderPinPoint(pin);
     return { x: x + point.x, y: y + point.y, side: point.side };

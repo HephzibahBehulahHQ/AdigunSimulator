@@ -1,5 +1,6 @@
 import { findNativeEeprom, renderNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, renderNativeSamtecHeader } from "./native-samtec-headers.mjs";
+import { findNativeSmbj, renderNativeSmbj } from "./native-smbj.mjs";
 import { findNativeMosfet, renderNativeMosfet } from "./native-mosfet-parts.mjs";
 import { findNativeBipolar, renderNativeBipolarSchematic } from "./bcp-native-parts.mjs";
 import { schematicPinPoint, schematicSymbolSize } from "./schematic-pin-layout.mjs";
@@ -10,6 +11,8 @@ export function renderSchematicSymbol(part, component) {
   if (!part || !Array.isArray(part.pins) || !part.pins.length) return null;
   const header = findNativeSamtecHeader(part.id);
   if (header) return renderNativeSamtecHeader(header);
+  const smbj = findNativeSmbj(part.id);
+  if (smbj) return renderNativeSmbj(smbj);
   const eeprom = findNativeEeprom(part.id);
   if (eeprom) return renderNativeEeprom(eeprom);
   const mosfet = findNativeMosfet(part.id);
