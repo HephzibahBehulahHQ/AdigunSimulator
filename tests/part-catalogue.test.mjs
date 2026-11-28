@@ -504,6 +504,26 @@ test("Samtec catalogue headers map numbered schematic terminals to educational t
   }
 });
 
+test("Native round header pads clear other footprints and PCB keepouts", async () => {
+  const { addComponent, createEmptyProject } = await import("../js/core.mjs");
+  let project = createEmptyProject();
+  project.pcbFabrication = {
+    board: { widthMm: 40, heightMm: 34, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
+    parts: [], pads: [], routes: [], keepouts: [{ xMm: 4, yMm: 4, widthMm: 2, heightMm: 2 }]
+  };
+  for (const code of [105, 106, 108, 110]) {
+    project = addComponent(project, `samtec.tsw-${code}-07-t-s`);
+  }
+  const { pads } = project.pcbFabrication;
+  assert.equal(pads.length, 29);
+  for (const [index, pad] of pads.entries()) {
+    assert.ok(Math.abs(pad.xMm - 5) > 2.1 || Math.abs(pad.yMm - 5) > 2.1);
+    for (const other of pads.slice(index + 1)) {
+      assert.ok(Math.hypot(pad.xMm - other.xMm, pad.yMm - other.yMm) >= 2);
+    }
+  }
+});
+
 test("Native numbered pins run one- and two-address-byte EEPROM transactions", async () => {
   const { readFile } = await import("node:fs/promises");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
