@@ -351241,6 +351241,347 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
       }
+    },
+    {
+      "id": "ti.sn65hvd3082edgkr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3082EDGKR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "VSSOP-8 (TI DGK)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "VSSOP-8 (TI DGK)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3082edr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3082EDR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "SOIC-8 (TI D)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "SOIC-8 (TI D)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3082ep",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3082EP",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "PDIP-8 (TI P)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "PDIP-8 (TI P)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3085edgkr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3085EDGKR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "VSSOP-8 (TI DGK)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "VSSOP-8 (TI DGK)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3085edr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3085EDR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "SOIC-8 (TI D)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "SOIC-8 (TI D)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3088edgkr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3088EDGKR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "VSSOP-8 (TI DGK)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "VSSOP-8 (TI DGK)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3088edr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3088EDR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "SOIC-8 (TI D)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "SOIC-8 (TI D)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn65hvd3088ensr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN65HVD3088ENSR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "SOP-14 (TI NS)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "SOP-14 (TI NS)",
+        "pinCount": 14,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn75hvd3082edgkr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN75HVD3082EDGKR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "VSSOP-8 (TI DGK)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "VSSOP-8 (TI DGK)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn75hvd3082edr",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN75HVD3082EDR",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "SOIC-8 (TI D)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "SOIC-8 (TI D)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
+    },
+    {
+      "id": "ti.sn75hvd3082ep",
+      "manufacturer": "Texas Instruments",
+      "manufacturerPartNumber": "SN75HVD3082EP",
+      "category": "Interface and communication ICs",
+      "type": "Half-duplex RS-485 transceiver",
+      "lifecycle": "active",
+      "verificationStatus": "candidate",
+      "package": "PDIP-8 (TI P)",
+      "datasheet": {
+        "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "title": "TI SN65HVD3082E, SN75HVD3082E, SN65HVD3085E, SN65HVD3088E datasheet and packaging addendum",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+          "kind": "manufacturer-active-production-ordering-addendum"
+        }
+      ],
+      "packageEvidence": {
+        "package": "PDIP-8 (TI P)",
+        "pinCount": 8,
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+      },
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No exact-order-code RS-485 model has been qualified."
+      },
+      "evidenceNote": "library/evidence/ti.hvd308x-rs485.md"
     }
   ],
   "lastUpdated": "2026-11-13"
