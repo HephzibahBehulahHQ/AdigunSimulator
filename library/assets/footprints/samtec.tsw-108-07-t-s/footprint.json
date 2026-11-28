@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-through-hole-footprint",
+  "partId": "samtec.tsw-108-07-t-s",
+  "package": "Single-row through-hole header, 8 positions, 2.54 mm pitch",
+  "view": "top",
+  "units": "mm",
+  "pinOne": {
+    "number": 1,
+    "xMm": 0,
+    "yMm": 0
+  },
+  "packageOutline": {
+    "sourceUrl": "https://www.samtec.com/products/tsw-108-07-t-s",
+    "drawing": "Samtec single-row exact part drawing."
+  },
+  "padPattern": {
+    "shape": "circle",
+    "diameterMm": 1.8,
+    "drillMm": 1.02,
+    "drillSourceUrl": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf"
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": 0,
+      "yMm": 0
+    },
+    {
+      "number": "2",
+      "xMm": 2.54,
+      "yMm": 0
+    },
+    {
+      "number": "3",
+      "xMm": 5.08,
+      "yMm": 0
+    },
+    {
+      "number": "4",
+      "xMm": 7.62,
+      "yMm": 0
+    },
+    {
+      "number": "5",
+      "xMm": 10.16,
+      "yMm": 0
+    },
+    {
+      "number": "6",
+      "xMm": 12.7,
+      "yMm": 0
+    },
+    {
+      "number": "7",
+      "xMm": 15.24,
+      "yMm": 0
+    },
+    {
+      "number": "8",
+      "xMm": 17.78,
+      "yMm": 0
+    }
+  ],
+  "limitations": [
+    "The 1.8 mm copper diameter follows the existing educational Samtec TSW footprint design.",
+    "Pin 1 is a layout convention. Verify finished-hole tolerance and insertion before assembly."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
