@@ -761,6 +761,12 @@ test('inverting amplifier routes the TL071CP summing node and grounds its positi
  const exported=exportPcbFabrication(project);
  assert.equal(exported.status,'passed');
  assert.match(exported.files['BOM.csv'],/MRS25000C2002FCT00/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const point of ['X0006000000Y0035000000','X0006000000Y0032460000','X0050000000Y0012540000','X0050000000Y0010000000','X0006000000Y0010000000','X0006000000Y0012540000']){
+  assert.ok(drill.includes(`${tool}\n${point}\n`),point);
+ }
  const result=runProjectAnalysis(project);
  assert.equal(result.result.gainVPerV,-2);
  assert.deepEqual(result.scopeRecording.samples[30].nodeVoltages,{GND:0,INPUT:0.1,OUTPUT:-0.2});
