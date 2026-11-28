@@ -96,6 +96,10 @@ test('9 V divider maps both resistors and its source across printable BB400, sch
  assert.equal(validatePcbFabrication(project).status,'passed');assert.equal(runProjectAnalysis(project).result.outputVoltage,2.25);
  assert.deepEqual(project.pcbFabrication.physicalEvidence.map(item=>item.manufacturerPartNumber),['TSW-102-07-T-S','MRS25000C3001FCT00','MRS25000C1001FCT00']);
  const exported=exportPcbFabrication(project);assert.equal(exported.status,'passed');assert.match(exported.files['BOM.csv'],/MRS25000C3001FCT00/);assert.match(exported.files['board-F_Cu.gbr'],/X/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0008000000\n${tool}\nX0004000000Y0010540000\n`));
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="resistor-bottom-1"/);assert.match(renderBreadboardAssemblySvg(project),/R1|resistor-top-1/);
 });
 test('12 V parallel load maps sourced resistors and routes its PCB',async()=>{
