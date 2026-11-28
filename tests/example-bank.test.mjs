@@ -844,6 +844,12 @@ test('230 V to 5 V linear supply keeps the simulated primary off hardware and ma
  assert.equal(drc.status,'passed',drc.errors.join('; '));assert.equal(pack.status,'passed');
  assert.match(project.pcbFabrication.fabricationNotes[0],/Never connect mains voltage/);
  assert.match(project.breadboard.physicalNotes[0],/Do not connect mains voltage/);
+ const drill=pack.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const point of ['X0005000000Y0005000000','X0007540000Y0005000000','X0074000000Y0027000000','X0076540000Y0027000000']){
+  assert.ok(drill.includes(`${tool}\n${point}\n`),point);
+ }
 });
 test('USB-powered LED maps its isolated 5 V breakout across the BB400 and routed PCB views',async()=>{
  const entry=index.entries.find(item=>item.file==='008-usb-powered-led.adigun.json');
