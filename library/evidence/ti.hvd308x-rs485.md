@@ -2,4 +2,6 @@
 
 The [TI datasheet and package option addendum](https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf) list 11 active production order codes in this batch. The records cover the SN65HVD3082E, SN65HVD3085E, SN65HVD3088E, and SN75HVD3082E device families. The order suffix selects an eight-pin VSSOP, SOIC or PDIP package, or the 14-pin SOP package for SN65HVD3088ENSR. The batch excludes obsolete entries and additional suffix variants for the same device and package.
 
-The SOIC, PDIP and VSSOP entries have eight pins. The 14-pin SOP requires its own pin map. Native symbols, footprints, device models, and independent verification remain open.
+TI SLLS562O Figures 5-1 and 5-2 and Tables 5-1 and 5-2 specify two different top-view pinouts. The eight-pin D, P, and DGK packages use R, active-low RE, DE, D, GND, A, B, and VCC in pin-number order. The catalogue labels active-low RE as `RE_N`.
+
+The 14-pin NS package uses Y and Z for the differential bus on pins 9 and 10. Pins 6 and 7 are GND, pins 13 and 14 are VCC, and pins 1, 8, 11, and 12 are no-connect. Each terminal retains its physical number in the candidate pad map. Native symbols, footprint geometry, device models, and independent verification remain open.
