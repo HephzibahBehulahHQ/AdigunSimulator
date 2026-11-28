@@ -136,6 +136,195 @@
     }
   ],
   "history": [],
+  "breadboard": {
+    "model": "busboard-bb400",
+    "pinHoles": {
+      "source-1:+": "TP2",
+      "source-1:-": "BM2",
+      "resistor-top-1:1": "A6",
+      "resistor-top-1:2": "A10",
+      "resistor-bottom-1:1": "C10",
+      "resistor-bottom-1:2": "C14",
+      "resistor-branch-1:1": "E10",
+      "resistor-branch-1:2": "E14"
+    },
+    "jumpers": [
+      {
+        "from": "TP3",
+        "to": "B6"
+      },
+      {
+        "from": "D14",
+        "to": "BM14"
+      }
+    ],
+    "nonPhysicalItems": [
+      {
+        "instanceId": "ground-1",
+        "reference": "GND",
+        "reason": "Schematic ground symbol only; the physical return is the J1 negative lead and continuous BB400 ground rail."
+      }
+    ],
+    "physicalNotes": [
+      "Connect the external 5 V source pigtails to TP2 and BM2. The breadboard uses supply leads in place of the PCB header.",
+      "R1 feeds strip A10–E10. R2 and R3 share that strip and return through A14–E14 to BM14.",
+      "Use the CFR25 body and lead dimensions in TE drawing 1773195. The layout uses a formed 10.16 mm span. Check seating and continuity on the physical board."
+    ],
+    "assembly": {
+      "wire": {
+        "manufacturer": "Belden",
+        "partNumber": "8530",
+        "gaugeAwg": 22,
+        "conductorDiameterMm": 0.64,
+        "sourceUrl": "https://www.belden.com/products/cable/electronic-wire-cable/hook-up-wire/8530"
+      },
+      "packages": [
+        {
+          "instanceId": "source-1",
+          "reference": "V1",
+          "kind": "external-supply",
+          "positionPx": [
+            90,
+            283
+          ],
+          "pins": [
+            {
+              "pin": "+",
+              "hole": "TP2",
+              "connection": "pigtail",
+              "offsetMm": [
+                0,
+                -1.27
+              ]
+            },
+            {
+              "pin": "-",
+              "hole": "BM2",
+              "connection": "pigtail",
+              "offsetMm": [
+                0,
+                1.27
+              ]
+            }
+          ]
+        },
+        {
+          "instanceId": "resistor-top-1",
+          "reference": "R1",
+          "kind": "axial-resistor",
+          "manufacturer": "TE Connectivity (NEOHM)",
+          "manufacturerPartNumber": "CFR25J1K0",
+          "sourceUrl": "https://www.te.com/usa-en/product-2-1623930-9.html",
+          "bodyMm": {
+            "width": 6.8,
+            "height": 2.5
+          },
+          "positionPx": [
+            192.0689655172414,
+            95
+          ],
+          "pins": [
+            {
+              "pin": "1",
+              "hole": "A6",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                -5.08,
+                0
+              ]
+            },
+            {
+              "pin": "2",
+              "hole": "A10",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                5.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "instanceId": "resistor-bottom-1",
+          "reference": "R2",
+          "kind": "axial-resistor",
+          "manufacturer": "TE Connectivity (NEOHM)",
+          "manufacturerPartNumber": "CFR25J1K0",
+          "sourceUrl": "https://www.te.com/usa-en/product-2-1623930-9.html",
+          "bodyMm": {
+            "width": 6.8,
+            "height": 2.5
+          },
+          "positionPx": [
+            270.9655172413793,
+            115
+          ],
+          "pins": [
+            {
+              "pin": "1",
+              "hole": "C10",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                -5.08,
+                0
+              ]
+            },
+            {
+              "pin": "2",
+              "hole": "C14",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                5.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "instanceId": "resistor-branch-1",
+          "reference": "R3",
+          "kind": "axial-resistor",
+          "manufacturer": "TE Connectivity (NEOHM)",
+          "manufacturerPartNumber": "CFR25J1K0",
+          "sourceUrl": "https://www.te.com/usa-en/product-2-1623930-9.html",
+          "bodyMm": {
+            "width": 6.8,
+            "height": 2.5
+          },
+          "positionPx": [
+            270.9655172413793,
+            135
+          ],
+          "pins": [
+            {
+              "pin": "1",
+              "hole": "E10",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                -5.08,
+                0
+              ]
+            },
+            {
+              "pin": "2",
+              "hole": "E14",
+              "connection": "direct",
+              "leadDiameterMm": 0.54,
+              "offsetMm": [
+                5.08,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
   "pcbFabrication": {
     "board": {
       "widthMm": 36,

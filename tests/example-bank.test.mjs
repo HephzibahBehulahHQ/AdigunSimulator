@@ -776,6 +776,12 @@ test('5 V Parallel Resistor Load exports its exact external supply, resistor pad
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="resistor-branch-1"/);
  assert.deepEqual(project.pcbFabrication.physicalEvidence.map(item=>item.reference),['J1','R1','R2','R3']);
  for(const view of ['breadboard','schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ const getPartPins=id=>findLibraryPart(id)?.pins??[];
+ assert.equal(validateBreadboardTopology(project,{getPartPins}).state,'complete');
+ assert.equal(validateBreadboardAssembly(project,{getPartPins}).state,'complete');
+ const resistors=project.breadboard.assembly.packages.filter(part=>part.kind==='axial-resistor');
+ assert.equal(resistors.length,3);
+ assert.ok(resistors.every(part=>part.manufacturerPartNumber==='CFR25J1K0'&&part.pins.every(pin=>pin.leadDiameterMm===0.54)));
  const fabrication=exportPcbFabrication(project);
  assert.equal(fabrication.status,'passed');
  const drill=fabrication.files['board-PTH.drl'];
