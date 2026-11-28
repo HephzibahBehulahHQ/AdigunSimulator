@@ -77,8 +77,8 @@
       { "instanceId": "inductor-1", "reference": "L1", "footprint": "Wurth_7447471104_WE-TIS_radial_D11_P5.00mm", "technology": "through-hole", "manufacturer": "Würth Elektronik", "manufacturerPartNumber": "7447471104", "sourceUrl": "https://media.digikey.com/pdf/Data%20Sheets/Wurth%20Electronics%20PDFs/7447471104.pdf" }
     ],
     "pads": [
-      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "VCC", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
-      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.9 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "+", "number": "1", "bridgeEndpoint": "source-1:+", "netId": "VCC", "xMm": 4, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
+      { "instanceId": "source-1", "reference": "J1", "pin": "-", "number": "2", "bridgeEndpoint": "source-1:-", "netId": "GND", "xMm": 4, "yMm": 7.54, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1.02 },
       { "instanceId": "resistor-1", "reference": "R1", "pin": "1", "number": "1", "bridgeEndpoint": "resistor-1:1", "netId": "VCC", "xMm": 15, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "resistor-1", "reference": "R1", "pin": "2", "number": "2", "bridgeEndpoint": "resistor-1:2", "netId": "RL_NODE", "xMm": 25, "yMm": 5, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 0.8 },
       { "instanceId": "inductor-1", "reference": "L1", "pin": "1", "number": "1", "bridgeEndpoint": "inductor-1:1", "netId": "RL_NODE", "xMm": 37.5, "yMm": 8, "technology": "through-hole", "diameterMm": 1.8, "drillMm": 1 },
