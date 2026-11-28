@@ -113,6 +113,10 @@ test('12 V parallel load maps sourced resistors and routes its PCB',async()=>{
  assert.deepEqual(project.pcbFabrication.physicalEvidence.map(item=>item.manufacturerPartNumber),['TSW-102-07-T-S','MRS25000C1001FCT00','MRS25000C2001FCT00','MRS25000C3001FCT00']);
  const exported=exportPcbFabrication(project);assert.equal(exported.status,'passed');assert.match(exported.files['BOM.csv'],/MRS25000C3001FCT00/);assert.match(exported.files['board-F_Cu.gbr'],/M02\*/);
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="resistor-branch-1"/);assert.ok(renderBreadboardAssemblySvg(project).includes('resistor-branch-1'));
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0008000000\n${tool}\nX0004000000Y0010540000\n`));
 });
 test('5 V pushbutton LED reconciles its breadboard, PCB, scope, and fabrication exports',async()=>{
  const entry=index.entries.find(item=>item.file==='003-pushbutton-led.adigun.json');
