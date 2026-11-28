@@ -465,7 +465,10 @@ test('555 blinker maps all timer pins and its supply bypass to exported PCB pads
  assert.match(exported.files['BOM.csv'],/NE555P/);
  assert.match(exported.files['BOM.csv'],/B32529C1104K189/);
  for(const layer of ['F','B'])assert.match(exported.files[`board-${layer}_Cu.gbr`],/M02\*/);
- assert.match(exported.files['board-PTH.drl'],/T01/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
  const analysis=runProjectAnalysis(project);
  assert.equal(analysis.state,'complete');
  assert.equal(analysis.scopeRecording.preferredNet,'OUTPUT');
