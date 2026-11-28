@@ -792,7 +792,12 @@ test('NE556 example uses the exact 14-pin package and exports both routed copper
  const exported=exportPcbFabrication(project);
  assert.equal(exported.status,'passed');
  assert.match(exported.files['BOM.csv'],/NE556N/);
- assert.match(exported.files['board-PTH.drl'],/T01/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ for(const point of ['X0005000000Y0007000000','X0005000000Y0009540000']){
+  assert.ok(drill.includes(`${tool}\n${point}\n`),point);
+ }
  for(const layer of ['F','B'])assert.match(exported.files[`board-${layer}_Cu.gbr`],/M02\*/);
 });
 test('5 V RL step response maps a current-rated radial inductor across BB400 and PCB',async()=>{
