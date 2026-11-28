@@ -794,6 +794,10 @@ test('5 V supercapacitor hold-up maps its BB400 assembly, scope and routed PCB',
  const failed=runProjectAnalysis(disconnected);assert.equal(failed.state,'blocked');assert.equal(failed.scopeRecording,undefined);
  const exported=exportPcbFabrication(project);assert.equal(exported.status,'passed');assert.match(exported.files['BOM.csv'],/LP055105A/);assert.match(exported.files['board-F_Cu.gbr'],/X/);assert.match(exported.files['board-PTH.drl'],/T01/);
  assert.match(renderPcbPreviewSvg(project),/data-pcb-footprint="cap-1"/);assert.match(renderBreadboardAssemblySvg(project),/radial-capacitor/);
+ const drill=exported.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
 });
 test('5 V Parallel Resistor Load exports its exact external supply, resistor pads and net routes',async()=>{
  const entry=index.entries.find(item=>item.file==='004-parallel-resistor-load.adigun.json');
