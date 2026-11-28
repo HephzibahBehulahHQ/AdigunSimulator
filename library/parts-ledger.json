@@ -343459,7 +343459,20 @@
           "unit": "mm"
         }
       ],
-      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md",
+      "footprintEvidence": {
+        "sourceUrl": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "assetPath": "library/assets/footprints/samtec.tsw-105-07-t-s/footprint.json",
+        "drawing": "Samtec recommended single-row PCB hole layout.",
+        "designNote": "The 2.54 mm pitch and 1.02 mm nominal holes follow Samtec. The 1.8 mm copper diameter is educational. Finished-hole fit review remains open."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-105-07-t-s/footprint.json",
+        "sha256": "abde0537ad7c0cd502d607c397cefee4b0bed3e11e0b654092722e67406bf419",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "samtec.tsw-106-07-t-s",
@@ -343534,7 +343547,20 @@
           "unit": "mm"
         }
       ],
-      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md",
+      "footprintEvidence": {
+        "sourceUrl": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "assetPath": "library/assets/footprints/samtec.tsw-106-07-t-s/footprint.json",
+        "drawing": "Samtec recommended single-row PCB hole layout.",
+        "designNote": "The 2.54 mm pitch and 1.02 mm nominal holes follow Samtec. The 1.8 mm copper diameter is educational. Finished-hole fit review remains open."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-106-07-t-s/footprint.json",
+        "sha256": "4f9cacfce13a1eb82803b423c11ef1574a702e7e29ca61d9502e10171dee1fab",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "samtec.tsw-108-07-t-s",
@@ -343615,7 +343641,20 @@
           "unit": "mm"
         }
       ],
-      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md",
+      "footprintEvidence": {
+        "sourceUrl": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "assetPath": "library/assets/footprints/samtec.tsw-108-07-t-s/footprint.json",
+        "drawing": "Samtec recommended single-row PCB hole layout.",
+        "designNote": "The 2.54 mm pitch and 1.02 mm nominal holes follow Samtec. The 1.8 mm copper diameter is educational. Finished-hole fit review remains open."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-108-07-t-s/footprint.json",
+        "sha256": "bd733737fb34e1534f3bb3db2e06c79119a8aca4ae0ade512d535afcbf07e5d1",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "samtec.tsw-110-07-t-s",
@@ -343702,7 +343741,20 @@
           "unit": "mm"
         }
       ],
-      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md"
+      "evidenceNote": "library/evidence/samtec.tsw-single-row-candidates.md",
+      "footprintEvidence": {
+        "sourceUrl": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-x-x-xx-xxx-footprint.pdf",
+        "assetPath": "library/assets/footprints/samtec.tsw-110-07-t-s/footprint.json",
+        "drawing": "Samtec recommended single-row PCB hole layout.",
+        "designNote": "The 2.54 mm pitch and 1.02 mm nominal holes follow Samtec. The 1.8 mm copper diameter is educational. Finished-hole fit review remains open."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-110-07-t-s/footprint.json",
+        "sha256": "09f7f87c77b7b86c5a45a06264d23614e231a77b39fd433736c5e4e37333c269",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"

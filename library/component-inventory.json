@@ -8,7 +8,7 @@
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1606,
-    "manufacturerRecordsWithFootprintAssets": 1586,
+    "manufacturerRecordsWithFootprintAssets": 1590,
     "manufacturerRecordsWithSupportedRuntimeModels": 4,
     "byKind": {
       "generic-or-virtual-definition": 289,
@@ -836710,7 +836710,13 @@
         }
       ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-105-07-t-s/footprint.json",
+        "sha256": "abde0537ad7c0cd502d607c397cefee4b0bed3e11e0b654092722e67406bf419",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -836731,7 +836737,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
@@ -836744,7 +836749,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "SYMBOL_ASSET_EVIDENCE",
@@ -836752,7 +836756,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -836803,7 +836807,13 @@
         }
       ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-106-07-t-s/footprint.json",
+        "sha256": "4f9cacfce13a1eb82803b423c11ef1574a702e7e29ca61d9502e10171dee1fab",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -836824,7 +836834,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
@@ -836837,7 +836846,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "SYMBOL_ASSET_EVIDENCE",
@@ -836845,7 +836853,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -836908,7 +836916,13 @@
         }
       ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-108-07-t-s/footprint.json",
+        "sha256": "bd733737fb34e1534f3bb3db2e06c79119a8aca4ae0ade512d535afcbf07e5d1",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -836929,7 +836943,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
@@ -836942,7 +836955,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "SYMBOL_ASSET_EVIDENCE",
@@ -836950,7 +836962,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -837025,7 +837037,13 @@
         }
       ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-110-07-t-s/footprint.json",
+        "sha256": "09f7f87c77b7b86c5a45a06264d23614e231a77b39fd433736c5e4e37333c269",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -837046,7 +837064,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
@@ -837059,7 +837076,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "SYMBOL_ASSET_EVIDENCE",
@@ -837067,7 +837083,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     }
