@@ -280,7 +280,10 @@ test('RC high-pass maps its series capacitor and output resistor across physical
  assert.equal(exports.status,'passed');
  assert.match(exports.files['BOM.csv'],/UES1E101MPM/);
  assert.match(exports.files['board-F_Cu.gbr'],/M02\*/);
- assert.match(exports.files['board-PTH.drl'],/T01/);
+ const drill=exports.files['board-PTH.drl'];
+ const tool=drill.match(/^(T\d+)C1\.02$/m)?.[1];
+ assert.ok(tool);
+ assert.ok(drill.includes(`${tool}\nX0004000000Y0005000000\n${tool}\nX0004000000Y0007540000\n`));
  const analysis=runProjectAnalysis(project);
  assert.equal(analysis.state,'complete');
  assert.equal(analysis.scopeRecording.preferredNet,'HP_OUT');
