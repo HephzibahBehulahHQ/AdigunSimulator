@@ -343755,6 +343755,3882 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
       }
+    },
+    {
+      "id": "littelfuse.smbj5.0a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ5.0A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj5.0ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ5.0CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj6.0a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ6.0A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj6.0ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ6.0CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj6.5a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ6.5A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj6.5ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ6.5CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj7.0a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ7.0A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj7.0ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ7.0CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj7.5a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ7.5A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj7.5ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ7.5CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj8.0a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ8.0A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj8.0ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ8.0CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj8.5a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ8.5A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj8.5ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ8.5CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8.5,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj9.0a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ9.0A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj9.0ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ9.0CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj10a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ10A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 10,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj10ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ10CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 10,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj11a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ11A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 11,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj11ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ11CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 11,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj12a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ12A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj12ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ12CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj13a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ13A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 13,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj13ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ13CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 13,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj14a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ14A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 14,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj14ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ14CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 14,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj15a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ15A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj15ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ15CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj16a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ16A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 16,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj16ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ16CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 16,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj17a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ17A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 17,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj17ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ17CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 17,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj18a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ18A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 18,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj18ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ18CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 18,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj20a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ20A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 20,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj20ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ20CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 20,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj22a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ22A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 22,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj22ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ22CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 22,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj24a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ24A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj24ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ24CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj26a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ26A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 26,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj26ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ26CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 26,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj28a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ28A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 28,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj28ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ28CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 28,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj30a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ30A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 30,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj30ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ30CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 30,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj33a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ33A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 33,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj33ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ33CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 33,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj36a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ36A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 36,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj36ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ36CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 36,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj40a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ40A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 40,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj40ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ40CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 40,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj43a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ43A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 43,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj43ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ43CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 43,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj45a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ45A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 45,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj45ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ45CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 45,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj48a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ48A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 48,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj48ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ48CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 48,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj51a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ51A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 51,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj51ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ51CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 51,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj54a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ54A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 54,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj54ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ54CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 54,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj58a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ58A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 58,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj58ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ58CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 58,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj60a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ60A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 60,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj60ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ60CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 60,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj64a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ64A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 64,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj64ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ64CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 64,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj70a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ70A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 70,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj70ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ70CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 70,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj75a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ75A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 75,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj75ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ75CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 75,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj78a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ78A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 78,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj78ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ78CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 78,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj85a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ85A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 85,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj85ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ85CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 85,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj90a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ90A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 90,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj90ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ90CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 90,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj100a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ100A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 100,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj100ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ100CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 100,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj110a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ110A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 110,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj110ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ110CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 110,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj120a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ120A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 120,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj120ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ120CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 120,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj130a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ130A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 130,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj130ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ130CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 130,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj150a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ150A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 150,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj150ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ150CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 150,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj160a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ160A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 160,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj160ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ160CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 160,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj170a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ170A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 170,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj170ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ170CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 170,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj180a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ180A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 180,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj180ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ180CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 180,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj188a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ188A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 188,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj188ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ188CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 188,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj200a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ200A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 200,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj200ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ200CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 200,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj220a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ220A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 220,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj220ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ220CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 220,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj250a",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ250A",
+      "category": "Protection and related devices",
+      "type": "Unidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 250,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
+    },
+    {
+      "id": "littelfuse.smbj250ca",
+      "manufacturer": "Littelfuse",
+      "manufacturerPartNumber": "SMBJ250CA",
+      "category": "Protection and related devices",
+      "type": "Bidirectional TVS diode",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "package": "DO-214AA (SMB)",
+      "datasheet": {
+        "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+        "title": "Littelfuse SMBJ series datasheet, revision JC.07/04/25 v4",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e",
+          "kind": "manufacturer-electrical-characteristics-and-ordering-table"
+        }
+      ],
+      "packageEvidence": {
+        "package": "DO-214AA (SMB)",
+        "pinCount": 2,
+        "sourceUrl": "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+      },
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 250,
+          "unit": "V"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "No manufacturer transient model has been evaluated for this order code."
+      },
+      "evidenceNote": "library/evidence/littelfuse.smbj-protection.md"
     }
   ],
   "lastUpdated": "2026-11-13"
