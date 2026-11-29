@@ -355463,7 +355463,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355480,7 +355480,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-600bwrg",
@@ -355502,7 +355512,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355519,7 +355529,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-600crg",
@@ -355541,7 +355561,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355558,7 +355578,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-600cwrg",
@@ -355580,7 +355610,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355597,7 +355627,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-600swrg",
@@ -355619,7 +355659,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355636,7 +355676,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-800brg",
@@ -355658,7 +355708,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355675,7 +355725,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-800bwrg",
@@ -355697,7 +355757,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355714,7 +355774,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-800cwrg",
@@ -355736,7 +355806,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355753,7 +355823,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.bta16-800swrg",
@@ -355775,7 +355855,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. BTA16 has an insulated tab. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355792,7 +355872,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-600brg",
@@ -355814,7 +355904,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355831,7 +355921,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-600bwrg",
@@ -355853,7 +355953,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355870,7 +355970,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-600crg",
@@ -355892,7 +356002,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355909,7 +356019,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-600cwrg",
@@ -355931,7 +356051,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355948,7 +356068,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-600swrg",
@@ -355970,7 +356100,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -355987,7 +356117,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-800brg",
@@ -356009,7 +356149,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356026,7 +356166,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-800bwrg",
@@ -356048,7 +356198,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356065,7 +356215,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-800cwrg",
@@ -356087,7 +356247,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356104,7 +356264,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.btb16-800swrg",
@@ -356126,7 +356296,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The BTB16 tab is electrically tied to A2. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356143,7 +356313,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1610-600g-tr",
@@ -356165,7 +356345,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356182,7 +356362,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1610-800g-tr",
@@ -356204,7 +356394,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356221,7 +356411,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1635-600g-tr",
@@ -356243,7 +356443,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356260,7 +356460,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1635-800g-tr",
@@ -356282,7 +356492,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356299,7 +356509,17 @@
           "value": 800,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1650-600g-tr",
@@ -356321,7 +356541,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356338,7 +356558,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     },
     {
       "id": "st.t1635-600g",
@@ -356360,7 +356590,7 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
+      "evidenceNote": "DS2114 Rev 11 p. 1 shows A1, A2 and G in lead order. The A2 tab connects to the large land in Figure 15. The center lead has no separate PCB land. Table 9 identifies the order code and package. Figures 16–17 identify the voltage suffix.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
@@ -356377,7 +356607,17 @@
           "value": 600,
           "unit": "V"
         }
-      ]
+      ],
+      "symbolPinMap": {
+        "1": "A1",
+        "2": "A2",
+        "3": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "input"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
