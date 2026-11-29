@@ -6,7 +6,7 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12268,
     "verifiedManufacturerRecords": 0,
-    "manufacturerRecordsReadyForHumanReview": 59,
+    "manufacturerRecordsReadyForHumanReview": 62,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
     "manufacturerRecordsWithSupportedRuntimeModels": 116,
@@ -17,8 +17,8 @@
       "manufacturer-record": 12268
     },
     "manufacturerByStatus": {
-      "in-review": 59,
-      "candidate": 12209
+      "in-review": 62,
+      "candidate": 12206
     }
   },
   "records": [
@@ -834514,16 +834514,13 @@
         "https://assets.nexperia.com/documents/package-information/SOT89.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
       }
@@ -834590,16 +834587,13 @@
         "https://assets.nexperia.com/documents/package-information/SOT89.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
       }
@@ -834666,16 +834660,13 @@
         "https://assets.nexperia.com/documents/package-information/SOT89.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
       }
