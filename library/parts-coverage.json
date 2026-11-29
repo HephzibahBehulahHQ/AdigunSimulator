@@ -238,20 +238,12 @@
       "currentStatus": "candidate",
       "readyForHumanReview": false,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
         "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
       "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "VERIFIED_EVIDENCE"
+        "LIFECYCLE_EVIDENCE"
       ]
     },
     {

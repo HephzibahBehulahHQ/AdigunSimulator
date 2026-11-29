@@ -734,6 +734,37 @@
         "1": "1",
         "2": "2",
         "3": "3"
+      },
+      "package": "TO-92-3 LF",
+      "modelStatus": "not-modelled",
+      "warnings": [
+        "40 V collector-emitter voltage and 200 mA continuous collector current are absolute maximum ratings. Check dissipation and safe operating area for the intended circuit."
+      ],
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a TO-92 breakout or form the leads to fit the selected solderless board after verifying emitter, base, and collector order. Direct hole placement is unqualified.",
+        "operatingLimits": [
+          "Apply the manufacturer limits and thermal derating for the actual circuit."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "2N3904BU NPN transistor",
+          "description": "General-purpose NPN transistor in a through-hole TO-92 package."
+        },
+        "de": {
+          "name": "2N3904BU NPN-Transistor",
+          "description": "NPN-Transistor für allgemeine Anwendungen im bedrahteten TO-92-Gehäuse."
+        },
+        "yo": {
+          "name": "2N3904BU transísítọ̀ NPN",
+          "description": "Transísítọ̀ NPN fún ìlò gbogbogbò nínú àpò TO-92 tí a ń fi sínú ihò."
+        },
+        "pcm": {
+          "name": "2N3904BU NPN transistor",
+          "description": "NPN transistor for general use. E get TO-92 legs wey dey pass through hole."
+        }
       }
     },
     {
