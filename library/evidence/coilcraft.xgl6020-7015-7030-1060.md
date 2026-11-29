@@ -9,7 +9,7 @@ The manufacturer series tables list the selected MEC order codes and their nomin
 | [XGL7030](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl7030/) | 14 | 0.24–18 µH |
 | [XGL1060](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl1060/) | 11 | 1–10 µH |
 
-Lifecycle evidence, native mapping, model validation and independent review remain pending.
+Studio supports schematic and PCB placement for all 46 order codes. Placement tests compare each code’s pads and package outline against its checksummed footprint asset. Physical breadboard placement requires a breakout with verified continuity. Lifecycle evidence, model validation, and independent review remain pending.
 
 ## PCB mapping
 
