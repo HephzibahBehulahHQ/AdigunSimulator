@@ -717849,7 +717849,8 @@
       },
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "reason": "Document 267 yields 0.1380 µH port inductance at 1 MHz, below the 0.216 µH lower limit in the series specification. Corrected coefficients or manufacturer clarification are needed.",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf"
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
