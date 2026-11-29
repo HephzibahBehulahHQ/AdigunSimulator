@@ -3070,16 +3070,24 @@
       "verificationStatus": "candidate",
       "package": "TO-92 TO",
       "datasheet": {
-        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP970X-Data-Sheet-DS20001942.pdf",
-        "title": "MCP970X Low-Power Linear Active Thermistor ICs",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP970X-Family-Data-Sheet-DS20001942.pdf",
+        "title": "Microchip MCP970X Family Data Sheet (DS20001942L)",
         "accessedAt": "2026-11-29",
-        "sha256": "20c4b105afd1be242aff84061e0d9b9e8c241015773ae05ec9a149d5c9b2bc20",
-        "sha256Bytes": 592840
+        "sha256": "5b0e0efe173d5fdaf72c31e697591b0b1cacbd440ec6ba95d742fd587c7aff33",
+        "sha256Bytes": 599186
       },
       "manufacturerSources": [
         {
           "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP970X-Data-Sheet-DS20001942.pdf",
           "kind": "manufacturer-datasheet-and-package-drawing"
+        },
+        {
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP970X-Family-Data-Sheet-DS20001942.pdf",
+          "kind": "manufacturer-datasheet-revision-l"
+        },
+        {
+          "url": "https://www.microchip.com/en-us/product/MCP9700A",
+          "kind": "manufacturer-family-product-page"
         }
       ],
       "packageEvidence": {
