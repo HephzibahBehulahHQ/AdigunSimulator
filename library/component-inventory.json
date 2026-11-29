@@ -12268,8 +12268,8 @@
       },
       "viewSupport": {
         "breadboard": {
-          "compatible": false,
-          "adapter": "Use a TO-92 breakout or form the leads to fit the selected solderless board after verifying emitter, base, and collector order. Direct hole placement is unqualified.",
+          "compatible": true,
+          "adapter": "Supported with the existing mapped TO-92 arrangement. Confirm emitter, base, and collector hole assignments and verify the leads fit the selected board before assembly.",
           "operatingLimits": [
             "Apply the manufacturer limits and thermal derating for the actual circuit."
           ]
