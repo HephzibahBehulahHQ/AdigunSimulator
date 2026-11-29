@@ -341416,7 +341416,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341449,7 +341452,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx51-10-115",
@@ -341493,7 +341531,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341526,7 +341567,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51-10,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51-10,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51-10,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51-10,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx51-16-115",
@@ -341570,7 +341646,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341603,7 +341682,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51-16,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51-16,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51-16,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51-16,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx53-115",
@@ -341647,7 +341761,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341680,7 +341797,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX53,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX53,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX53,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX53,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx53-10-115",
@@ -341724,7 +341876,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341757,7 +341912,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX53-10,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX53-10,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX53-10,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX53-10,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx53-16-115",
@@ -341801,7 +341991,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341834,7 +342027,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX53-16,115 PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX53-16,115 PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX53-16,115 transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX53-16,115 PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx56-10-qx",
@@ -341878,7 +342106,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341911,7 +342142,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D01"
+      "typeCode": "D01",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX56-10-QX NPN transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX56-10-QX NPN-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX56-10-QX transísítọ̀ NPN",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX56-10-QX NPN transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx56-16-qx",
@@ -341955,7 +342221,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -341988,7 +342257,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D01"
+      "typeCode": "D01",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX56-16-QX NPN transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX56-16-QX NPN-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX56-16-QX transísítọ̀ NPN",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX56-16-QX NPN transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx56-qx",
@@ -342032,7 +342336,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -342065,7 +342372,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D01"
+      "typeCode": "D01",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX56-QX NPN transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX56-QX NPN-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX56-QX transísítọ̀ NPN",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX56-QX NPN transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx51-10-qx",
@@ -342109,7 +342451,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -342142,7 +342487,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51-10-QX PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51-10-QX PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51-10-QX transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51-10-QX PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx51-16-qx",
@@ -342186,7 +342566,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -342219,7 +342602,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51-16-QX PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51-16-QX PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51-16-QX transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51-16-QX PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcx51-qx",
@@ -342263,7 +342681,10 @@
       },
       "breadboard": {
         "compatible": false,
-        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+        "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+        "operatingLimits": [
+          "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+        ]
       },
       "packageEvidence": {
         "package": "SOT89 (SC-62)",
@@ -342296,7 +342717,42 @@
           "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
-      "typeCode": "D02"
+      "typeCode": "D02",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
+      "warnings": [
+        "Absolute limits depend on circuit and thermal conditions. Check safe operating area and derating for the exact part."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "BCX51-QX PNP transistor",
+          "description": "Medium-power bipolar transistor in a surface-mount SOT89 package."
+        },
+        "de": {
+          "name": "BCX51-QX PNP-Transistor",
+          "description": "Bipolartransistor mittlerer Leistung im SOT89-SMD-Gehäuse."
+        },
+        "yo": {
+          "name": "BCX51-QX transísítọ̀ PNP",
+          "description": "Transísítọ̀ alágbára àárín nínú àpò SOT89 fún fífi sórí pátákó."
+        },
+        "pcm": {
+          "name": "BCX51-QX PNP transistor",
+          "description": "Medium-power transistor wey dey mount on top board for SOT89 package."
+        }
+      }
     },
     {
       "id": "nexperia.bcp51-115",
