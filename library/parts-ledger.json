@@ -360605,7 +360605,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -360698,7 +360698,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SA56-11EWA",
+          "description": "Common-anode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SA56-11EWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Anode."
+        },
+        "yo": {
+          "name": "SA56-11EWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú ánóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SA56-11EWA",
+          "description": "One-digit seven-segment LED display wey share one anode."
+        }
+      }
     },
     {
       "id": "kingbright.sa56-11srwa",
@@ -360727,7 +360758,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -360820,7 +360851,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SA56-11SRWA",
+          "description": "Common-anode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SA56-11SRWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Anode."
+        },
+        "yo": {
+          "name": "SA56-11SRWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú ánóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SA56-11SRWA",
+          "description": "One-digit seven-segment LED display wey share one anode."
+        }
+      }
     },
     {
       "id": "kingbright.sa56-11ywa",
@@ -360849,7 +360911,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -360942,7 +361004,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SA56-11YWA",
+          "description": "Common-anode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SA56-11YWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Anode."
+        },
+        "yo": {
+          "name": "SA56-11YWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú ánóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SA56-11YWA",
+          "description": "One-digit seven-segment LED display wey share one anode."
+        }
+      }
     },
     {
       "id": "kingbright.sa56-11gwa",
@@ -360971,7 +361064,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -361064,7 +361157,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SA56-11GWA",
+          "description": "Common-anode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SA56-11GWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Anode."
+        },
+        "yo": {
+          "name": "SA56-11GWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú ánóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SA56-11GWA",
+          "description": "One-digit seven-segment LED display wey share one anode."
+        }
+      }
     },
     {
       "id": "kingbright.sc56-11ewa",
@@ -361093,7 +361217,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -361186,7 +361310,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SC56-11EWA",
+          "description": "Common-cathode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SC56-11EWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Kathode."
+        },
+        "yo": {
+          "name": "SC56-11EWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú kátóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SC56-11EWA",
+          "description": "One-digit seven-segment LED display wey share one cathode."
+        }
+      }
     },
     {
       "id": "kingbright.sc56-11srwa",
@@ -361215,7 +361370,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -361308,7 +361463,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SC56-11SRWA",
+          "description": "Common-cathode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SC56-11SRWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Kathode."
+        },
+        "yo": {
+          "name": "SC56-11SRWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú kátóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SC56-11SRWA",
+          "description": "One-digit seven-segment LED display wey share one cathode."
+        }
+      }
     },
     {
       "id": "kingbright.sc56-11ywa",
@@ -361337,7 +361523,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -361430,7 +361616,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SC56-11YWA",
+          "description": "Common-cathode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SC56-11YWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Kathode."
+        },
+        "yo": {
+          "name": "SC56-11YWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú kátóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SC56-11YWA",
+          "description": "One-digit seven-segment LED display wey share one cathode."
+        }
+      }
     },
     {
       "id": "kingbright.sc56-11gwa",
@@ -361459,7 +361676,7 @@
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "reason": "Studio supports a bounded single-segment DC fixture at the datasheet test point. Full I–V, brightness, and multiplexing behavior remain unqualified."
       },
       "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
       "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
@@ -361552,7 +361769,38 @@
           "value": 10,
           "unit": "µA"
         }
-      ]
+      ],
+      "typeCode": "I03",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+        "operatingLimits": [
+          "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+        ]
+      },
+      "warnings": [
+        "Check common-terminal polarity before applying power. Use the exact variant ratings for segment current and multiplexing duty cycle."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "SC56-11GWA",
+          "description": "Common-cathode single-digit seven-segment LED display."
+        },
+        "de": {
+          "name": "SC56-11GWA",
+          "description": "Einstellige LED-Siebensegmentanzeige mit gemeinsamer Kathode."
+        },
+        "yo": {
+          "name": "SC56-11GWA",
+          "description": "Àfihàn LED oníṣẹ́ǹtì méje fún nọ́ńbà kan, pẹ̀lú kátóòdù àjọlò."
+        },
+        "pcm": {
+          "name": "SC56-11GWA",
+          "description": "One-digit seven-segment LED display wey share one cathode."
+        }
+      }
     },
     {
       "id": "st.bta16-600brg",

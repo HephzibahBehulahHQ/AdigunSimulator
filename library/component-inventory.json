@@ -846946,7 +846946,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846965,22 +846971,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847071,7 +847067,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847090,22 +847092,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847196,7 +847188,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847215,22 +847213,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847321,7 +847309,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847340,22 +847334,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847446,7 +847430,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847465,22 +847455,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847571,7 +847551,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847590,22 +847576,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847696,7 +847672,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847715,22 +847697,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
@@ -847821,7 +847793,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify an adapter or breadboard mapping for the 15.24 mm row spacing and check continuity for all ten pins.",
+          "operatingLimits": [
+            "Use a series current-limiting resistor and check the exact variant’s current and pulse limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847840,22 +847818,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
