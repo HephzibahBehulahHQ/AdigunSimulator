@@ -20,9 +20,9 @@ test("BSS138BK candidate footprint matches the sourced SOT23 pin and reflow geom
   assert.equal(record.footprintPadMap["3"], "3");
   assert.equal(record.modelStatus, "not-modelled");
   const readiness = getPartVerificationReadiness(record);
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(readiness.verified, false);
-  assert.ok(readiness.missingEvidenceCodes.includes("DATASHEET_CHECKSUM"));
+  assert.equal(readiness.readyForHumanReview, true);
   assert.ok(readiness.missingEvidenceCodes.includes("REVIEWER_IDENTITY"));
   assert.ok(footprint.limitations.some((note) => /center coordinates are reconstructed/.test(note)));
 });

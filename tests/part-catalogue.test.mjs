@@ -14,22 +14,22 @@ test("manufacturer evidence shows BCP pad identities and the breadboard adapter 
   assert.equal(summary.simulationStatus, "not-modelled");
 });
 
-test("manufacturer evidence search returns exact records without promoting candidates", () => {
+test("manufacturer evidence search returns the exact BSS138BK record queued for review", () => {
   const matches = searchManufacturerParts("bss138bk").filter(record => record.id === "nexperia.bss138bk");
   assert.equal(matches.length, 1);
   assert.equal(matches[0].id, "nexperia.bss138bk");
   const summary = getManufacturerPartEvidenceSummary(matches[0]);
-  assert.equal(summary.status, "candidate");
+  assert.equal(summary.status, "in-review");
   assert.equal(summary.verified, false);
   assert.equal(summary.requiresHumanReview, true);
   assert.equal(summary.simulationStatus, "not-modelled");
-  assert.ok(summary.evidenceBlockerCodes.includes("DATASHEET_CHECKSUM"));
-  assert.equal(summary.readyForHumanReview, false);
-  assert.equal(summary.evidenceBlocked, true);
+  assert.deepEqual(summary.evidenceBlockerCodes, []);
+  assert.equal(summary.readyForHumanReview, true);
+  assert.equal(summary.evidenceBlocked, false);
   assert.ok(summary.pinMap.length > 0);
   assert.ok(summary.ratings.length > 0);
   assert.equal(summary.footprintEvidencePath, matches[0].footprintEvidence.assetPath);
-  assert.equal(summary.datasheetChecksumPresent, false);
+  assert.equal(summary.datasheetChecksumPresent, true);
 });
 
 test("manufacturer evidence browser provides a searchable review snapshot for every ledger record", () => {
