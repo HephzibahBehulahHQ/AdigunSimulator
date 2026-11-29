@@ -359305,7 +359305,16 @@
           "nominalHoleMm": 1.143,
           "nominalPadMm": 1.651,
           "status": "unqualified",
-          "limit": "Padstyle dimensions are interpreted as mils. The preview gives no finished-hole tolerance, annular ring allowance, or guaranteed lead fit."
+          "limit": "Padstyle dimensions are interpreted as mils. The preview gives no finished-hole tolerance, annular ring allowance, or guaranteed lead fit.",
+          "fitAssessment": {
+            "sourceUrl": "https://jlcpcb.com/capabilities/Capab",
+            "scope": "Example standard rigid PCB plated-hole process",
+            "lowerHoleToleranceMm": 0.08,
+            "minimumFinishedHoleMm": 1.063,
+            "worstCaseLeadDiagonalMm": 1.124,
+            "result": "fails-worst-case-fit",
+            "note": "At the published lower tolerance, the hole is smaller than the conservative lead envelope before insertion clearance. Copper land qualification cannot resolve this hole-fit failure."
+          }
         }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
