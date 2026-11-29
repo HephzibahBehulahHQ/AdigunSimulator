@@ -693,3 +693,27 @@ test("B3F native placement preserves candidate pads and catches split contact ne
     assert.equal(validateProject(conflicting).errors.filter(error => error.rule === "SWITCH_FIXED_CONTACT_NET").length, 2);
   }
 });
+
+test("B3F PCB export rejects routed nets split across permanent contacts", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { createPcbRoute } = await import("../js/pcb-routing.mjs");
+  const { exportPcbFabrication } = await import("../js/pcb-export.mjs");
+  const fixture = addComponent(createEmptyProject(), "omron.b3f-1000");
+  const [{ instanceId }] = fixture.components;
+  const routePairs = pairs => {
+    let project = fixture;
+    for (const [a, b] of pairs) {
+      const startPad = instanceId + ":" + a;
+      const endPad = instanceId + ":" + b;
+      const routed = createPcbRoute(connectPins(project, startPad, endPad), { startPad, endPad });
+      assert.equal(routed.status, "complete");
+      project = routed.project;
+    }
+    return exportPcbFabrication(project);
+  };
+  assert.equal(routePairs([[1, 2], [3, 4]]).status, "passed");
+  const split = routePairs([[1, 3], [2, 4]]);
+  assert.equal(split.status, "blocked");
+  assert.deepEqual(split.files, {});
+  assert.equal(split.drc.errors.filter(error => error.includes("permanently connected")).length, 2);
+});
