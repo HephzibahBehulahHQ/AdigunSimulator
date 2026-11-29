@@ -616,14 +616,14 @@ test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported
   }
 });
 
-test("XGL40xx and XGL50xx order codes preserve pin identities and sourced copper in Studio", async () => {
+test("XGL40xx, XGL50xx and XGL60xx order codes preserve pin identities and sourced copper in Studio", async () => {
   const { createEmptyProject, addComponent, serializeProject, parseProject, findLibraryPart } = await import("../js/core.mjs");
   const { projectComponentsForView } = await import("../js/view-projection.mjs");
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const { readFile } = await import("node:fs/promises");
-  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0) surface mount$/.test(row.package));
-  assert.equal(rows.length, 81);
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0|60[36]0) surface mount$/.test(row.package));
+  assert.equal(rows.length, 122);
   for (const row of rows) {
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
     const [instance] = project.components;
