@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 65,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
-    "manufacturerRecordsWithSupportedRuntimeModels": 308,
+    "manufacturerRecordsWithSupportedRuntimeModels": 356,
     "manufacturerRecordsWithSchematicSupport": 510,
     "manufacturerRecordsWithPcbSupport": 448,
     "manufacturerRecordsWithBreadboardFitDiagnostic": 1819,
@@ -735579,8 +735579,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-820-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -735614,7 +735618,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735662,8 +735667,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-101-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -735697,7 +735706,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735745,8 +735755,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-201-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -735780,7 +735794,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735828,8 +735843,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-331-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -735863,7 +735882,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735911,8 +735931,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-471-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -735946,7 +735970,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735994,8 +736019,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-651-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -736029,7 +736058,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736077,8 +736107,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-801-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -736112,7 +736146,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736160,8 +736195,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -736195,7 +736234,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736243,8 +736283,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-142-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -736278,7 +736322,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736326,8 +736371,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3014-182-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/453eadd6-1089-47ed-80ac-b53003502e3f/spice_xgl3014.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3014/",
@@ -736361,7 +736410,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736409,8 +736459,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-101-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736444,7 +736498,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736492,8 +736547,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-181-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736527,7 +736586,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736575,8 +736635,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-281-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736610,7 +736674,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736658,8 +736723,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-301-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736693,7 +736762,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736741,8 +736811,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-401-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736776,7 +736850,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736824,8 +736899,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-561-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736859,7 +736938,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736907,8 +736987,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-681-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -736942,7 +737026,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -736990,8 +737075,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-851-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -737025,7 +737114,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737073,8 +737163,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -737108,7 +737202,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737156,8 +737251,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-152-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -737191,7 +737290,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737239,8 +737339,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-222-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -737274,7 +737378,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737322,8 +737427,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-820-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–750 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 750000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737357,7 +737466,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737405,8 +737515,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-900-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–750 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 750000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737440,7 +737554,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737488,8 +737603,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-101-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–600 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 600000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737523,7 +737642,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737571,8 +737691,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-201-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737606,7 +737730,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737654,8 +737779,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-331-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737689,7 +737818,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737737,8 +737867,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-401-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737772,7 +737906,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737820,8 +737955,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-521-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737855,7 +737994,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737903,8 +738043,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-621-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -737938,7 +738082,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -737986,8 +738131,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-821-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -738021,7 +738170,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738069,8 +738219,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -738104,7 +738258,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738152,8 +738307,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3512-122-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/76fb872a-4bdf-4dc0-a4e7-cf10ec6be9d1/spice_XGL3512.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/",
@@ -738187,7 +738346,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738235,8 +738395,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-900-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–650 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 650000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738270,7 +738434,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738318,8 +738483,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-101-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738353,7 +738522,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738401,8 +738571,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-181-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738436,7 +738610,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738484,8 +738659,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-221-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738519,7 +738698,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738567,8 +738747,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-331-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738602,7 +738786,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738650,8 +738835,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-451-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–500 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 500000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738685,7 +738874,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738733,8 +738923,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-561-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738768,7 +738962,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738816,8 +739011,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-681-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738851,7 +739050,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738899,8 +739099,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-821-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -738934,7 +739138,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -738982,8 +739187,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -739017,7 +739226,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739065,8 +739275,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-122-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -739100,7 +739314,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739148,8 +739363,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-332-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -739183,7 +739402,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739231,8 +739451,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3020-452-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/07eb89ee-dd31-48d1-ac3a-a348e70e6bf7/spice_xgl3020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3020/",
@@ -739266,7 +739490,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739314,8 +739539,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-152-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–300 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 300000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -739349,7 +739578,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739397,8 +739627,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-182-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–300 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 300000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -739432,7 +739666,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -739480,8 +739715,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl3515-222-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–300 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/50effbe4-c1a6-407c-9209-393afb726824/spice_XGL3515.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 300000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/",
@@ -739515,7 +739754,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
