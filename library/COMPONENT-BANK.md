@@ -38,4 +38,6 @@ The ledger contains 12,184 manufacturer records. It has 12,182 candidates, two i
 
 The D²PAK PCB regression places two ST triacs through Studio's native project API and joins their A2 tabs. It checks the preview net, the front copper Gerber apertures, and DRC rejection of missing copper and a route across the gate land. This fixture covers one routed net. Hardware qualification, simulation, and breakout mapping remain pending.
 
+The 24 ST triac records include qualification limits from DS2114 Tables 2–4 for on-state voltage, gate triggering by quadrant, and holding current. These are maximum ratings under the recorded test conditions. ST lists a version 7.0 PSpice library on its [T1635 product page](https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html). Before enabling runtime support, verify its license, exact subcircuit and terminal order, and results against the applicable checkpoints.
+
 The family targets cover 4,079 current records when each family is capped at its target. The other families need 7,321 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
