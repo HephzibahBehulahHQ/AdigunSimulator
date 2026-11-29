@@ -359272,7 +359272,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -359289,7 +359308,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805cv-dg",
@@ -359344,7 +359364,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -359361,7 +359400,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805cdt-tr",
@@ -359658,7 +359698,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -359675,7 +359734,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805abv",
@@ -359730,7 +359790,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -359747,7 +359826,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805abv-dg",
@@ -359802,7 +359882,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -359819,7 +359918,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805abd2t-tr",
@@ -359995,7 +360095,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -360012,7 +360131,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805acv",
@@ -360067,7 +360187,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360084,7 +360223,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805acv-dg",
@@ -360139,7 +360279,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360156,7 +360315,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7805acd2t-tr",
@@ -360328,7 +360488,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -360341,7 +360520,8 @@
         "sha256": "007c7c9021753fc43cb474f1e4deb386a20b5c28591b968c33e56d32ca24c3ee",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806cv",
@@ -360392,7 +360572,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360405,7 +360604,8 @@
         "sha256": "04917281b224cd7a568f8bd91167e7803d419b7e21e000b8460ab07cefb4a09a",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806cv-dg",
@@ -360456,7 +360656,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360469,7 +360688,8 @@
         "sha256": "8df620b4a06d997caadd22921bb02b5d075a96ffa100739a149192508296088a",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806cd2t-tr",
@@ -360641,7 +360861,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360654,7 +360893,8 @@
         "sha256": "378cd18a1de892d1534c1e44c90c51ee1e88f9fa94f31601489323e6b1501c1f",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806abv-dg",
@@ -360705,7 +360945,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360718,7 +360977,8 @@
         "sha256": "27ee20595fa993b86f0b19c36ba2ba0c133413f7516311d133d68837af443c4b",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806abd2t-tr",
@@ -360890,7 +361150,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360903,7 +361182,8 @@
         "sha256": "9defbe1bc584794f6f51e20fbde41836c156068c9cb4dec31856395030dbd441",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7806acv-dg",
@@ -360954,7 +361234,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -360967,7 +361266,8 @@
         "sha256": "6d417aaae5902317642bdb88af62b01008715daceedc4d4f1d7a034e049682ef",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808cv",
@@ -361018,7 +361318,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361031,7 +361350,8 @@
         "sha256": "148710889fe68d1ae127dccffed55af8944320b437f6d2a23cb0cd772aebc8c4",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808cv-dg",
@@ -361082,7 +361402,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361095,7 +361434,8 @@
         "sha256": "9f3bb11f16d4babf6ccba95a1e6a2926087bd8ab56b687d3deb9ce06ed6d51ed",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808cd2t-tr",
@@ -361267,7 +361607,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361280,7 +361639,8 @@
         "sha256": "7290e8685a30b2b4efcba7653cf7bbb4ac742eb4b0b13cdb1d3ee3103a2f9d61",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808abv-dg",
@@ -361331,7 +361691,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361344,7 +361723,8 @@
         "sha256": "61807e1b2675a151ee1359c261df71018cb6d3838852b1c9dbcd2b455dce7ac5",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808abd2t-tr",
@@ -361516,7 +361896,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361529,7 +361928,8 @@
         "sha256": "8f6c218198847adb03aa804b4b0001c61a0d8b140c0087c7897e8bfc746d5d79",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7808acv-dg",
@@ -361580,7 +361980,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361593,7 +362012,8 @@
         "sha256": "3224afe4d45a3e6fd780ac1b5c2805f8d04e0d363708c339d37bf909b2defb38",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809cv",
@@ -361644,7 +362064,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361657,7 +362096,8 @@
         "sha256": "ef27d521b320e45050b13a0c345a5b22eaf0b77ca54c792a247ece4dee54a4e3",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809cv-dg",
@@ -361708,7 +362148,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361721,7 +362180,8 @@
         "sha256": "0d5ab0fed98c98749da533c5b43b03c2b2a5426b8d24f15728fc10bf7e7dcda7",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809cd2t-tr",
@@ -361893,7 +362353,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -361906,7 +362385,8 @@
         "sha256": "e5182b647d7831d9939e2aeea222c5a4bdb908f26e1ec3e457ee4b53abeb3b3a",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809abv",
@@ -361957,7 +362437,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -361970,7 +362469,8 @@
         "sha256": "ecdefb701842273cbd99c50891a530a35ba7f6a927d6a695ae459039f0bfa859",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809abv-dg",
@@ -362021,7 +362521,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362034,7 +362553,8 @@
         "sha256": "b761cb4b0892ecbb11dec9ce870273bc547e57647fa5726f0639c78ae840f7ea",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7809abd2t-tr",
@@ -362206,7 +362726,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362219,7 +362758,8 @@
         "sha256": "fc1cccef89b6e1e86734654759b3e9edb767b4e2affec2ba7ecae0a4e9a094dc",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812cv",
@@ -362274,7 +362814,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362291,7 +362850,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812cv-dg",
@@ -362346,7 +362906,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362363,7 +362942,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812cd2t-tr",
@@ -362539,7 +363119,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -362556,7 +363155,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812abv",
@@ -362611,7 +363211,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362628,7 +363247,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812abv-dg",
@@ -362683,7 +363303,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362700,7 +363339,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812abd2t-tr",
@@ -362876,7 +363516,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362893,7 +363552,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812acv-dg",
@@ -362948,7 +363608,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -362965,7 +363644,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7812acd2t-tr",
@@ -363141,7 +363821,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363158,7 +363857,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815cv-dg",
@@ -363213,7 +363913,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363230,7 +363949,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815cd2t-tr",
@@ -363406,7 +364126,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -363423,7 +364162,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815abv",
@@ -363478,7 +364218,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363495,7 +364254,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815abv-dg",
@@ -363550,7 +364310,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363567,7 +364346,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815abd2t-tr",
@@ -363743,7 +364523,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363760,7 +364559,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815acv-dg",
@@ -363815,7 +364615,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -363832,7 +364651,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7815acd2t-tr",
@@ -364004,7 +364824,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364017,7 +364856,8 @@
         "sha256": "466cb89818a203878850858a8ae667a1a9c7f722114756711ecfd84f394a563c",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7818cv-dg",
@@ -364068,7 +364908,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364081,7 +364940,8 @@
         "sha256": "2c9636c9dc5206b2d9bf5854b36d106ddb8f598e0198de52137cc6f7de903b83",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824cv",
@@ -364136,7 +364996,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364153,7 +365032,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824cv-dg",
@@ -364208,7 +365088,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364225,7 +365124,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824cd2t-tr",
@@ -364401,7 +365301,26 @@
         "package": "TO-220FP",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing.",
+        "mechanicalLimits": {
+          "table": 21,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.2
+          ],
+          "leadWidthMm": [
+            0.75,
+            1
+          ],
+          "leadThicknessMm": [
+            0.45,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package.",
       "symbolPinLabels": {
@@ -364418,7 +365337,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824abv",
@@ -364473,7 +365393,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364490,7 +365429,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824abv-dg",
@@ -364545,7 +365485,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364562,7 +365521,8 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824acv",
@@ -364613,7 +365573,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364626,7 +365605,8 @@
         "sha256": "d4f60f081033d5d0e2843c6ab56b5257eae94bcc90cc2834ecf9ad1a24a78471",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7824acv-dg",
@@ -364677,7 +365657,26 @@
         "package": "TO-220 (dual gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing.",
+        "mechanicalLimits": {
+          "table": 19,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364690,7 +365689,8 @@
         "sha256": "994f4b8a9a6f595afaa6517f33ef8b065aa6a8c9c81a124438a8283fd789e849",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     },
     {
       "id": "st.l7885cv",
@@ -364741,7 +365741,26 @@
         "package": "TO-220 (single gauge)",
         "pinCount": 3,
         "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
-        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing.",
+        "mechanicalLimits": {
+          "table": 20,
+          "adjacentLeadPitchMm": [
+            2.4,
+            2.7
+          ],
+          "outerLeadSpanMm": [
+            4.95,
+            5.15
+          ],
+          "leadWidthMm": [
+            0.61,
+            0.88
+          ],
+          "leadThicknessMm": [
+            0.48,
+            0.7
+          ]
+        }
       },
       "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead.",
       "symbolPinLabels": {
@@ -364754,7 +365773,8 @@
         "sha256": "50b461ff827b36be1c307c4dacb4ec1745a4092aabc1f499b546d0aee1fcc676",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "typeCode": "E21"
     }
   ],
   "lastUpdated": "2026-11-13"

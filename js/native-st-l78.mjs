@@ -13,6 +13,8 @@ const lands = new Map([dpak, d2pak].map(footprint => [footprint.package, footpri
 const parts = new Map(ledger.records.filter(row => row.datasheet?.url === dpak.packageOutline.sourceUrl
   && row.symbolAsset).map(row => {
   const land = row.footprintAsset ? lands.get(row.package) : undefined;
+  const span = row.packageEvidence?.mechanicalLimits?.outerLeadSpanMm;
+  const leadFit = span ? ` (outer lead span ${span.map(value => value.toFixed(2)).join("–")} mm)` : "";
   return [row.id, Object.freeze({
     id: row.id, type: row.type, defaultValue: row.manufacturerPartNumber,
     manufacturer: row.manufacturer, prefix: "U", category: row.category,
@@ -23,7 +25,7 @@ const parts = new Map(ledger.records.filter(row => row.datasheet?.url === dpak.p
     mappingDiagnostics: {
       breadboard: land
         ? `Verify a ${row.package} breakout's IN, ground tab and OUT mapping and breadboard fit.`
-        : `Verify ${row.package} lead fit and map IN, GND and OUT to compatible breadboard holes.`,
+        : `Verify ${row.package} lead fit${leadFit} and map IN, GND and OUT to compatible breadboard holes.`,
       pcb: land
         ? `Clear a position on the PCB for the ${row.package} footprint and add the regulator again.`
         : `Qualify finished drill and copper land dimensions for the exact ${row.package} variant before PCB placement.`
