@@ -3,3 +3,15 @@
 The [Kingbright selection table](https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf) lists eight order codes in this batch. SA56-11 uses common anode and SC56-11 uses common cathode. Both are single-digit through-hole seven-segment families. EWA and SRWA are red variants, GWA is green, and YWA is yellow.
 
 The exact datasheet circuit diagrams agree on the numbered segment assignments: A=7, B=6, C=4, D=2, E=1, F=9, G=10, and DP=5. Pins 3 and 8 are internally common. The drawings show pins 1–5 from left to right on the lower row, and pins 10–6 from left to right on the upper row when viewed from the display face. The recommended PCB layout uses 2.54 mm pitch within each row, 15.24 mm between rows, and ten 1.0 mm holes. Candidate footprints preserve that numbering and add educational 1.8 mm copper lands. Lifecycle, native placement, fabrication and assembly fit, models, and independent review remain open.
+## Segment electrical checkpoints
+
+Page 2 of each exact datasheet lists typical and maximum forward voltage at 10 mA and 25 °C. The values agree between the SA and SC versions of each suffix.
+
+| Suffix | Typical forward voltage | Maximum forward voltage | Nominal 5 V test resistance at typical forward voltage |
+| --- | ---: | ---: | ---: |
+| EWA | 1.90 V | 2.30 V | 310 Ω |
+| SRWA | 1.80 V | 2.30 V | 320 Ω |
+| GWA | 2.00 V | 2.40 V | 300 Ω |
+| YWA | 1.95 V | 2.40 V | 305 Ω |
+
+The resistor values come from `(5 V − typical forward voltage) / 10 mA`. They reproduce the tabulated point under a fixed-drop assumption. The tables also give a 10 µA maximum reverse current at 5 V. These checkpoints support a nominal single-segment DC fixture. Production current tolerance, brightness, multiplexing, and reverse behavior require additional model evidence.
