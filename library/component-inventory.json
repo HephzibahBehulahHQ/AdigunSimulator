@@ -866642,85 +866642,85 @@
           "pin": "1",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": "1"
+          "pad": null
         },
         {
           "pin": "2",
           "name": "R",
           "electricalType": "output",
-          "pad": "2"
+          "pad": null
         },
         {
           "pin": "3",
           "name": "RE_N",
           "electricalType": "input",
-          "pad": "3"
+          "pad": null
         },
         {
           "pin": "4",
           "name": "DE",
           "electricalType": "input",
-          "pad": "4"
+          "pad": null
         },
         {
           "pin": "5",
           "name": "D",
           "electricalType": "input",
-          "pad": "5"
+          "pad": null
         },
         {
           "pin": "6",
           "name": "GND",
           "electricalType": "power-in",
-          "pad": "6"
+          "pad": null
         },
         {
           "pin": "7",
           "name": "GND",
           "electricalType": "power-in",
-          "pad": "7"
+          "pad": null
         },
         {
           "pin": "8",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": "8"
+          "pad": null
         },
         {
           "pin": "9",
           "name": "Y",
           "electricalType": "bidirectional",
-          "pad": "9"
+          "pad": null
         },
         {
           "pin": "10",
           "name": "Z",
           "electricalType": "bidirectional",
-          "pad": "10"
+          "pad": null
         },
         {
           "pin": "11",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": "11"
+          "pad": null
         },
         {
           "pin": "12",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": "12"
+          "pad": null
         },
         {
           "pin": "13",
           "name": "VCC",
           "electricalType": "power-in",
-          "pad": "13"
+          "pad": null
         },
         {
           "pin": "14",
           "name": "VCC",
           "electricalType": "power-in",
-          "pad": "14"
+          "pad": null
         }
       ],
       "evidenceNote": "library/evidence/ti.hvd308x-rs485.md",
@@ -866782,7 +866782,9 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "FOOTPRINT_ASSET_EVIDENCE",
+          "FOOTPRINT_PAD_MAP",
           "LIMITS_AND_ALTERNATES",
+          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866792,7 +866794,9 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "FOOTPRINT_ASSET_EVIDENCE",
+          "FOOTPRINT_PAD_MAP",
           "LIMITS_AND_ALTERNATES",
+          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"

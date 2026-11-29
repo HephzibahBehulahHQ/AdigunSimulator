@@ -645,6 +645,7 @@ test("TI HVD308x places sourced pads and preserves the NS mapping gap", async ()
       }
       assert.equal(projectComponentsForView(project, "pcb").components[0].instanceId, instance.instanceId);
     } else {
+      assert.equal(row.footprintPadMap, undefined);
       assert.equal(project.pcbFabrication?.parts?.length ?? 0, 0);
       assert.match(projectComponentsForView(project, "pcb").reconciliationItems[0].reason, /TI NS 14-pin/);
       const wired = connectPins(project, instance.instanceId + ":11", instance.instanceId + ":2");
