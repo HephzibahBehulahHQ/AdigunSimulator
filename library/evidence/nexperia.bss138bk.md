@@ -13,6 +13,6 @@ The artwork measures 10.16 × 7.62 mm with 2.54 mm pin pitch along each header r
 - Reflow pad geometry: pin 1 pad 1.7 × 0.7 mm; pins 2 and 3 pads 0.6 × 1.0 mm; dimensions are sourced from figure 19. Asset pad centers are reconstructed from the drawing's labeled span and pitches and need independent inspection.
 - Electrical limits: VDS 60 V; VGS ±20 V; ID 360 mA under specified conditions; RDS(on) 1 Ω typical / 1.6 Ω maximum at VGS = 10 V and ID = 350 mA (sections 1 and 5).
 - Simulator model: not implemented. These ratings do not make the part electrically modeled.
-- Datasheet checksum: not recorded because the official CDN denied the binary download in this environment. Human reviewer and review date are also absent.
+- Datasheet checksum: SHA-256 and byte count are recorded for the [archived NXP revision 1 PDF](https://datasheet.octopart.com/BSS138BK%2C215-NXP-Semiconductors-datasheet-11631322.pdf).
 
-The record remains a candidate. The footprint is not ready for review until the datasheet checksum is acquired and checked; the reconstructed coordinates still need independent inspection.
+The record is queued for independent review. The reconstructed pad centers still need independent inspection.

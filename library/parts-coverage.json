@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12247,
-      "in-review": 21,
+      "candidate": 12246,
+      "in-review": 22,
       "verified": 0,
       "rejected": 0
     }
@@ -262,16 +262,13 @@
     },
     {
       "partId": "nexperia.bss138bk",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "microchip.mcp6002-i-p",

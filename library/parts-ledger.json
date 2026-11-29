@@ -1108,11 +1108,14 @@
       "type": "N-channel enhancement MOSFET",
       "typeCode": "D05",
       "lifecycle": "production",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "title": "BSS138BK 60 V, 360 mA N-channel Trench MOSFET data sheet",
         "url": "https://assets.nexperia.com/documents/data-sheet/BSS138BK.pdf",
-        "accessedAt": "2026-10-31"
+        "accessedAt": "2026-10-31",
+        "checksumSourceUrl": "https://datasheet.octopart.com/BSS138BK%2C215-NXP-Semiconductors-datasheet-11631322.pdf",
+        "sha256": "70798064fc5070d38e6cb06febe83ae2c67d50633495521f8440872e9de520ec",
+        "sha256Bytes": 879911
       },
       "manufacturerSources": [
         {
@@ -1122,6 +1125,10 @@
         {
           "url": "https://assets.nexperia.com/documents/data-sheet/BSS138BK.pdf",
           "kind": "manufacturer-datasheet"
+        },
+        {
+          "url": "https://datasheet.octopart.com/BSS138BK%2C215-NXP-Semiconductors-datasheet-11631322.pdf",
+          "kind": "archived-original-manufacturer-datasheet"
         }
       ],
       "packageEvidence": {
@@ -1155,7 +1162,7 @@
           "conditions": "VGS = 10 V; ID = 350 mA; junction 25 °C"
         }
       ],
-      "notes": "Nexperia datasheet confirms BSS138BK pin mapping and SOT23 dimensions, and provides a manufacturer reflow pad pattern. Pattern center coordinates are reconstructed and remain subject to independent review. The device model is not implemented; no datasheet checksum or human approval is recorded.",
+      "notes": "Nexperia datasheet confirms BSS138BK pin mapping and SOT23 dimensions, and provides a manufacturer reflow pad pattern. Pattern center coordinates are reconstructed and remain subject to independent review. The device model is not implemented; an archived revision 1 datasheet is checksummed and independent review is pending.",
       "package": "SOT23-3 (TO-236AB)",
       "symbolPinMap": {
         "1": "Gate",
