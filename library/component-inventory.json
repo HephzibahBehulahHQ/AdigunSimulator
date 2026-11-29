@@ -8,7 +8,7 @@
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1719,
-    "manufacturerRecordsWithFootprintAssets": 1700,
+    "manufacturerRecordsWithFootprintAssets": 1702,
     "manufacturerRecordsWithSupportedRuntimeModels": 4,
     "byKind": {
       "generic-or-virtual-definition": 289,
@@ -844923,7 +844923,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/ti.sn65hvd3082ep/footprint.json",
+        "sha256": "b2ef850ae97a3db0054042895bc1a8e835bd2e769e1a7c1b31f2b5d2254acf6c",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -844934,7 +844940,8 @@
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
       "sources": [
-        "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+        "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "https://www.ti.com/lit/ds/symlink/lm555.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -844942,7 +844949,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
@@ -844955,7 +844961,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
@@ -844963,7 +844968,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -845847,7 +845852,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/ti.sn75hvd3082ep/footprint.json",
+        "sha256": "ad0327f760858e0dd93a7997208c791c6f22c6a2fa411be79148389823cab6d7",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -845858,7 +845869,8 @@
         "reason": "No exact-order-code RS-485 model has been qualified."
       },
       "sources": [
-        "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+        "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+        "https://www.ti.com/lit/ds/symlink/lm555.pdf"
       ],
       "readiness": {
         "verification": "candidate",
@@ -845866,7 +845878,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
@@ -845879,7 +845890,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
@@ -845887,7 +845897,7 @@
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     }

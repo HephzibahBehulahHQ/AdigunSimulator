@@ -351497,6 +351497,19 @@
         "6": "A",
         "7": "B",
         "8": "VCC"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/lm555.pdf",
+        "assetPath": "library/assets/footprints/ti.sn65hvd3082ep/footprint.json",
+        "drawing": "P (R-PDIP-T8), drawing 4040082/E, 04/2010",
+        "designNote": "TI package P matches the existing TI R-PDIP-T8 candidate geometry. Copper and drill remain educational dimensions and require finished-hole fit review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/ti.sn65hvd3082ep/footprint.json",
+        "sha256": "b2ef850ae97a3db0054042895bc1a8e835bd2e769e1a7c1b31f2b5d2254acf6c",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     },
     {
@@ -352215,6 +352228,19 @@
         "6": "A",
         "7": "B",
         "8": "VCC"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.ti.com/lit/ds/symlink/lm555.pdf",
+        "assetPath": "library/assets/footprints/ti.sn75hvd3082ep/footprint.json",
+        "drawing": "P (R-PDIP-T8), drawing 4040082/E, 04/2010",
+        "designNote": "TI package P matches the existing TI R-PDIP-T8 candidate geometry. Copper and drill remain educational dimensions and require finished-hole fit review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/ti.sn75hvd3082ep/footprint.json",
+        "sha256": "ad0327f760858e0dd93a7997208c791c6f22c6a2fa411be79148389823cab6d7",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     }
   ],
