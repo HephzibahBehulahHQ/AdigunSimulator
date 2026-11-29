@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
-    "manufacturerRecordsWithSupportedRuntimeModels": 48,
+    "manufacturerRecordsWithSupportedRuntimeModels": 50,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -852278,8 +852278,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "id": "st-l7805c-dc",
+        "status": "supported",
+        "scope": "Nominal ST L7805C resistive-load DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/l78.pdf"
@@ -852308,7 +852310,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -852358,8 +852361,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "id": "st-l7805c-dc",
+        "status": "supported",
+        "scope": "Nominal ST L7805C resistive-load DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/l78.pdf"
@@ -852388,7 +852393,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {

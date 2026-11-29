@@ -8,6 +8,7 @@ import { findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader } from "./native-samtec-headers.mjs";
 import { runStAdjustableRegulatorAnalysis } from "./st-adjustable-regulator-analysis.mjs";
 import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
+import { hasL7805DcModel, runL7805Analysis } from "./st-l78-analysis.mjs";
 import { findNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj } from "./native-smbj.mjs";
@@ -84,6 +85,7 @@ export function runProjectAnalysis(project) {
   if (nativeParts.some(component => findNativeB3f(component.libraryId))) return runB3fSettledAnalysis(project);
   if (nativeParts.some(component => findNativeKingbrightDisplay(component.libraryId))) return runKingbrightSegmentAnalysis(project);
   if (nativeParts.some(component => findNativeStAdjustableRegulator(component.libraryId) || findNativeStLowCurrentRegulator(component.libraryId))) return runStAdjustableRegulatorAnalysis(project);
+  if (nativeParts.some(component => hasL7805DcModel(component.libraryId))) return runL7805Analysis(project);
   const unmodelled = nativeParts.filter(component => !findNativeEeprom(component.libraryId)?.simulation);
   if (unmodelled.length > 0) {
     const validation = validateProject(project);
