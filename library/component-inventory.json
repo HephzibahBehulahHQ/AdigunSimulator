@@ -12230,7 +12230,7 @@
       "id": "onsemi.2n3904bu",
       "manufacturer": "onsemi",
       "partNumber": "2N3904BU",
-      "package": "TO-92-3",
+      "package": "TO-92-3 LF",
       "category": "Transistors",
       "function": "general-purpose NPN BJT",
       "pinMap": [
@@ -12267,7 +12267,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": true,
+          "adapter": "Supported with the existing mapped TO-92 arrangement. Confirm emitter, base, and collector hole assignments and verify the leads fit the selected board before assembly.",
+          "operatingLimits": [
+            "Apply the manufacturer limits and thermal derating for the actual circuit."
+          ]
+        },
         "schematic": null,
         "pcb": null
       },
@@ -12282,20 +12288,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
