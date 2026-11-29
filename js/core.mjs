@@ -673,6 +673,13 @@ export function validateProject(project) {
         errors.push({ rule: "BCP_COLLECTOR_NET", message: `${item.reference} collector terminals 2 and 4 are internally connected but assigned to different nets.`, fix: `Assign both collector terminals of ${item.reference} to the same intended net.` });
       }
     }
+    for (const [a, b] of part.fixedContactPairs ?? []) {
+      const first = endpointOwners.get(endpoint(item, a));
+      const second = endpointOwners.get(endpoint(item, b));
+      if (first && second && first !== second) {
+        errors.push({ rule: "SWITCH_FIXED_CONTACT_NET", message: `${item.reference} pins ${a} and ${b} are permanently connected but assigned to different nets.`, fix: "Assign both pins to the same intended net." });
+      }
+    }
     for (const pin of part.pins) {
       if (part.noConnectPins?.includes(pin)) {
         if (endpointOwners.has(endpoint(item, pin))) errors.push({ rule: part.noConnectRule ?? "EEPROM_NC_CONNECTED", message: `${item.reference} pin ${pin} is a no-connect terminal.`, fix: `Disconnect pin ${pin} from its project net.` });
