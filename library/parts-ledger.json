@@ -358105,6 +358105,25 @@
         "sha256": "b3f798c4d5fcfa8b6441fdfa1e662b10cf758ec62093f0837910112aaaef7f68",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.st.com/resource/en/application_note/cd00004438.pdf",
+        "drawing": "ST AN1703 Figure 8 pad geometry and DS0433 Figures 1 and 22 regulator pinout and package.",
+        "assetPath": "library/assets/footprints/st.lm317s-tr/footprint.json",
+        "designNote": "The output lead and tab are separate lands connected internally. AN1703 is used for generic copper geometry."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm317s-tr/footprint.json",
+        "sha256": "1e92d845172b614cd456cc7c20ff3d5b41f7b453d124c52ec24e717b8949571f",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     },
     {
@@ -358161,6 +358180,25 @@
         "sha256": "81554bb460fdc67d67d0af13866c5135c0f677c568f8c003d93eba2279a5af5f",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.st.com/resource/en/application_note/cd00004438.pdf",
+        "drawing": "ST AN1703 Figure 8 pad geometry and DS0433 Figures 1 and 22 regulator pinout and package.",
+        "assetPath": "library/assets/footprints/st.lm317bs-tr/footprint.json",
+        "designNote": "The output lead and tab are separate lands connected internally. AN1703 is used for generic copper geometry."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm317bs-tr/footprint.json",
+        "sha256": "f24bb2bf7372254f34133fc73e7ed031d42e544dab1bc93eff6503771e4119bc",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     }
   ],
