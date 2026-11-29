@@ -27,7 +27,7 @@ const limits = new Map([
 ]);
 
 function fixtureLimits(id) {
-  if (!findNativeStL78(id)) return undefined;
+  if (!findNativeStL78(id)?.views.pcb) return undefined;
   if (id === "st.l7805cdt-tr") return limits.get("7805c");
   const family = /^st\.l(78\d\d[ac])(?:b|c)?d2t-tr$/.exec(id)?.[1];
   return limits.get(family);

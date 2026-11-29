@@ -1152,3 +1152,29 @@ test("ST L78 surface-mount variants run the DS0422 nominal DC fixture", async ()
     assert.equal(blocked.scopeDcRecording, undefined);
   }
 });
+
+test("ST L78 through-hole parts retain schematic identities with physical diagnostics", async () => {
+  const { addComponent, createEmptyProject, findLibraryPart } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { validatePcbFabrication } = await import("../js/pcb-export.mjs");
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/l78.pdf") && !row.footprintAsset);
+  assert.equal(rows.length, 51);
+  for (const row of rows) {
+    const project = addComponent(createEmptyProject(), row.id);
+    const [{ instanceId }] = project.components;
+    assert.deepEqual(findLibraryPart(row.id).pins, ["1", "2", "3"]);
+    assert.equal(projectComponentsForView(project, "schematic").components[0].instanceId, instanceId);
+    for (const [view, reason] of [["breadboard", /lead fit/], ["pcb", /finished drill and copper land/]]) {
+      const [issue] = projectComponentsForView(project, view).reconciliationItems;
+      assert.equal(issue.instanceId, instanceId);
+      assert.match(issue.reason, reason);
+    }
+    assert.equal(project.pcbFabrication?.parts?.length ?? 0, 0);
+    project.pcbFabrication = {
+      board: { widthMm: 40, heightMm: 24, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
+      parts: [{ instanceId, footprint: row.package, technology: "through-hole" }],
+      pads: [], routes: []
+    };
+    assert.match(validatePcbFabrication(project).errors.join("\n"), /Qualify finished drill and copper land/);
+  }
+});
