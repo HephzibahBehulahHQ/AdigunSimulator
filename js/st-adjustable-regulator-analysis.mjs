@@ -17,7 +17,7 @@ export function runStAdjustableRegulatorAnalysis(project) {
       errors: validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix })), result: null };
   }
   const { components, nets } = project;
-  const regulator = components.find(item => findNativeStAdjustableRegulator(item.libraryId)?.package === "D²PAK");
+  const regulator = components.find(item => findNativeStAdjustableRegulator(item.libraryId));
   const source = components.find(item => item.libraryId === "power.dc-source");
   const ground = components.find(item => item.libraryId === "ground.signal");
   const resistors = components.filter(item => item.libraryId === "passive.resistor");
@@ -28,7 +28,8 @@ export function runStAdjustableRegulatorAnalysis(project) {
   const owners = new Map(nets.flatMap(net => net.endpoints.map(endpoint => [endpoint, net.id])));
   const terminal = (item, pin) => owners.get(item.instanceId + ":" + pin);
   const input = terminal(regulator, "3");
-  const output = terminal(regulator, "2");
+  const output = terminal(regulator, "2") ?? (findNativeStAdjustableRegulator(regulator.libraryId).package === "SOT-223"
+    ? terminal(regulator, "4") : undefined);
   const adjust = terminal(regulator, "1");
   const zero = terminal(source, "-");
   const connects = (item, a, b) => {
@@ -48,7 +49,7 @@ export function runStAdjustableRegulatorAnalysis(project) {
   if (![vin, r1, r2].every(value => Number.isFinite(value) && value > 0)) {
     return block("REGULATOR_FIXTURE_VALUES", "Set a positive DC supply and positive finite resistances.");
   }
-  // DS0433 Tables 3–4 and Figure 6. Vref is OUT minus ADJ.
+  // DS0433 Tables 3–5 and Figure 6. Vref is OUT minus ADJ.
   const referenceVoltageV = 1.25;
   const adjustCurrentA = 50e-6;
   const lowOutput = 1.2 * (1 + r2 / r1);

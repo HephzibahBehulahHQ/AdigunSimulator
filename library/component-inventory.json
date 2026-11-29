@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1781,
     "manufacturerRecordsWithFootprintAssets": 1740,
-    "manufacturerRecordsWithSupportedRuntimeModels": 34,
+    "manufacturerRecordsWithSupportedRuntimeModels": 36,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -851368,8 +851368,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -851401,7 +851403,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -851457,8 +851460,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -851490,7 +851495,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     }
   ]
