@@ -357611,10 +357611,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357637,10 +357653,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357663,10 +357695,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357689,10 +357737,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (double gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357715,10 +357779,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (double gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357741,10 +357821,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The large D²PAK tab is output; Figure 1 also identifies the short center termination as output. Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357767,10 +357863,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The large D²PAK tab is output; Figure 1 also identifies the short center termination as output. Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357793,10 +357905,26 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. Figure 1 shows three electrical leads for the fully molded TO-220FP package. Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357819,10 +357947,28 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The separate SOT-223 tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input",
+        "4": "Output tab"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in",
+        "4": "power-out"
+      },
+      "packageEvidence": {
+        "package": "SOT-223",
+        "pinCount": 4,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     },
     {
@@ -357845,10 +357991,28 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The separate SOT-223 tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The exact regulator model and native terminal mappings require qualification."
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Output",
+        "3": "Input",
+        "4": "Output tab"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-out",
+        "3": "power-in",
+        "4": "power-out"
+      },
+      "packageEvidence": {
+        "package": "SOT-223",
+        "pinCount": 4,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "DS0433 Rev 22 Figure 1 and the package-specific mechanical drawings in Section 6."
       }
     }
   ],

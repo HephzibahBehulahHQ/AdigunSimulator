@@ -850661,7 +850661,26 @@
       "package": "TO-220 (single gauge)",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -850686,14 +850705,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850705,12 +850721,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850727,7 +850740,26 @@
       "package": "TO-220 (single gauge)",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -850752,14 +850784,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850771,12 +850800,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850793,7 +850819,26 @@
       "package": "TO-220 (single gauge)",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -850818,14 +850863,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850837,12 +850879,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850859,7 +850898,26 @@
       "package": "TO-220 (double gauge)",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -850884,14 +850942,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850903,12 +850958,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850925,7 +850977,26 @@
       "package": "TO-220 (double gauge)",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -850950,14 +851021,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850969,12 +851037,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -850991,7 +851056,26 @@
       "package": "D²PAK",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851016,14 +851100,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851035,12 +851116,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851057,7 +851135,26 @@
       "package": "D²PAK",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851082,14 +851179,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851101,12 +851195,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851123,7 +851214,26 @@
       "package": "TO-220FP",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851148,14 +851258,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851167,12 +851274,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851189,7 +851293,32 @@
       "package": "SOT-223",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "4",
+          "name": "Output tab",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851214,14 +851343,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851233,12 +851359,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851255,7 +851378,32 @@
       "package": "SOT-223",
       "category": "Power-management ICs",
       "function": "Positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "4",
+          "name": "Output tab",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851280,14 +851428,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851299,12 +851444,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
