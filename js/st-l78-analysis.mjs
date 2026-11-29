@@ -1,20 +1,46 @@
 import { resistanceValue, validateProject, voltageValue } from "./core.mjs";
+import { findNativeStL78 } from "./native-st-l78.mjs";
 
 export const l7805DcModel = Object.freeze({
   id: "st-l7805c-dc",
   status: "supported",
-  scope: "Nominal ST L7805C resistive-load DC fixture at 25 °C",
+  scope: "Nominal ST L78 resistive-load DC fixture at 25 °C",
   sourceUrl: "https://www.st.com/resource/en/datasheet/l78.pdf"
 });
 
-export const hasL7805DcModel = id => id === "st.l7805cdt-tr" || id === "st.l7805cd2t-tr";
+// Each entry uses a conservative subset of the DS0422 regulation envelope.
+// Values are nominal output, minimum input, maximum input, and output limits.
+const limits = new Map([
+  ["7805c", [5, 8, 12, 4.75, 5.25]],
+  ["7805a", [5, 8, 12, 4.8, 5.2]],
+  ["7806c", [6, 9, 13, 5.7, 6.3]],
+  ["7806a", [6, 9, 13, 5.76, 6.24]],
+  ["7808c", [8, 11, 15, 7.6, 8.4]],
+  ["7808a", [8, 11, 15, 7.7, 8.3]],
+  ["7809c", [9, 12, 16, 8.55, 9.45]],
+  ["7809a", [9, 12, 16, 8.65, 9.35]],
+  ["7812c", [12, 15, 19, 11.4, 12.6]],
+  ["7812a", [12, 15, 19, 11.5, 12.5]],
+  ["7815c", [15, 18, 22, 14.25, 15.75]],
+  ["7815a", [15, 18, 22, 14.4, 15.6]],
+  ["7824c", [24, 28, 31, 22.8, 25.2]]
+]);
+
+function fixtureLimits(id) {
+  if (!findNativeStL78(id)) return undefined;
+  if (id === "st.l7805cdt-tr") return limits.get("7805c");
+  const family = /^st\.l(78\d\d[ac])(?:b|c)?d2t-tr$/.exec(id)?.[1];
+  return limits.get(family);
+}
+
+export const hasL7805DcModel = id => Boolean(fixtureLimits(id));
 
 export function runL7805Analysis(project) {
   const validation = validateProject(project);
   const base = { engine: l7805DcModel.scope, validation, warnings: validation.warnings };
   const block = (code, message) => ({ ...base, state: "blocked", message, errors: [{ code, message }], result: null });
   if (!validation.valid) {
-    return { ...base, state: "blocked", message: "Fix the project wiring before running the L7805C fixture.",
+    return { ...base, state: "blocked", message: "Fix the project wiring before running the L78 fixture.",
       errors: validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix })), result: null };
   }
   const { components, nets } = project;
@@ -22,7 +48,7 @@ export function runL7805Analysis(project) {
   const source = components.find(item => item.libraryId === "power.dc-source");
   const ground = components.find(item => item.libraryId === "ground.signal");
   const load = components.find(item => item.libraryId === "passive.resistor");
-  const wiring = "Use one supported L7805C, one DC source, one load resistor and signal ground. Wire IN to source positive, GND to source negative and ground, and the load from OUT to ground.";
+  const wiring = "Use one supported L78, one DC source, one load resistor and signal ground. Wire IN to source positive, GND to source negative and ground, and the load from OUT to ground.";
   if (!regulator || !source || !ground || !load || components.length !== 4 || nets.length !== 3) {
     return block("L7805_FIXTURE_WIRING", wiring);
   }
@@ -39,15 +65,16 @@ export function runL7805Analysis(project) {
   }
   const inputVoltageV = voltageValue(source.value);
   const resistance = resistanceValue(load.value);
-  // DS0422 Table 10 includes 4.75–5.25 V across the wider regulation envelope.
-  if (!Number.isFinite(inputVoltageV) || inputVoltageV < 8 || inputVoltageV > 12 ||
-      !Number.isFinite(resistance) || resistance < 110 || resistance > 900) {
-    return block("L7805_FIXTURE_RANGE", "Use 8–12 V DC and a 110–900 Ω resistive load for the nominal L7805C fixture.");
+  const [outputVoltageV, minInput, maxInput, minOutput, maxOutput] = fixtureLimits(regulator.libraryId);
+  const minResistance = outputVoltageV === 5 ? 110 : Math.ceil(maxOutput / 0.05);
+  const maxResistance = outputVoltageV === 5 ? 900 : Math.floor(minOutput / 0.005);
+  if (!Number.isFinite(inputVoltageV) || inputVoltageV < minInput || inputVoltageV > maxInput ||
+      !Number.isFinite(resistance) || resistance < minResistance || resistance > maxResistance) {
+    return block("L7805_FIXTURE_RANGE", `Use ${minInput}–${maxInput} V DC and a ${minResistance}–${maxResistance} Ω resistive load for this nominal L78 fixture.`);
   }
-  const outputVoltageV = 5;
   const outputCurrentA = outputVoltageV / resistance;
   return { ...base, state: "complete", errors: [],
-    message: "Nominal steady-state DC estimate from DS0422 Table 10. Startup, thermal behavior, dropout and protection are outside this fixture.",
+    message: "Nominal steady-state DC estimate from DS0422. Startup, thermal behavior, dropout and protection are outside this fixture.",
     result: { kind: l7805DcModel.id, inputVoltageV, outputVoltageV, outputCurrentA },
     scopeDcRecording: { kind: "analytical-dc-output", model: l7805DcModel.scope, preferredNet: output,
       nodes: { [input]: inputVoltageV, [output]: outputVoltageV, [zero]: 0 } }
