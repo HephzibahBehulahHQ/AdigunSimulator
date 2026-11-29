@@ -1352,5 +1352,18 @@ for (const [orderCode, value, height, startX, aperture] of [
     const analysis = runProjectAnalysis(project);
     assert.equal(analysis.state, "complete", analysis.message);
     assert.ok(analysis.scopeRecording?.samples.length);
+
+    if (orderCode === "XGL4020-102MEC") {
+      inductor.libraryId = "coilcraft.xgl4020-102mec";
+      inductor.value = orderCode;
+      const exactFabrication = exportPcbFabrication(project);
+      assert.equal(exactFabrication.status, "passed", exactFabrication.drc.errors.join("\n"));
+      assert.match(exactFabrication.files["BOM.csv"], /XGL4020-102MEC/);
+      assert.ok(exactFabrication.files["board-F_Cu.gbr"].includes(aperture));
+      assert.match(renderPcbPreviewSvg(project), /data-pcb-footprint="inductor-1"/);
+      const exactAnalysis = runProjectAnalysis(project);
+      assert.equal(exactAnalysis.state, "blocked");
+      assert.ok(exactAnalysis.errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
+    }
   });
 }
