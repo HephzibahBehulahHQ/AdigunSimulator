@@ -39,3 +39,8 @@ The three vendor archives gave identical load-line results from their driver DC 
 | Maximum | 5.5 V | 2.458165 V |
 
 All three calculated columns exceed the datasheet’s 1.5 V minimum for the 54 Ω load in Table 6.6 and Figure 7-1. This check uses the DC buffer tables and ideal interconnect. Package resistance, external common-mode tests, dynamic behavior, receiver operation, and Studio runtime qualification remain outside its scope.
+## Receiver and enable qualification limits
+
+Each TI archive contains only an IBIS file with logic-input, bus-I/O, and receiver-output buffer definitions. The files have no differential pin declaration or circuit linkage that drives the receiver output from A−B, DE, or RE. The receiver output waveform therefore represents a buffer transition once its state has been selected. Testing a transceiver’s switching behavior requires a model that connects those buffer states to the device inputs, or bench measurements.
+
+TI SLLS562O §6.7 gives a rising receiver threshold of −85 to −10 mV and a falling threshold of −200 to −115 mV for the stated ±8 mA output loads. A receiver test should sweep A−B in both directions and record where R switches. The §6.9 driver enable test uses 110 Ω and RE low. Its maximum time is 7,000 ns for HVD3082E, 2,500 ns for HVD3085E, and 30 ns for HVD3088E. The §6.10 receiver enable test uses 15 pF and DE at 3 V. It allows 50 ns for the first two variants and 30 ns for HVD3088E. Shutdown recovery uses different conditions and needs a separate test.
