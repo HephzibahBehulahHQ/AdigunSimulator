@@ -2813,9 +2813,11 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "title": "Vishay TSOP382.., TSOP384.. IR Receiver Modules",
+        "title": "Vishay TSOP382.., TSOP384.. IR Receiver Modules (82491 Rev. 2.1)",
         "url": "https://www.vishay.com/docs/82491/tsop382.pdf",
-        "accessedAt": "2026-11-23"
+        "accessedAt": "2026-11-29",
+        "sha256": "5f81c36aa02e9901e51c749d03aee75a23a29b8195b30bf1cba95f536c865074",
+        "sha256Bytes": 228319
       },
       "manufacturerSources": [
         {
@@ -2903,7 +2905,26 @@
       "warnings": [
         "Observe pin numbering in the manufacturer package drawing before wiring."
       ],
-      "alternates": []
+      "alternates": [],
+      "modelStatus": "not-modelled",
+      "translations": {
+        "en": {
+          "name": "TSOP38438 infrared receiver",
+          "description": "38 kHz infrared receiver module with a demodulated output for remote-control decoding."
+        },
+        "de": {
+          "name": "TSOP38438 Infrarotempfänger",
+          "description": "38-kHz-Infrarotempfangsmodul mit demoduliertem Ausgang zur Dekodierung von Fernbedienungssignalen."
+        },
+        "yo": {
+          "name": "TSOP38438 olùgbà ìmọ́lẹ̀ infurarẹẹdi",
+          "description": "Ó ń gba àmì infurarẹẹdi 38 kHz láti inú ẹ̀rọ ìdarí latọ́na jíjìn, ó sì ń pèsè àmì fún ṣíṣe ìtumọ̀ rẹ̀."
+        },
+        "pcm": {
+          "name": "TSOP38438 infrared receiver",
+          "description": "E dey receive 38 kHz infrared signal and get output wey controller fit decode."
+        }
+      }
     },
     {
       "id": "ti.lm35dz-nopb",
