@@ -616,18 +616,19 @@ test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported
   }
 });
 
-test("XGL4020 and XGL4030 order codes preserve pin identities and sourced copper in Studio", async () => {
+test("XGL40xx and XGL50xx order codes preserve pin identities and sourced copper in Studio", async () => {
   const { createEmptyProject, addComponent, serializeProject, parseProject, findLibraryPart } = await import("../js/core.mjs");
   const { projectComponentsForView } = await import("../js/view-projection.mjs");
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const { readFile } = await import("node:fs/promises");
-  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL40[23]0 surface mount$/.test(row.package));
-  assert.equal(rows.length, 34);
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0) surface mount$/.test(row.package));
+  assert.equal(rows.length, 81);
   for (const row of rows) {
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
     const [instance] = project.components;
     const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
+    assert.deepEqual(findLibraryPart(row.id).footprint.packageOutline, asset.packageOutline);
     assert.equal(project.pcbFabrication.parts[0].manufacturerPartNumber, row.manufacturerPartNumber);
     assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
     for (const [index, pad] of project.pcbFabrication.pads.entries()) {
@@ -638,7 +639,7 @@ test("XGL4020 and XGL4030 order codes preserve pin identities and sourced copper
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
     }
     assert.match(renderSchematicSymbol(findLibraryPart(row.id)), /<svg/);
-    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /XGL40[23]0.*breadboard holes/);
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /XGL\d{4}.*breadboard holes/);
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
   }
 });
