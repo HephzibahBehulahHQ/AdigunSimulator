@@ -996,3 +996,30 @@ test("ST SOT-223 regulators map their output lead and tab and reject split nets"
     assert.match(exportPcbFabrication(split).drc.errors.join("\n"), /pins 2 and 4 are permanently connected/);
   }
 });
+
+test("ST SO-8 regulators preserve all lands and diagnose no-connects and split outputs", async () => {
+  const { addComponent, connectPins, createEmptyProject, findLibraryPart, validateProject } = await import("../js/core.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { validatePcbFabrication } = await import("../js/pcb-export.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.lm217ld13tr", "st.lm317ld13tr"]) {
+    const project = addComponent(createEmptyProject(), id);
+    const [{ instanceId }] = project.components;
+    const part = findLibraryPart(id);
+    const pin = number => instanceId + ":" + number;
+    assert.deepEqual(project.pcbFabrication.pads.map(pad => pad.number), part.pins);
+    assert.deepEqual([...renderSchematicSymbol(part).matchAll(/data-symbol-pin="(\d+)"/g)].map(match => match[1]), part.pins);
+    for (const view of ["schematic", "pcb"]) {
+      assert.equal(projectComponentsForView(project, view).components[0].instanceId, instanceId);
+    }
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /SO-8 breakout/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+    const noConnect = connectPins(project, pin("5"), pin("1"));
+    assert.ok(validateProject(noConnect).errors.some(error => error.rule === "REGULATOR_NC_CONNECTED"));
+    assert.match(validatePcbFabrication(noConnect).errors.join("\n"), /pin 5 is no-connect/);
+    const split = connectPins(connectPins(project, pin("3"), pin("1")), pin("6"), pin("4"));
+    assert.ok(validateProject(split).errors.some(error => error.rule === "REGULATOR_OUTPUT_NET"));
+    assert.match(validatePcbFabrication(split).errors.join("\n"), /pins 3 and 6 are permanently connected/);
+  }
+});
