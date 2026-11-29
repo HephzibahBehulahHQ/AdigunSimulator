@@ -719257,6 +719257,36 @@
           "maximum": 0.78,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 16.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 28,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 41,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 35,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 45,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719354,6 +719384,36 @@
           "maximum": 1.7,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 14,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 21,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 29,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 20.5,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 29,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719451,6 +719511,36 @@
           "maximum": 3,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 7.5,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 12,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 16.5,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 18,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 24,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719548,6 +719638,36 @@
           "maximum": 3.6,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 6.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 10.6,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 15.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 16.5,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 23,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719645,6 +719765,36 @@
           "maximum": 5.1,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 6.1,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 9.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 13.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 14.3,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 19.7,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719742,6 +719892,36 @@
           "maximum": 5.9,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 4.9,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 8.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 11.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 13.5,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 18.4,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719839,6 +720019,36 @@
           "maximum": 8.6,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 3.9,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 6.8,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 9.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 11.2,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 14,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -719936,6 +720146,36 @@
           "maximum": 9,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 3.8,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 6.3,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 8.8,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 8.8,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 12,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720033,6 +720273,36 @@
           "maximum": 14.3,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 3.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 5.3,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 7.5,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 8,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 11.1,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720130,6 +720400,36 @@
           "maximum": 21.5,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 2.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 4.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 6.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 6.7,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 8.9,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720227,6 +720527,36 @@
           "maximum": 34,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 2.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 3.5,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 4.8,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 4.9,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 6.6,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720324,6 +720654,36 @@
           "maximum": 47.3,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 1.9,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 3,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 4.1,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 4.1,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 5.6,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720421,6 +720781,36 @@
           "maximum": 53.6,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 1.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 2.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 3.7,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 3.9,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 5.3,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720518,6 +720908,36 @@
           "maximum": 70,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 1.6,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 2.5,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 3.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 3.1,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 4.2,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
@@ -720615,6 +721035,36 @@
           "maximum": 78.1,
           "unit": "mΩ",
           "conditions": "Measured at 25 °C"
+        },
+        {
+          "name": "Saturation current at 10% inductance drop",
+          "typical": 1.4,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 20% inductance drop",
+          "typical": 2.3,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "Saturation current at 30% inductance drop",
+          "typical": 3.2,
+          "unit": "A",
+          "conditions": "DC bias at 25 °C, relative to zero-bias inductance"
+        },
+        {
+          "name": "RMS current at 20 °C temperature rise",
+          "typical": 3,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
+        },
+        {
+          "name": "RMS current at 40 °C temperature rise",
+          "typical": 4.1,
+          "unit": "A",
+          "conditions": "25 °C ambient, manufacturer reference figure. Verify temperature rise in the application."
         }
       ],
       "symbolAsset": {
