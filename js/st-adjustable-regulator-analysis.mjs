@@ -17,7 +17,7 @@ export function runStAdjustableRegulatorAnalysis(project) {
       errors: validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix })), result: null };
   }
   const { components, nets } = project;
-  const regulator = components.find(item => findNativeStAdjustableRegulator(item.libraryId));
+  const regulator = components.find(item => findNativeStAdjustableRegulator(item.libraryId)?.package === "D²PAK");
   const source = components.find(item => item.libraryId === "power.dc-source");
   const ground = components.find(item => item.libraryId === "ground.signal");
   const resistors = components.filter(item => item.libraryId === "passive.resistor");

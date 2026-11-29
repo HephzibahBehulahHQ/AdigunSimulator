@@ -22,7 +22,7 @@ export function renderSchematicSymbol(part, component) {
   if (rs485) return renderNativeHvd308x(rs485);
   const header = findNativeSamtecHeader(part.id);
   if (header) return renderNativeSamtecHeader(header);
-  if (findNativeStAdjustableRegulator(part.id)) return renderNativeStAdjustableRegulator();
+  if (findNativeStAdjustableRegulator(part.id)) return renderNativeStAdjustableRegulator(part);
   if (findNativeStTriac(part.id)) return renderNativeStTriac();
   const smbj = findNativeSmbj(part.id);
   if (smbj) return renderNativeSmbj(smbj);

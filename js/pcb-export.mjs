@@ -98,7 +98,8 @@ export function validatePcbFabrication(project) {
   for (const component of project.components ?? []) {
     const isPhysical = partIds.has(component.instanceId);
     const triac = findNativeStTriac(component.libraryId);
-    const d2pak = triac ?? findNativeStAdjustableRegulator(component.libraryId);
+    const regulator = findNativeStAdjustableRegulator(component.libraryId);
+    const d2pak = triac ?? (regulator?.package === "D²PAK" ? regulator : null);
     if (isPhysical && d2pak) {
       const part = parts.find(item => item.instanceId === component.instanceId);
       const rotation = part.rotationDeg ?? 0;

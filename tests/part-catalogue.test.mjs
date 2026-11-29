@@ -928,3 +928,29 @@ test("ST D²PAK regulators run the bounded DS0433 DC divider fixture", async () 
     assert.equal(runProjectAnalysis(project).errors[0].code,"REGULATOR_FIXTURE_RANGE");
   }
 });
+
+test("ST SOT-223 regulators map their output lead and tab and reject split nets", async () => {
+  const { addComponent, connectPins, createEmptyProject, findLibraryPart, validateProject } = await import("../js/core.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { exportPcbFabrication } = await import("../js/pcb-export.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.lm317s-tr", "st.lm317bs-tr"]) {
+    const project = addComponent(createEmptyProject(), id);
+    const [instance] = project.components;
+    const part = findLibraryPart(id);
+    assert.match(renderSchematicSymbol(part), /data-symbol-pin="4"/);
+    assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.number, pad.widthMm]), [
+      ["1", "1", 1.2], ["2", "2", 1.2], ["3", "3", 1.2], ["4", "4", 3.3]
+    ]);
+    for (const view of ["schematic", "pcb"]) {
+      assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
+    }
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /SOT-223 breakout/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+    const first = connectPins(project, instance.instanceId + ":2", instance.instanceId + ":1");
+    const split = connectPins(first, instance.instanceId + ":4", instance.instanceId + ":3");
+    assert.ok(validateProject(split).errors.some(error => error.rule === "REGULATOR_OUTPUT_TAB_NET"));
+    assert.match(exportPcbFabrication(split).drc.errors.join("\n"), /pins 2 and 4 are permanently connected/);
+  }
+});
