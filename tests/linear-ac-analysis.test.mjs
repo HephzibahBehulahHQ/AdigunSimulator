@@ -115,12 +115,16 @@ test("XGL4030 AC models use their own bounds and port impedance", () => {
   assert.ok(pending.errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
 });
 
-test("XGL5030 and XGL5050 sweeps reproduce nominal inductance within tolerance at 1 MHz", () => {
+test("XGL50xx and XGL60xx sweeps reproduce nominal inductance within tolerance at 1 MHz", () => {
   const ranges = {
     xgl5030: { 300: ["181"], 250: ["351", "401", "521", "601"], 200: ["651", "821", "901", "102", "122", "152", "182"],
       100: ["222", "332", "472", "562", "682", "822", "103", "123", "153", "183", "223"] },
     xgl5050: { 350: ["161"], 200: ["331", "501", "561", "721", "821"], 150: ["102", "122", "152", "182", "222", "282", "332", "472"],
-      100: ["562", "682", "822", "103"], 75: ["123", "153"], 50: ["183", "223", "333"] }
+      100: ["562", "682", "822", "103"], 75: ["123", "153"], 50: ["183", "223", "333"] },
+    xgl6030: { 1000: ["650"], 300: ["181"], 250: ["221"], 200: ["381", "471", "681", "821", "102"],
+      150: ["122", "152", "182", "222", "332", "472"], 100: ["562", "682", "822", "103", "123", "153", "183"] },
+    xgl6060: { 250: ["221"], 200: ["471"], 150: ["681", "102", "122", "152", "182"],
+      100: ["222", "332", "472", "682"], 50: ["822", "103", "123"], 25: ["153", "183", "223", "333", "473"] }
   };
   for (const [family, frequencyGroups] of Object.entries(ranges)) {
     for (const [upperMhz, codes] of Object.entries(frequencyGroups)) {
@@ -144,6 +148,7 @@ test("XGL5030 and XGL5050 sweeps reproduce nominal inductance within tolerance a
     }
   }
   assert.equal(runProjectAnalysis(makeRlLowPass("coilcraft.xgl5030-550mec")).state, "blocked");
+  assert.equal(runProjectAnalysis(makeRlLowPass("coilcraft.xgl6060-562mec")).state, "blocked");
 });
 
 test("linear AC sweep matches the analytical RC cutoff magnitude and phase", () => {
