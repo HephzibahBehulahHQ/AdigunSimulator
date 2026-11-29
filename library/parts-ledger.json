@@ -358766,7 +358766,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805cv-dg",
@@ -358799,7 +358816,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805cdt-tr",
@@ -358832,7 +358866,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "DPAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.5 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7805cd2t-tr",
@@ -358865,7 +358916,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7805cp",
@@ -358898,7 +358966,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7805abv",
@@ -358931,7 +359016,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805abv-dg",
@@ -358964,7 +359066,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805abd2t-tr",
@@ -358997,7 +359116,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7805abp",
@@ -359030,7 +359166,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7805acv",
@@ -359063,7 +359216,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805acv-dg",
@@ -359096,7 +359266,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7805acd2t-tr",
@@ -359129,7 +359316,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7805acp",
@@ -359162,7 +359366,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7806cv",
@@ -359195,7 +359416,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7806cv-dg",
@@ -359228,7 +359466,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7806cd2t-tr",
@@ -359261,7 +359516,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7806abv",
@@ -359294,7 +359566,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7806abv-dg",
@@ -359327,7 +359616,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7806abd2t-tr",
@@ -359360,7 +359666,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7806acv",
@@ -359393,7 +359716,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7806acv-dg",
@@ -359426,7 +359766,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808cv",
@@ -359459,7 +359816,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808cv-dg",
@@ -359492,7 +359866,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808cd2t-tr",
@@ -359525,7 +359916,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7808abv",
@@ -359558,7 +359966,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808abv-dg",
@@ -359591,7 +360016,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808abd2t-tr",
@@ -359624,7 +360066,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7808acv",
@@ -359657,7 +360116,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7808acv-dg",
@@ -359690,7 +360166,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7809cv",
@@ -359723,7 +360216,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7809cv-dg",
@@ -359756,7 +360266,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7809cd2t-tr",
@@ -359789,7 +360316,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7809cp",
@@ -359822,7 +360366,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7809abv",
@@ -359855,7 +360416,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7809abv-dg",
@@ -359888,7 +360466,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7809abd2t-tr",
@@ -359921,7 +360516,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7809acv",
@@ -359954,7 +360566,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812cv",
@@ -359987,7 +360616,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812cv-dg",
@@ -360020,7 +360666,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812cd2t-tr",
@@ -360053,7 +360716,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7812cp",
@@ -360086,7 +360766,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7812abv",
@@ -360119,7 +360816,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812abv-dg",
@@ -360152,7 +360866,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812abd2t-tr",
@@ -360185,7 +360916,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7812acv",
@@ -360218,7 +360966,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812acv-dg",
@@ -360251,7 +361016,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7812acd2t-tr",
@@ -360284,7 +361066,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7815cv",
@@ -360317,7 +361116,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815cv-dg",
@@ -360350,7 +361166,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815cd2t-tr",
@@ -360383,7 +361216,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7815cp",
@@ -360416,7 +361266,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7815abv",
@@ -360449,7 +361316,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815abv-dg",
@@ -360482,7 +361366,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815abd2t-tr",
@@ -360515,7 +361416,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7815acv",
@@ -360548,7 +361466,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815acv-dg",
@@ -360581,7 +361516,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7815acd2t-tr",
@@ -360614,7 +361566,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7818cv",
@@ -360647,7 +361616,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7818cv-dg",
@@ -360680,7 +361666,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824cv",
@@ -360713,7 +361716,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824cv-dg",
@@ -360746,7 +361766,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824cd2t-tr",
@@ -360779,7 +361816,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.6–8.7 package drawing."
+      },
+      "notes": "Figure 2 identifies the tab as ground. Verify the package land drawing before mapping physical PCB pads."
     },
     {
       "id": "st.l7824cp",
@@ -360812,7 +361866,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220FP",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.3 package drawing."
+      },
+      "notes": "Figure 2 labels the three leads and shows no separate electrical tab on the molded package."
     },
     {
       "id": "st.l7824abv",
@@ -360845,7 +361916,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824abv-dg",
@@ -360878,7 +361966,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824acv",
@@ -360911,7 +362016,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7824acv-dg",
@@ -360944,7 +362066,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (dual gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.1 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     },
     {
       "id": "st.l7885cv",
@@ -360977,7 +362116,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Ground",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-220 (single gauge)",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "drawing": "DS0422 Rev 38 Figure 2 and Section 8.2 package drawing."
+      },
+      "notes": "Figure 2 identifies the metal tab as ground, the same node as the middle lead."
     }
   ],
   "lastUpdated": "2026-11-13"
