@@ -358338,7 +358338,23 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 15, SO-8 package outline."
       },
-      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect."
+      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect.",
+      "symbolPinLabels": {
+        "1": "IN",
+        "2": "OUT",
+        "3": "OUT",
+        "4": "ADJ",
+        "5": "NC",
+        "6": "OUT",
+        "7": "OUT",
+        "8": "NC"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217ld13tr/symbol.svg",
+        "sha256": "6c1a3b3bbda0bcfed676934cf975e8b98272d014fe93cf1a44d70d18cc86c111",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     },
     {
       "id": "st.lm217lz-tr",
@@ -358381,7 +358397,18 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 14, TO-92 tape and reel outline."
       },
-      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern.",
+      "symbolPinLabels": {
+        "1": "ADJ",
+        "2": "IN",
+        "3": "OUT"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217lz-tr/symbol.svg",
+        "sha256": "add38eee159e089d40c8eea6545f25fee6960dd6b6e2984b96ba208b1d3b9422",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     },
     {
       "id": "st.lm317ld13tr",
@@ -358434,7 +358461,23 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 15, SO-8 package outline."
       },
-      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect."
+      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect.",
+      "symbolPinLabels": {
+        "1": "IN",
+        "2": "OUT",
+        "3": "OUT",
+        "4": "ADJ",
+        "5": "NC",
+        "6": "OUT",
+        "7": "OUT",
+        "8": "NC"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317ld13tr/symbol.svg",
+        "sha256": "f06d74503e5d9c9162c222cf924ef5324bbae0ea4c2c85cfcd8e0f7f83c2076e",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     },
     {
       "id": "st.lm317lz",
@@ -358477,7 +358520,18 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 12, TO-92 bag package outline."
       },
-      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern.",
+      "symbolPinLabels": {
+        "1": "ADJ",
+        "2": "IN",
+        "3": "OUT"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz/symbol.svg",
+        "sha256": "8a2262123d5a72f9f7fadec30395c848d041eee9e4ed6b9d4c4851fc65e54a04",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     },
     {
       "id": "st.lm317lz-ap",
@@ -358520,7 +358574,18 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 13, TO-92 Ammopack package outline."
       },
-      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern.",
+      "symbolPinLabels": {
+        "1": "ADJ",
+        "2": "IN",
+        "3": "OUT"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-ap/symbol.svg",
+        "sha256": "53e8aeaf7668b2d4ecd51cb9184d90215910d3ed7a8f585c452a22d7b49cf90a",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     },
     {
       "id": "st.lm317lz-tr",
@@ -358563,7 +358628,18 @@
         "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
         "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 14, TO-92 tape and reel outline."
       },
-      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern.",
+      "symbolPinLabels": {
+        "1": "ADJ",
+        "2": "IN",
+        "3": "OUT"
+      },
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-tr/symbol.svg",
+        "sha256": "169a5f5efdb5ea6b5db3033d0583e77f2d6b83b8371eabdfa856ac215386a18d",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
