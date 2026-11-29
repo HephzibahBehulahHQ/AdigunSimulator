@@ -866,3 +866,35 @@ test("ST D²PAK triacs preserve the same instance and tab mapping across Studio 
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "TRIAC_MODEL_UNAVAILABLE"));
   }
 });
+
+test("ST D²PAK regulators preserve native terminal and output tab identities", async () => {
+  const { addComponent, connectPins, createEmptyProject, findLibraryPart, parseProject, serializeProject } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { schematicPinPoint } = await import("../js/schematic-pin-layout.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.lm217d2t-tr", "st.lm317d2t-tr"]) {
+    const part = findLibraryPart(id);
+    const project = parseProject(serializeProject(addComponent(createEmptyProject(), id)));
+    const [instance] = project.components;
+    for (const view of ["schematic", "pcb"]) {
+      assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
+    }
+    const [issue] = projectComponentsForView(project, "breadboard").reconciliationItems;
+    assert.equal(issue.instanceId, instance.instanceId);
+    assert.match(issue.reason, /verified adjust, output tab and input/);
+    assert.deepEqual([...renderSchematicSymbol(part).matchAll(/data-symbol-pin="(\d+)"/g)].map(match => match[1]), part.pins);
+    assert.equal(schematicPinPoint(instance, part.pins, "2").side, "right");
+
+    const loaded = addComponent(project, "passive.resistor");
+    const wired = connectPins(loaded, instance.instanceId + ":2", loaded.components[1].instanceId + ":1");
+    const [adjust, output, input] = wired.pcbFabrication.pads;
+    assert.deepEqual([adjust, output, input].map(pad => [pad.pin, pad.number, pad.widthMm]), [
+      ["1", "1", 1.6], ["2", "2", 12.2], ["3", "3", 1.6]
+    ]);
+    assert.equal(output.netId, wired.nets[0].id);
+    assert.equal(adjust.netId, "NC");
+    assert.equal(input.netId, "NC");
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+  }
+});
