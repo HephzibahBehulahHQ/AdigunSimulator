@@ -359371,7 +359371,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "DPAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -359400,7 +359400,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -359451,6 +359451,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DPAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7805CDT-TR fixed regulator",
+          "description": "Positive 5 V nominal linear regulator in a DPAK package."
+        },
+        "de": {
+          "name": "L7805CDT-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 5 V Nennausgangsspannung im DPAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7805CDT-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 5 V nínú àpò DPAK."
+        },
+        "pcm": {
+          "name": "L7805CDT-TR fixed regulator",
+          "description": "Positive linear regulator wey get 5 V nominal output for DPAK package."
+        }
       }
     },
     {
@@ -359461,7 +359492,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -359490,7 +359521,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -359541,6 +359572,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7805CD2T-TR fixed regulator",
+          "description": "Positive 5 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7805CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 5 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7805CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 5 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7805CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 5 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -359767,7 +359829,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -359796,7 +359858,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -359847,6 +359909,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7805ABD2T-TR fixed regulator",
+          "description": "Positive 5 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7805ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 5 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7805ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 5 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7805ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 5 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -360073,7 +360166,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -360102,7 +360195,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -360153,6 +360246,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7805ACD2T-TR fixed regulator",
+          "description": "Positive 5 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7805ACD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 5 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7805ACD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 5 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7805ACD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 5 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -360355,7 +360479,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -360384,7 +360508,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -360435,6 +360559,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7806CD2T-TR fixed regulator",
+          "description": "Positive 6 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7806CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 6 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7806CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 6 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7806CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 6 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -360573,7 +360728,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -360602,7 +360757,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -360653,6 +360808,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7806ABD2T-TR fixed regulator",
+          "description": "Positive 6 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7806ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 6 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7806ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 6 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7806ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 6 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -360919,7 +361105,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -360948,7 +361134,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -360999,6 +361185,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7808CD2T-TR fixed regulator",
+          "description": "Positive 8 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7808CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 8 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7808CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 8 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7808CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 8 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -361137,7 +361354,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -361166,7 +361383,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -361217,6 +361434,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7808ABD2T-TR fixed regulator",
+          "description": "Positive 8 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7808ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 8 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7808ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 8 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7808ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 8 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -361483,7 +361731,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -361512,7 +361760,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -361563,6 +361811,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7809CD2T-TR fixed regulator",
+          "description": "Positive 9 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7809CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 9 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7809CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 9 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7809CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 9 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -361765,7 +362044,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -361794,7 +362073,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -361845,6 +362124,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7809ABD2T-TR fixed regulator",
+          "description": "Positive 9 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7809ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 9 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7809ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 9 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7809ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 9 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -362063,7 +362373,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -362092,7 +362402,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -362143,6 +362453,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7812CD2T-TR fixed regulator",
+          "description": "Positive 12 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7812CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 12 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7812CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 12 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7812CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 12 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -362369,7 +362710,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -362398,7 +362739,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -362449,6 +362790,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7812ABD2T-TR fixed regulator",
+          "description": "Positive 12 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7812ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 12 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7812ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 12 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7812ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 12 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -362603,7 +362975,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -362632,7 +363004,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -362683,6 +363055,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7812ACD2T-TR fixed regulator",
+          "description": "Positive 12 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7812ACD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 12 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7812ACD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 12 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7812ACD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 12 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -362837,7 +363240,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -362866,7 +363269,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -362917,6 +363320,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7815CD2T-TR fixed regulator",
+          "description": "Positive 15 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7815CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 15 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7815CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 15 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7815CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 15 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -363143,7 +363577,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -363172,7 +363606,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -363223,6 +363657,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7815ABD2T-TR fixed regulator",
+          "description": "Positive 15 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7815ABD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 15 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7815ABD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 15 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7815ABD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 15 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -363377,7 +363842,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -363406,7 +363871,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -363457,6 +363922,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7815ACD2T-TR fixed regulator",
+          "description": "Positive 15 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7815ACD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 15 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7815ACD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 15 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7815ACD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 15 V nominal output for D²PAK package."
+        }
       }
     },
     {
@@ -363739,7 +364235,7 @@
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
         "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
@@ -363768,7 +364264,7 @@
       "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+        "reason": "The runtime supports a bounded nominal resistive-load DC fixture. No full device model covers temperature, transient response, dropout, or protection behavior."
       },
       "symbolPinMap": {
         "1": "Input",
@@ -363819,6 +364315,37 @@
       "lifecycleEvidence": {
         "sourceUrl": "https://www.st.com/en/power-management/l78.html",
         "checkedAt": "2026-11-29"
+      },
+      "typeCode": "E21",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+        "operatingLimits": [
+          "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+        ]
+      },
+      "alternates": [],
+      "warnings": [
+        "Check input headroom, load current, and junction temperature for the exact regulator grade."
+      ],
+      "translations": {
+        "en": {
+          "name": "L7824CD2T-TR fixed regulator",
+          "description": "Positive 24 V nominal linear regulator in a D²PAK package."
+        },
+        "de": {
+          "name": "L7824CD2T-TR Festspannungsregler",
+          "description": "Positiver Linearregler mit 24 V Nennausgangsspannung im D²PAK-Gehäuse."
+        },
+        "yo": {
+          "name": "L7824CD2T-TR olùṣàkóso foliteji",
+          "description": "Olùṣàkóso foliteji rere 24 V nínú àpò D²PAK."
+        },
+        "pcm": {
+          "name": "L7824CD2T-TR fixed regulator",
+          "description": "Positive linear regulator wey get 24 V nominal output for D²PAK package."
+        }
       }
     },
     {

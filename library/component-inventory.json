@@ -6,7 +6,7 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12268,
     "verifiedManufacturerRecords": 0,
-    "manufacturerRecordsReadyForHumanReview": 22,
+    "manufacturerRecordsReadyForHumanReview": 39,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
     "manufacturerRecordsWithSupportedRuntimeModels": 116,
@@ -17,8 +17,8 @@
       "manufacturer-record": 12268
     },
     "manufacturerByStatus": {
-      "in-review": 22,
-      "candidate": 12246
+      "in-review": 39,
+      "candidate": 12229
     }
   },
   "records": [
@@ -852188,7 +852188,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DPAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852203,24 +852209,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -852268,7 +852263,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852283,24 +852284,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -852588,7 +852578,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852603,24 +852599,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -852908,7 +852893,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852923,24 +852914,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -853231,7 +853211,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -853246,24 +853232,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -853473,7 +853448,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -853488,24 +853469,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -853877,7 +853847,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -853892,24 +853868,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -854119,7 +854084,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -854134,24 +854105,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -854523,7 +854483,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -854538,24 +854504,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -854846,7 +854801,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -854861,24 +854822,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -855167,7 +855117,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -855182,24 +855138,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -855487,7 +855432,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -855502,24 +855453,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -855727,7 +855667,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -855742,24 +855688,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -855967,7 +855902,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -855982,24 +855923,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -856287,7 +856217,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -856302,24 +856238,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -856527,7 +856452,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -856542,24 +856473,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -856929,7 +856849,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout. Verify IN, ground tab, and OUT mapping and breadboard fit.",
+          "operatingLimits": [
+            "Check the exact voltage grade and load against the operating conditions and thermal limits in DS0422."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -856944,24 +856870,13 @@
         "https://www.st.com/en/power-management/l78.html"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
