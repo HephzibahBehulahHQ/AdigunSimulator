@@ -359335,6 +359335,23 @@
                 "availablePerLeadOffsetMm": 0.09,
                 "scope": "Aligned rigid leads in circular holes. The outer-pin pair alone exceeds the allowed offset under the combined dimensional limits. No lead forming or fit test is assumed."
               }
+            },
+            "tighterProcessScreen": {
+              "status": "analytical-only",
+              "sourceUrl": "https://www.quicktronics.de/wp-content/uploads/2023/02/quicktronics_Technology-Capabilities.pdf",
+              "process": "Advanced rigid PCB capability, subject to fabricator confirmation",
+              "nominalPitchMm": 2.54,
+              "nominalHoleMm": 1.5,
+              "nominalPadMm": 2.15,
+              "platedHoleDiameterToleranceMm": 0.05,
+              "holePositionTolerancePerAxisMm": 0.05,
+              "minimumFinishedHoleMm": 1.45,
+              "maximumFinishedHoleMm": 1.55,
+              "maximumAlignedOffsetMm": 0.139,
+              "minimumRadialInsertionMarginMm": 0.023,
+              "minimumGeometricAnnularRingMm": 0.229,
+              "nominalPadGapMm": 0.39,
+              "scope": "All three leads are treated as collinear rigid rectangles, with optimal lateral translation. Pairwise adjacent and outer span errors bound the spread of center offsets. Hole location tolerance is applied independently in both axes. Copper etching, lead coplanarity, insertion force and fabrication acceptance require separate checks."
             }
           }
         }
