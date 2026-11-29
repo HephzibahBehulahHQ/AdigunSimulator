@@ -6,11 +6,13 @@ The [Coilcraft XGL4020 datasheet](https://www.coilcraft.com/getmedia/76c9c081-49
 
 The [manufacturer drawing](https://www.coilcraft.com/getattachment/9c9def4a-72ad-4389-8f41-d531b2380a39/xgl4020d.gif?lang=en-US) gives 0.98 × 3.40 mm lands on 2.37 mm centers and a 2.10 mm maximum height for standard termination. Local pad 1 marks the striped winding start. All 15 codes have checksummed symbols and footprints. The native RL fixture covers XGL4020-102MEC and checks the breakout diagnostic, routed PCB, DRC, Gerber, BOM, and ideal RL scope data.
 
-Studio can place the 15 exact order codes on the schematic and PCB using the shared copper pattern. A breadboard breakout requires pin-by-pin continuity evidence. XGL4020-102MEC supports the bounded AC sweep described below. The ideal RL fixture omits saturation, DC resistance, and temperature rise.
+Studio can place the 15 exact order codes on the schematic and PCB using the shared copper pattern. A breadboard breakout requires pin-by-pin continuity evidence. Fourteen order codes support the bounded AC sweep described below. The ideal RL fixture omits saturation, DC resistance, and temperature rise.
 
 For the routed XGL4020-102MEC fixture, the Studio print command produced three visually inspected PDFs. The schematic showed L1, its exact order code and its connection to the RL and return nets. The PCB print showed both pads and the routed copper. The breadboard print showed the breakout diagnostic and omitted physical L1 placement. The fixture passed DRC and produced front copper and board outline Gerbers, plated drill data and a BOM. The print review does not establish breakout fit or fabrication qualification.
 
 ## XGL4020-102 small-signal model
+
+Studio applies the model coefficients and frequency bounds individually to the 14 matching winding codes in Document 267-2. Each starts at 100 kHz, with the upper bound listed per part in the inventory. The document lists XGL4020-420 where the current product table lists XGL4020-400MEC. Studio keeps the 400 winding's model unavailable until Coilcraft publishes matching coefficients or confirms equivalence.
 
 [Coilcraft Document 267](https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf) gives a 0.1–80 MHz range for the XGL4020-102 winding. The [vendor LTspice example](https://www.coilcraft.com/en-us/models/howto/using-coilcrafts-models-in-ltspice/) shows the same coefficients and an AC analysis topology. Its 8.2 mΩ series term agrees with the typical DCR in the ordering table.
 

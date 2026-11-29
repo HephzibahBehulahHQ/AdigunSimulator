@@ -1,5 +1,5 @@
 import { findLibraryPart, validateProject } from "./core.mjs";
-import { hasXgl4020AcModel, xgl4020AcModel } from "./native-xgl4020.mjs";
+import { getXgl4020AcModel } from "./native-xgl4020.mjs";
 
 const MAX_COMPONENTS = 64;
 const MAX_NODES = 48;
@@ -37,14 +37,14 @@ function divide(aRe, aIm, bRe, bIm) {
 }
 
 // Coilcraft Document 267, XGL4020-102 row. Three parallel branches follow R2.
-function xgl4020Admittance(frequencyHz, omega) {
+function xgl4020Admittance({ r1, r2, capacitanceF, k1, k2, k3, k4, k5 }, frequencyHz, omega) {
   const sqrtHz = Math.sqrt(frequencyHz);
-  const inductance = 1e-6 * (1 - 0.009 * Math.log(0.004 * frequencyHz));
-  const [windingRe, windingIm] = divide(1, 0, 1e-6 * sqrtHz, omega * inductance);
-  const [capRe, capIm] = divide(1, 0, 34, -1 / (omega * 6.87e-12));
-  const shunt = 1 / (0.236 * sqrtHz);
+  const inductance = 1e-6 * (k3 - k4 * Math.log(k5 * frequencyHz));
+  const [windingRe, windingIm] = divide(1, 0, k1 * sqrtHz, omega * inductance);
+  const [capRe, capIm] = divide(1, 0, r1, -1 / (omega * capacitanceF));
+  const shunt = 1 / (k2 * sqrtHz);
   const [parallelRe, parallelIm] = divide(1, 0, windingRe + capRe + shunt, windingIm + capIm);
-  return divide(1, 0, 0.0082 + parallelRe, parallelIm);
+  return divide(1, 0, r2 + parallelRe, parallelIm);
 }
 
 function solveComplexSystem(matrix, rhs, size) {
@@ -150,7 +150,7 @@ export function runLinearAcSweep(project) {
   if (!config || typeof config !== "object" || Array.isArray(config)) return { state: "blocked", engine: "Linear small-signal AC MNA", message: "An AC sweep configuration is required.", validation };
   const components = project.components;
   if (!components.length || components.length > MAX_COMPONENTS) return { state: "blocked", engine: "Linear small-signal AC MNA", message: `The bounded AC solver accepts 1 to ${MAX_COMPONENTS} components.`, validation };
-  const unsupported = components.find((part) => !ALLOWED_PARTS.has(part.libraryId) && !hasXgl4020AcModel(part.libraryId));
+  const unsupported = components.find((part) => !ALLOWED_PARTS.has(part.libraryId) && !getXgl4020AcModel(part.libraryId));
   if (unsupported) return { state: "unsupported", engine: "Linear small-signal AC MNA", message: `${unsupported.reference} (${findLibraryPart(unsupported.libraryId)?.type ?? unsupported.libraryId}) has no linear AC model in this solver.`, validation };
   const sources = components.filter((part) => part.libraryId === "power.ac-source");
   const grounds = components.filter((part) => part.libraryId === "ground.signal");
@@ -161,10 +161,7 @@ export function runLinearAcSweep(project) {
   if (!Number.isFinite(startHz) || !Number.isFinite(stopHz) || startHz <= 0 || stopHz < startHz || !Number.isInteger(pointsPerDecade) || pointsPerDecade < 1 || pointsPerDecade > 50) {
     return { state: "blocked", engine: "Linear small-signal AC MNA", message: "Set a positive start frequency, a stop frequency at or above start, and 1–50 integer points per decade.", validation };
   }
-  const usesXgl4020 = components.some(part => hasXgl4020AcModel(part.libraryId));
-  if (usesXgl4020 && (startHz < xgl4020AcModel.minimumHz || stopHz > xgl4020AcModel.maximumHz)) {
-    return { state: "blocked", engine: "Linear small-signal AC MNA", message: "Keep the XGL4020-102MEC sweep within Coilcraft’s 100 kHz–80 MHz model range.", validation };
-  }
+  const xglModels = new Set();
   const decades = Math.log10(stopHz / startHz);
   const intervals = Math.ceil(decades * pointsPerDecade);
   const pointCount = intervals + 1;
@@ -189,9 +186,16 @@ export function runLinearAcSweep(project) {
   for (const part of components.filter((item) => item.libraryId !== "power.ac-source" && item.libraryId !== "ground.signal")) {
     const nodeA = pinToNet.get(`${part.instanceId}:1`);
     const nodeB = pinToNet.get(`${part.instanceId}:2`);
-    if (hasXgl4020AcModel(part.libraryId)) {
+    const xglModel = getXgl4020AcModel(part.libraryId);
+    if (xglModel) {
+      const { id, minimumHz, maximumHz } = xglModel.metadata;
+      if (startHz < minimumHz || stopHz > maximumHz) {
+        const orderCode = findLibraryPart(part.libraryId).defaultValue;
+        return { state: "blocked", engine: "Linear small-signal AC MNA", message: `Keep the ${orderCode} sweep within Coilcraft’s ${minimumHz / 1000} kHz–${maximumHz / 1e6} MHz model range.`, validation };
+      }
       if (!nodeA || !nodeB || nodeA === nodeB) return { state: "blocked", engine: "Linear small-signal AC MNA", message: `${part.reference} needs two distinct connected nets.`, validation };
-      passiveBranches.push({ reference: part.reference, libraryId: part.libraryId, nodeA, nodeB });
+      passiveBranches.push({ reference: part.reference, libraryId: part.libraryId, nodeA, nodeB, xglModel });
+      xglModels.add(id);
       continue;
     }
     const unit = part.libraryId === "passive.resistor" ? "Ω" : part.libraryId === "passive.capacitor" ? "F" : "H";
@@ -223,7 +227,7 @@ export function runLinearAcSweep(project) {
       let conductanceIm = 0;
       if (branch.libraryId === "passive.resistor") conductanceRe = 1 / branch.value;
       else if (branch.libraryId === "passive.capacitor") conductanceIm = omega * branch.value;
-      else if (hasXgl4020AcModel(branch.libraryId)) [conductanceRe, conductanceIm] = xgl4020Admittance(frequencyHz, omega);
+      else if (branch.xglModel) [conductanceRe, conductanceIm] = xgl4020Admittance(branch.xglModel, frequencyHz, omega);
       else conductanceIm = -1 / (omega * branch.value);
       if (![conductanceRe, conductanceIm].every(Number.isFinite)) return { state: "blocked", engine: "Linear small-signal AC MNA", message: `${branch.reference} produces a non-finite admittance at ${frequencyHz} Hz.`, validation };
       addAdmittance(matrix, dimension, matrixIndex, branch.nodeA, branch.nodeB, conductanceRe, conductanceIm);
@@ -255,15 +259,15 @@ export function runLinearAcSweep(project) {
     engine: "Linear small-signal AC modified nodal analysis",
     engineId: "adigun-linear-ac-mna",
     engineVersion: "1.0.0",
-    message: usesXgl4020
-      ? "Solved a bounded AC sweep with Coilcraft’s XGL4020-102 small-signal model. Voltages are peak phasors. DC bias, saturation, temperature rise, and transient behavior are outside this model."
+    message: xglModels.size
+      ? "Solved a bounded AC sweep with Coilcraft’s XGL4020 small-signal model. Voltages are peak phasors. DC bias, saturation, temperature rise, and transient behavior are outside this model."
       : "Solved a bounded linear RLC network in the frequency domain. AC source and node magnitudes are peak phasors. Resistors, ideal capacitors, ideal inductors, and ideal AC voltage sources are supported. Semiconductor models, parasitics, noise, nonlinear operating-point linearization, RMS conversion, power analysis, and general SPICE are not included.",
     validation,
     convergenceState: "converged",
     warnings: [],
     analysisSettings: { startHz, stopHz, pointsPerDecade, requestedPoints: pointCount, outputNet: outputNet ?? null, frequencyUnit: "Hz", voltageUnit: "V peak", voltageConvention: "peak phasors", frequencyGrid: "logarithmic", relativeResidualLimit: RELATIVE_RESIDUAL_LIMIT },
     modelIds: ["ideal-r-v1", "ideal-c-v1", "ideal-l-v1", "ideal-ac-voltage-source-v1",
-      ...(usesXgl4020 ? [xgl4020AcModel.id] : [])],
+      ...xglModels],
     numericalEvidence: { maximumRelativeResidual, relativeResidualLimit: RELATIVE_RESIDUAL_LIMIT },
     timestamp: new Date().toISOString(),
     result: { kind: "linear-ac-sweep", startHz, stopHz, pointsPerDecade, outputNet: outputNet ?? null, samples }
