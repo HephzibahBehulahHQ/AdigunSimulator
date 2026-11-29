@@ -14028,7 +14028,9 @@
         "reason": "The native example uses an ideal linear transfer. No qualified device-specific numerical model is attached."
       },
       "sources": [
-        "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP970X-Data-Sheet-DS20001942.pdf"
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP970X-Family-Data-Sheet-DS20001942.pdf",
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP970X-Data-Sheet-DS20001942.pdf",
+        "https://www.microchip.com/en-us/product/MCP9700A"
       ],
       "readiness": {
         "verification": "candidate",
