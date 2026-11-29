@@ -3,6 +3,9 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+const inventoryJson = "library/component-inventory.json";
+const maxAssetBytes = 25 * 1024 * 1024;
+
 const publicFile = path => ["index.html", "app.js", "styles.css", "CNAME"].includes(path)
   || /^(assets|js|library|examples)\//.test(path)
     && !path.split("/").some(part => part.startsWith("."))
@@ -24,8 +27,14 @@ export async function buildPages({ repository, output }) {
   await mkdir(output);
   for (const entry of entries) {
     const destination = join(output, entry.path);
+    const committed = git("cat-file", "blob", entry.sha);
+    // Keep the tracked inventory readable while publishing the same records within the Workers asset limit.
+    const bytes = entry.path === inventoryJson
+      ? Buffer.from(JSON.stringify(JSON.parse(committed.toString("utf8"))) + "\n")
+      : committed;
+    if (bytes.length > maxAssetBytes) throw new Error(`Public asset exceeds the 25 MiB Workers limit: ${entry.path}`);
     await mkdir(dirname(destination), { recursive: true });
-    await writeFile(destination, git("cat-file", "blob", entry.sha), { flag: "wx" });
+    await writeFile(destination, bytes, { flag: "wx" });
   }
   await writeFile(join(output, ".nojekyll"), "", { flag: "wx" });
   await writeFile(join(output, "release.json"), JSON.stringify({ commit, fileCount: entries.length }, null, 2) + "\n", { flag: "wx" });
