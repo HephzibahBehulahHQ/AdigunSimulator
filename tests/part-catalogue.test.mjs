@@ -739,6 +739,9 @@ test("B3F settled DC fixture computes both states and rejects unsupported loads"
     assert.ok(Math.abs(result.result.pressedCurrentA - minimum) < 1e-12);
     assert.ok(Math.abs(result.result.pressedContactDropV - minimum * 0.1) < 1e-12);
     assert.equal(result.scopeRecording, undefined);
+    const scope = result.scopeDcRecording;
+    assert.match(scope.model, /pressed-state/);
+    assert.ok(Math.abs(scope.nodes[scope.preferredNet] - (3 - minimum * 0.1)) < 1e-12);
     for (const value of ["10 Ω", "1 MΩ", "invalid"]) {
       const invalid = runProjectAnalysis(updateComponent(project, load, { value }));
       assert.equal(invalid.errors[0].code, "B3F_FIXTURE_LOAD_LIMIT");
