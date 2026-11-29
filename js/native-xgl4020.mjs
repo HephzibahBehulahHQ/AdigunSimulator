@@ -8,10 +8,9 @@ const lands = new Map([
   ["library/evidence/coilcraft.xgl4020.md", xgl4020Land],
   ["library/evidence/coilcraft.xgl4030.md", xgl4030Land]
 ]);
-const sourceUrl = "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf";
 // Document 267-2. The 420 winding does not establish a model for the 400 winding.
 // Winding code, upper MHz, R1 (Ω), R2 (Ω), C (pF), k1, k2, k3, k4, k5.
-const acModels = new Map([
+const xgl4020Rows = [
   ["111", 500, 2.1, 0.0014, 4.2, 1e-6, 0.016, 0.11, 1e-6, 7.79e-4],
   ["251", 300, 2, 0.0025, 6, 1e-6, 0.035, 0.25, 2.92e-4, 8.95e-4],
   ["331", 120, 24, 0.003, 6.5, 1e-6, 0.071, 0.33, 6.9e-4, 1e-6],
@@ -26,17 +25,42 @@ const acModels = new Map([
   ["562", 35, 22, 0.0487, 9, 1e-6, 1.780, 5.60, 1e-6, 1.3e-3],
   ["682", 25, 52, 0.0636, 7.8, 1e-6, 1.930, 6.80, 1e-2, 1e-6],
   ["822", 25, 50, 0.071, 7.2, 1e-6, 3.400, 8.20, 1.3e-4, 1e-6]
-].map(([code, upperMhz, r1, r2, capacitancePf, k1, k2, k3, k4, k5]) => [
-  `coilcraft.xgl4020-${code}mec`, Object.freeze({
+];
+// The 271 row remains pending comparison with vendor port impedance.
+const xgl4030Rows = [
+  ["450", 1000, 11, 0.00067, 1.53, 1e-6, 0.0078, 0.045, 1e-6, 1e-6],
+  ["131", 400, 11, 0.0015, 3.07, 1e-6, 0.0223, 0.13, 1e-6, 1e-6],
+  ["301", 200, 5, 0.0025, 6.2, 4.6e-5, 0.0451, 0.30, 1e-3, 1e-3],
+  ["401", 200, 3, 0.0028, 5.1, 1e-6, 0.0625, 0.40, 4e-3, 3e-5],
+  ["471", 200, 4.5, 0.0034, 6.5, 1e-6, 0.069, 0.47, 2.5e-3, 3e-5],
+  ["621", 200, 3, 0.0041, 7.06, 1e-6, 0.097, 0.62, 1e-6, 1e-6],
+  ["761", 200, 4.5, 0.0049, 7.1, 4e-5, 0.130, 0.76, 1e-6, 1e-6],
+  ["102", 200, 8.5, 0.0065, 6.6, 1e-6, 0.175, 1, 1e-6, 1e-6],
+  ["122", 200, 6, 0.0085, 6.6, 1e-6, 0.210, 1.2, 1e-6, 1e-6],
+  ["152", 150, 7, 0.0095, 6.4, 1e-6, 0.265, 1.5, 2e-3, 0.1],
+  ["222", 150, 7.5, 0.0135, 6.85, 1e-6, 0.370, 2.2, 1e-6, 1e-6],
+  ["332", 150, 8, 0.0199, 7.25, 1e-6, 0.550, 3.3, 1e-6, 1e-6],
+  ["472", 100, 8, 0.0285, 7.5, 1e-6, 0.930, 4.7, 1e-6, 1e-6],
+  ["562", 100, 9, 0.0315, 7.6, 1e-6, 1, 5.6, 3e-2, 0.1],
+  ["682", 75, 13.5, 0.0435, 8.2, 1e-6, 1.22, 6.8, 1e-6, 1e-6],
+  ["822", 75, 11, 0.0506, 7.12, 1e-6, 1.70, 8.2, 3.5e-2, 1e-4],
+  ["103", 50, 10.5, 0.063, 8.2, 1e-6, 2.20, 10, 6.5e-2, 1e-6],
+  ["123", 50, 19.5, 0.0785, 7.89, 1e-6, 2.69, 12, 9.5e-2, 1e-6]
+];
+const acModels = new Map([
+  ["xgl4020", "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf", xgl4020Rows],
+  ["xgl4030", "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf", xgl4030Rows]
+].flatMap(([family, sourceUrl, rows]) => rows.map(([code, upperMhz, r1, r2, capacitancePf, k1, k2, k3, k4, k5]) => [
+  `coilcraft.${family}-${code}mec`, Object.freeze({
     metadata: Object.freeze({
-      id: `coilcraft-xgl4020-${code}-ac-v1`, status: "supported",
+      id: `coilcraft-${family}-${code}-ac-v1`, status: "supported",
       scope: `Small-signal AC only, 100 kHz–${upperMhz} MHz`,
       sourceUrl, minimumHz: 100_000, maximumHz: upperMhz * 1e6
     }),
     r1, r2, capacitanceF: capacitancePf * 1e-12, k1, k2, k3, k4, k5
   })
-]));
-export const getXgl4020AcModel = id => acModels.get(id);
+])));
+export const getCoilcraftXglAcModel = id => acModels.get(id);
 const parts = new Map(ledger.records
   .filter(record => lands.has(record.evidenceNote) &&
     record.footprintAsset && record.symbolAsset)
