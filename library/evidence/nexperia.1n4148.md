@@ -18,3 +18,15 @@ The original CC0 SVG labels the two schematic connections A (anode) and K (catho
 ## Educational footprint
 
 The footprint file provides two through-hole pads and maps application connection ID 1 to the anode and ID 2 to the cathode. The manufacturer drawing does not set a PCB pitch; 7.62 mm was selected as a project layout convention. Pad/drill values are CC0 defaults, and no manufacturer land pattern or independent physical-fit review is claimed.
+
+## Historical ordering-code cross-reference
+
+NXP notice PCN201501003F01 maps the legacy SOD27 ordering codes to Tak Cheong item codes at the July 2015 transfer. This cross-reference records the transition. Current lifecycle and availability for the three successor codes remain unconfirmed.
+
+| Legacy NXP order code | Tak Cheong item code |
+| --- | --- |
+| 933083990113 | PH1N4148TR |
+| 933083990133 | PH1N4148TB |
+| 933083990143 | PH1N4148T26B |
+
+[NXP transfer notice and qualification report](https://assets.nexperia.com/documents/quality-document/TAK-Cheong-licensing-1N4148_1N4448_BAW62-glass-diodes.pdf)
