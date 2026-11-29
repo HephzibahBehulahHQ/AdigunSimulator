@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 65,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
-    "manufacturerRecordsWithSupportedRuntimeModels": 116,
+    "manufacturerRecordsWithSupportedRuntimeModels": 117,
     "manufacturerRecordsWithSchematicSupport": 281,
     "manufacturerRecordsWithPcbSupport": 219,
     "manufacturerRecordsWithBreadboardFitDiagnostic": 1819,
@@ -720200,8 +720200,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4020-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–80 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 80000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/76c9c081-4945-4c85-9129-9356e1ad6734/xgl4020.pdf",
@@ -720234,7 +720238,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {

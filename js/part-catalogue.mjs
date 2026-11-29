@@ -6,6 +6,7 @@ import { regulatorDcModel, lowCurrentRegulatorDcModel } from "./st-adjustable-re
 import { findNativeKingbrightDisplay } from "./native-kingbright-display.mjs";
 import { findNativeB3f } from "./native-b3f.mjs";
 import { findNativeEeprom } from "./native-eeprom-parts.mjs";
+import { findNativeXgl4020 } from "./native-xgl4020.mjs";
 
 export const MANUFACTURER_PART_RECORDS = Object.freeze(ledger.records.map((record) => Object.freeze(record)));
 
@@ -46,7 +47,7 @@ export function getManufacturerPartEvidenceSummary(record) {
     missingEvidenceCodes: readiness.missingEvidenceCodes,
     evidenceBlockerCodes: readiness.evidenceBlockerCodes,
     simulationStatus: record.modelStatus ?? record.simulationModel?.status ?? "unspecified",
-    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null) ?? (findNativeStLowCurrentRegulator(record.id) ? lowCurrentRegulatorDcModel : null) ?? (hasL7805DcModel(record.id) ? l7805DcModel : null),
+    runtimeModel: findNativeXgl4020(record.id)?.runtimeModel ?? findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null) ?? (findNativeStLowCurrentRegulator(record.id) ? lowCurrentRegulatorDcModel : null) ?? (hasL7805DcModel(record.id) ? l7805DcModel : null),
     datasheetUrl: record.datasheet?.url ?? null,
     datasheetChecksumPresent: Boolean(record.datasheet?.sha256),
     pinMap: Object.freeze(pinMap.map(Object.freeze)),

@@ -24,9 +24,9 @@ function makeRcLowPass({ startHz = 159.15494309189535, stopHz = startHz, pointsP
   return project;
 }
 
-function makeRlLowPass() {
+function makeRlLowPass(inductorId = "passive.inductor") {
   let project = createEmptyProject({ name: "Linear AC RL verification" });
-  for (const libraryId of ["power.ac-source", "passive.inductor", "passive.resistor", "ground.signal"]) project = addComponent(project, libraryId);
+  for (const libraryId of ["power.ac-source", inductorId, "passive.resistor", "ground.signal"]) project = addComponent(project, libraryId);
   const pin = (reference, terminal) => `${project.components.find((item) => item.reference === reference).instanceId}:${terminal}`;
   project = connectPins(project, pin("V1", "+"), pin("L1", "1"));
   project = connectPins(project, pin("L1", "2"), pin("R1", "1"));
@@ -34,10 +34,35 @@ function makeRlLowPass() {
   project = connectPins(project, pin("GND1", "0"), pin("V1", "-"));
   return {
     ...project,
-    components: project.components.map((item) => item.reference === "R1" ? { ...item, value: "100 Ω" } : item.reference === "L1" ? { ...item, value: "100 mH" } : item),
+    components: project.components.map((item) => item.reference === "R1" ? { ...item, value: "100 Ω" } : item.libraryId === "passive.inductor" ? { ...item, value: "100 mH" } : item),
     linearAcSweep: { startHz: 159.15494309189535, stopHz: 159.15494309189535, pointsPerDecade: 12, outputNet: project.nets.find((net) => net.endpoints.includes(pin("L1", "2"))).id }
   };
 }
+
+test("the exact XGL4020 model reproduces the vendor checkpoints through AC dispatch", () => {
+  const project = makeRlLowPass("coilcraft.xgl4020-102mec");
+  const runAt = frequencyHz => runProjectAnalysis({ ...project, linearAcSweep: {
+    ...project.linearAcSweep, startHz: frequencyHz, stopHz: frequencyHz
+  } });
+  for (const [frequencyHz, real, imaginary] of [
+    [100_000, 0.013251, 0.594396],
+    [1_000_000, 0.152425, 5.812049],
+    [10_000_000, 4.554492, 57.912023],
+    [80_000_000, 413.994620, -549.941384]
+  ]) {
+    const analysis = runAt(frequencyHz);
+    assert.equal(analysis.state, "complete", analysis.message);
+    assert.ok(analysis.modelIds.includes("coilcraft-xgl4020-102-ac-v1"));
+    const output = analysis.result.samples[0].output;
+    assert.ok(Math.abs(output.magnitudeV - 100 / Math.hypot(100 + real, imaginary)) < 1e-8);
+    assert.ok(Math.abs(output.phaseDegrees + Math.atan2(imaginary, 100 + real) * 180 / Math.PI) < 1e-6);
+  }
+  for (const frequencyHz of [99_999, 80_000_001]) {
+    const analysis = runAt(frequencyHz);
+    assert.equal(analysis.state, "blocked");
+    assert.match(analysis.message, /100 kHz–80 MHz/);
+  }
+});
 
 test("linear AC sweep matches the analytical RC cutoff magnitude and phase", () => {
   const result = runProjectAnalysis(makeRcLowPass());
