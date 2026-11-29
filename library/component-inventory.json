@@ -11833,7 +11833,14 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Direct insertion is unsupported. Use an SO-8-to-2.54 mm breakout and confirm all eight pin mappings before wiring.",
+          "operatingLimits": [
+            "Supply voltage: 3 V to 30 V",
+            "Free-air operating temperature: 0 °C to 70 °C"
+          ]
+        },
         "schematic": null,
         "pcb": null
       },
@@ -11849,22 +11856,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"

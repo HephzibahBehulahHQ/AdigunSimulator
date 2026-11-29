@@ -218,7 +218,7 @@
         "checkedAt": "2026-11-02"
       },
       "evidenceNote": "library/evidence/st.lm358dt.md",
-      "notes": "ST lists exact orderable LM358DT as active in SO-8. The datasheet pin-number/function map is recorded. Datasheet checksum, licensed symbol/footprint assets, physical pad map, validated model, complete metadata, and human review remain incomplete. Not counted as verified.",
+      "notes": "ST lists LM358DT as active in SO-8. Source-backed pin functions, symbol and footprint assets, and operating conditions are recorded. A datasheet checksum, independent review, and a validated exact-device model remain pending.",
       "typeCode": "E01",
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm358dt/symbol.svg",
@@ -248,6 +248,52 @@
         "6": "6",
         "7": "7",
         "8": "8"
+      },
+      "package": "SO-8",
+      "modelStatus": "not-modelled",
+      "ratings": [
+        {
+          "name": "Operating supply voltage",
+          "minimum": 3,
+          "maximum": 30,
+          "unit": "V"
+        },
+        {
+          "name": "Operating free-air temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
+        }
+      ],
+      "warnings": [
+        "Observe the input common-mode limits in datasheet Table 2. Check output swing under the intended load using Table 3 before assuming rail-to-rail behavior."
+      ],
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Direct insertion is unsupported. Use an SO-8-to-2.54 mm breakout and confirm all eight pin mappings before wiring.",
+        "operatingLimits": [
+          "Supply voltage: 3 V to 30 V",
+          "Free-air operating temperature: 0 °C to 70 °C"
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "LM358DT dual operational amplifier",
+          "description": "Two low-power operational amplifiers in an SO-8 package."
+        },
+        "de": {
+          "name": "LM358DT Doppeloperationsverstärker",
+          "description": "Zwei stromsparende Operationsverstärker in einem SO-8-Gehäuse."
+        },
+        "yo": {
+          "name": "LM358DT amúgbòòrò àmì méjì",
+          "description": "Amúgbòòrò àmì méjì tí ń lo agbára díẹ̀ nínú àpò SO-8."
+        },
+        "pcm": {
+          "name": "LM358DT two op-amp",
+          "description": "Two op-amp wey dey use small power inside SO-8 package."
+        }
       }
     },
     {

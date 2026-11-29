@@ -21,15 +21,16 @@ ST lists the exact LM358DT order code as active in the SO-8 package. The datashe
 | 7 | OUT2 | analog |
 | 8 | VCC+ | power-in |
 
-ST lists a PSpice model on its product page, but it has not been retrieved, rights-reviewed, or validated against this simulator. ST PDF download failed during this evidence pass, so no datasheet checksum is claimed.
+## Operating conditions and assembly
+
+DocID2163 Rev. 15 Table 2 gives a 3–30 V supply range and 0–70 °C operating free-air range. Table 2 also gives the input common-mode limits. Consult Table 3 for output swing under load. Table 8 identifies LM358DT as SO8 tape and reel.
+
+A solderless breadboard requires a compatible SO-8 breakout with all eight pins mapped. No alternate has been qualified. The ledger links the candidate symbol and PCB footprint assets and their checksums.
 
 ## Verification still required
 
-- Retrieve canonical datasheet bytes and record a reproducible SHA-256 checksum.
-- Add licensed symbol and SO-8 footprint assets; independently check pad numbering and geometry.
-- Retrieve and rights-review the official model, build fixture tests, and document its accuracy limits.
-- Add complete ratings, warnings, breadboard limits, alternatives, and four-locale metadata.
-- Obtain independent human review and date.
+- Retrieve canonical datasheet bytes and record their SHA-256. The latest attempt timed out.
+- Independently inspect pad numbering, geometry, and metadata before sign-off.
+- ST lists a PSpice model. Retrieval, license review, and simulation qualification remain pending.
 
 The record remains a candidate and is excluded from the verified-part count.
-
