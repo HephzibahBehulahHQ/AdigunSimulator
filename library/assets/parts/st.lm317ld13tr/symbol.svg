@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 138" role="img" aria-labelledby="title" data-license="CC0-1.0">
+<title id="title">LM317LD13TR low-current adjustable regulator</title>
+<style>path,rect{stroke:#111;stroke-width:1.5;fill:none}text{font:10px sans-serif}</style>
+<rect x="52" y="22" width="96" height="106"/>
+<text x="100" y="36" text-anchor="middle">Regulator</text>
+<g data-pin="1" data-pin-name="Input" data-electrical-type="power-in"><path d="M12 42H52"/><text x="60" y="45" text-anchor="start" data-pin-label-for="1">IN</text><text x="27" y="38" class="pin-number">1</text></g>
+<g data-pin="2" data-pin-name="Output" data-electrical-type="power-out"><path d="M12 64H52"/><text x="60" y="67" text-anchor="start" data-pin-label-for="2">OUT</text><text x="27" y="60" class="pin-number">2</text></g>
+<g data-pin="3" data-pin-name="Output" data-electrical-type="power-out"><path d="M12 86H52"/><text x="60" y="89" text-anchor="start" data-pin-label-for="3">OUT</text><text x="27" y="82" class="pin-number">3</text></g>
+<g data-pin="4" data-pin-name="Adjust" data-electrical-type="analog"><path d="M12 108H52"/><text x="60" y="111" text-anchor="start" data-pin-label-for="4">ADJ</text><text x="27" y="104" class="pin-number">4</text></g>
+<g data-pin="8" data-pin-name="NC" data-electrical-type="no-connect"><path d="M148 42H188"/><text x="140" y="45" text-anchor="end" data-pin-label-for="8">NC</text><text x="171" y="38" class="pin-number">8</text></g>
+<g data-pin="7" data-pin-name="Output" data-electrical-type="power-out"><path d="M148 64H188"/><text x="140" y="67" text-anchor="end" data-pin-label-for="7">OUT</text><text x="171" y="60" class="pin-number">7</text></g>
+<g data-pin="6" data-pin-name="Output" data-electrical-type="power-out"><path d="M148 86H188"/><text x="140" y="89" text-anchor="end" data-pin-label-for="6">OUT</text><text x="171" y="82" class="pin-number">6</text></g>
+<g data-pin="5" data-pin-name="NC" data-electrical-type="no-connect"><path d="M148 108H188"/><text x="140" y="111" text-anchor="end" data-pin-label-for="5">NC</text><text x="171" y="104" class="pin-number">5</text></g>
+</svg>

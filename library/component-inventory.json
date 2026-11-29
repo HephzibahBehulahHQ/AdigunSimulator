@@ -7,7 +7,7 @@
     "manufacturerRecords": 12200,
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
-    "manufacturerRecordsWithSymbolAssets": 1781,
+    "manufacturerRecordsWithSymbolAssets": 1787,
     "manufacturerRecordsWithFootprintAssets": 1740,
     "manufacturerRecordsWithSupportedRuntimeModels": 42,
     "byKind": {
@@ -851565,7 +851565,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217ld13tr/symbol.svg",
+        "sha256": "6c1a3b3bbda0bcfed676934cf975e8b98272d014fe93cf1a44d70d18cc86c111",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -851593,7 +851598,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851607,7 +851611,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851644,7 +851647,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217lz-tr/symbol.svg",
+        "sha256": "add38eee159e089d40c8eea6545f25fee6960dd6b6e2984b96ba208b1d3b9422",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -851672,7 +851680,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851686,7 +851693,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851753,7 +851759,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317ld13tr/symbol.svg",
+        "sha256": "f06d74503e5d9c9162c222cf924ef5324bbae0ea4c2c85cfcd8e0f7f83c2076e",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -851781,7 +851792,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851795,7 +851805,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851832,7 +851841,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz/symbol.svg",
+        "sha256": "8a2262123d5a72f9f7fadec30395c848d041eee9e4ed6b9d4c4851fc65e54a04",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -851860,7 +851874,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851874,7 +851887,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851911,7 +851923,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-ap/symbol.svg",
+        "sha256": "53e8aeaf7668b2d4ecd51cb9184d90215910d3ed7a8f585c452a22d7b49cf90a",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -851939,7 +851956,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851953,7 +851969,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851990,7 +852005,12 @@
           "pad": null
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-tr/symbol.svg",
+        "sha256": "169a5f5efdb5ea6b5db3033d0583e77f2d6b83b8371eabdfa856ac215386a18d",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
@@ -852018,7 +852038,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -852032,7 +852051,6 @@
           "LIMITS_AND_ALTERNATES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
