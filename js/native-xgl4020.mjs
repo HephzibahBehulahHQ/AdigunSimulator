@@ -1,0 +1,27 @@
+import ledger from "../library/parts-ledger.json" with { type: "json" };
+import land from "../library/assets/footprints/coilcraft.xgl4020-102mec/footprint.json" with { type: "json" };
+
+const pins = Object.freeze(["1", "2"]);
+const pads = land.pads.map(pad => ({
+  ...pad, shape: land.padPattern.shape,
+  widthMm: land.padPattern.widthMm, heightMm: land.padPattern.heightMm
+}));
+const bodyExtent = land.packageOutline.widthMm + land.packageOutline.planarToleranceMm;
+const parts = new Map(ledger.records
+  .filter(record => record.evidenceNote === "library/evidence/coilcraft.xgl4020.md" &&
+    record.footprintAsset && record.symbolAsset)
+  .map(record => [record.id, Object.freeze({
+    id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
+    manufacturer: record.manufacturer, prefix: "L", category: "Passive", pins,
+    pinNames: record.symbolPinMap, package: record.package, technology: "smd",
+    designStatus: record.footprintAsset.designStatus,
+    footprint: { ...land, partId: record.id, pads },
+    pcbBodySize: { widthMm: bodyExtent, heightMm: bodyExtent },
+    views: { breadboard: false, schematic: true, pcb: true },
+    mappingDiagnostics: {
+      breadboard: "Use an XGL4020 breakout and verify winding-start pad 1 and pad 2 continuity to the seated breadboard headers.",
+      pcb: "Clear space for the XGL4020 footprint and add the part again."
+    }
+  })]));
+
+export const findNativeXgl4020 = id => parts.get(id) ?? null;

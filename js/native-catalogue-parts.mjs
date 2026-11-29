@@ -9,5 +9,6 @@ import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from
 import { findNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj } from "./native-smbj.mjs";
+import { findNativeXgl4020 } from "./native-xgl4020.mjs";
 
-export const findNativeCataloguePart = id => findNativeBipolar(id) ?? findNativeMosfet(id) ?? findNativeEeprom(id) ?? findNativeSamtecHeader(id) ?? findNativeSmbj(id) ?? findNativeHvd308x(id) ?? findNativeB3f(id) ?? findNativeKingbrightDisplay(id) ?? findNativeStTriac(id) ?? findNativeStAdjustableRegulator(id) ?? findNativeStLowCurrentRegulator(id) ?? findNativeStL78(id);
+export const findNativeCataloguePart = id => findNativeBipolar(id) ?? findNativeMosfet(id) ?? findNativeEeprom(id) ?? findNativeSamtecHeader(id) ?? findNativeSmbj(id) ?? findNativeHvd308x(id) ?? findNativeB3f(id) ?? findNativeKingbrightDisplay(id) ?? findNativeStTriac(id) ?? findNativeStAdjustableRegulator(id) ?? findNativeStLowCurrentRegulator(id) ?? findNativeStL78(id) ?? findNativeXgl4020(id);
