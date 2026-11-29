@@ -7,6 +7,10 @@ export function schematicObstacle(component) {
   const h = Math.abs(height * Math.cos(angle)) + Math.abs(width * Math.sin(angle));
   return { id: component.instanceId, left: x + width / 2 - w / 2 - 8, right: x + width / 2 + w / 2 + 8, top: y + height / 2 - h / 2 - 19, bottom: y + height / 2 + h / 2 + 24 };
 }
+export function schematicObstaclesOverlap(a, b, clearance = 4) {
+  return a.left < b.right + clearance && a.right > b.left - clearance
+    && a.top < b.bottom + clearance && a.bottom > b.top - clearance;
+}
 export function segmentClearsBoxes(a, b, boxes) {
   const epsilon = .001;
   return boxes.every(box => a.x === b.x

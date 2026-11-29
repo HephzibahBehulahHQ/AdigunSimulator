@@ -1,6 +1,6 @@
 import { addComponent, findLibraryPart, moveComponent, updateComponent } from "./core.mjs";
 import { schematicGeometry } from "./schematic-pin-layout.mjs";
-import { schematicObstacle } from "./schematic-routing.mjs";
+import { schematicObstacle, schematicObstaclesOverlap } from "./schematic-routing.mjs";
 
 export function startComponentPlacement(libraryId) {
   const part = findLibraryPart(libraryId);
@@ -26,7 +26,7 @@ export function placementOverlaps(project, draft) {
   const box = schematicObstacle(placementComponent(draft));
   return project.components.some(component => {
     const other = schematicObstacle(component);
-    return box.left < other.right+4 && box.right > other.left-4 && box.top < other.bottom+4 && box.bottom > other.top-4;
+    return schematicObstaclesOverlap(box, other);
   });
 }
 export function firstFreeComponentPlacement(project, libraryId) {
