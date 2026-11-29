@@ -835,3 +835,30 @@ test("Kingbright DC fixture checks polarity and the datasheet point for all vari
     }
   }
 });
+
+test("ST D²PAK triacs preserve the same instance and tab mapping across Studio views", async () => {
+  const { addComponent, createEmptyProject, parseProject, serializeProject } = await import("../js/core.mjs");
+  const { findNativeStTriac } = await import("../js/native-st-triac.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { schematicPinPoint } = await import("../js/schematic-pin-layout.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/btb16.pdf") && row.package === "D²PAK");
+  assert.equal(rows.length, 6);
+  for (const row of rows) {
+    const part = findNativeStTriac(row.id);
+    const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
+    const [instance] = project.components;
+    for (const view of ["schematic", "pcb"]) {
+      assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
+    }
+    const [item] = projectComponentsForView(project, "breadboard").reconciliationItems;
+    assert.equal(item.instanceId, instance.instanceId);
+    assert.match(item.reason, /D²PAK breakout/);
+    assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
+    assert.equal(project.pcbFabrication.pads.find(pad => pad.pin === "2").widthMm, 8.9);
+    assert.equal(schematicPinPoint(instance, part.pins, "2").side, "top");
+    assert.deepEqual([...renderSchematicSymbol(part).matchAll(/data-symbol-pin="(\d+)"/g)].map(match => match[1]), part.pins);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "TRIAC_MODEL_UNAVAILABLE"));
+  }
+});
