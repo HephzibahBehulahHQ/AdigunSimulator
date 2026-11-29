@@ -8,7 +8,7 @@
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1787,
-    "manufacturerRecordsWithFootprintAssets": 1740,
+    "manufacturerRecordsWithFootprintAssets": 1742,
     "manufacturerRecordsWithSupportedRuntimeModels": 42,
     "byKind": {
       "generic-or-virtual-definition": 289,
@@ -851520,49 +851520,49 @@
           "pin": "1",
           "name": "Input",
           "electricalType": "power-in",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "3"
         },
         {
           "pin": "4",
           "name": "Adjust",
           "electricalType": "analog",
-          "pad": null
+          "pad": "4"
         },
         {
           "pin": "5",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": null
+          "pad": "5"
         },
         {
           "pin": "6",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "6"
         },
         {
           "pin": "7",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "7"
         },
         {
           "pin": "8",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": null
+          "pad": "8"
         }
       ],
       "symbolAsset": {
@@ -851571,7 +851571,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm217ld13tr/footprint.json",
+        "sha256": "ce7aa96f0ff6e843706411dc94e8c5f220795b3376669bb158843940a9e37d90",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -851590,11 +851596,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
@@ -851605,17 +851608,14 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -851714,49 +851714,49 @@
           "pin": "1",
           "name": "Input",
           "electricalType": "power-in",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "3"
         },
         {
           "pin": "4",
           "name": "Adjust",
           "electricalType": "analog",
-          "pad": null
+          "pad": "4"
         },
         {
           "pin": "5",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": null
+          "pad": "5"
         },
         {
           "pin": "6",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "6"
         },
         {
           "pin": "7",
           "name": "Output",
           "electricalType": "power-out",
-          "pad": null
+          "pad": "7"
         },
         {
           "pin": "8",
           "name": "NC",
           "electricalType": "no-connect",
-          "pad": null
+          "pad": "8"
         }
       ],
       "symbolAsset": {
@@ -851765,7 +851765,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm317ld13tr/footprint.json",
+        "sha256": "d7a1082e9ba3a17755b8e85f171f8f7407a9cd3d633794c6a76378852c89c755",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -851784,11 +851790,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
@@ -851799,17 +851802,14 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
