@@ -9,3 +9,9 @@ The [manufacturer drawing](https://www.coilcraft.com/getattachment/9c9def4a-72ad
 Studio can place the 15 exact order codes on the schematic and PCB using the shared copper pattern. A breadboard breakout requires pin-by-pin continuity evidence. Exact-order-code simulation remains pending. The ideal RL fixture does not model saturation, DC resistance, or temperature rise.
 
 For the routed XGL4020-102MEC fixture, the Studio print command produced three visually inspected PDFs. The schematic showed L1, its exact order code and its connection to the RL and return nets. The PCB print showed both pads and the routed copper. The breadboard print showed the breakout diagnostic and omitted physical L1 placement. The fixture passed DRC and produced front copper and board outline Gerbers, plated drill data and a BOM. The print review does not establish breakout fit or fabrication qualification.
+
+## XGL4020-102 small-signal model
+
+[Coilcraft Document 267](https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf) gives a 0.1–80 MHz range for the XGL4020-102 winding. The [vendor LTspice example](https://www.coilcraft.com/en-us/models/howto/using-coilcrafts-models-in-ltspice/) shows the same coefficients and an AC analysis topology. Its 8.2 mΩ series term agrees with the typical DCR in the ordering table.
+
+As a numerical checkpoint, calculate the parallel admittance of the series winding branch, the frequency-dependent shunt resistor, and the series capacitor/damping resistor. Invert that admittance and add the 8.2 mΩ series term. Using the document's coefficients gives approximately 0.0133 + j0.5944 Ω at 100 kHz, 0.1524 + j5.8120 Ω at 1 MHz, and 4.5545 + j57.9120 Ω at 10 MHz. These are calculated AC checkpoints for future runtime validation. The document's fit does not qualify the routed fixture's DC step, saturation, or temperature rise. The exact-part runtime diagnostic remains active.
