@@ -4,6 +4,7 @@ import { boardDefinitionErrors, boardGeometryErrors, minimumPcbTraceWidth } from
 import { auditPcbCopper, netPairClearance, disconnectedPcbNets } from "./pcb-copper.mjs";
 import { pcbCopperPads, validatePcbVias } from "./pcb-vias.mjs";
 import { boardOutlinePoints } from "./pcb-outline.mjs";
+import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
 const round = (value) => Number(Number(value).toFixed(6)).toString();
 const gerberCoord = (value) => String(Math.round(value * 1_000_000)).padStart(10,"0");
 const pointEqual = (a,b) => Array.isArray(b) && b.length === 2 && b.every(Number.isFinite) && Math.hypot(a.xMm-b[0],a.yMm-b[1]) <= 0.001;
@@ -45,6 +46,12 @@ export function validatePcbFabrication(project) {
     partIds.add(part.instanceId);
     if (part.rotationDeg !== undefined && (!Number.isInteger(part.rotationDeg) || part.rotationDeg < 0 || part.rotationDeg >= 360 || part.rotationDeg % 90 !== 0)) errors.push(`PCB part ${part.reference ?? part.instanceId} has an invalid quarter-turn rotation.`);
     if (!part.footprint || !["through-hole","smd"].includes(part.technology)) errors.push(`PCB part ${part.reference ?? part.instanceId} needs a package and supported technology.`);
+  }
+  for (const component of components.values()) {
+    const nativePart = findNativeCataloguePart(component.libraryId);
+    if (nativePart && !partIds.has(component.instanceId)) {
+      errors.push(`${component.reference} (${nativePart.defaultValue}) has no PCB footprint placement. ${nativePart.mappingDiagnostics?.pcb ?? "Place the source-backed footprint before export."}`);
+    }
   }
   const padKeys = new Set();
   for (const pad of pads) {

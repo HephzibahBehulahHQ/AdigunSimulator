@@ -651,3 +651,19 @@ test("TI HVD308x places sourced pads and preserves the NS mapping gap", async ()
     }
   }
 });
+
+test("PCB export blocks a routed board that omits a physical native catalogue part", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { createPcbRoute } = await import("../js/pcb-routing.mjs");
+  const { exportPcbFabrication } = await import("../js/pcb-export.mjs");
+  const project = addComponent(createEmptyProject(), "samtec.tsw-102-07-t-s");
+  const [{ instanceId }] = project.components;
+  const startPad = instanceId + ":1";
+  const endPad = instanceId + ":2";
+  const routed = createPcbRoute(connectPins(project, startPad, endPad), { startPad, endPad });
+  assert.equal(exportPcbFabrication(routed.project).status, "passed");
+  const incomplete = exportPcbFabrication(addComponent(routed.project, "ti.sn65hvd3088ensr"));
+  assert.equal(incomplete.status, "blocked");
+  assert.deepEqual(incomplete.files, {});
+  assert.match(incomplete.drc.errors.join("\n"), /SN65HVD3088ENSR.*TI NS 14-pin land pattern/);
+});
