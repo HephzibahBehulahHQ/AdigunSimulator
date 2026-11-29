@@ -1014,12 +1014,44 @@ test("ST SO-8 regulators preserve all lands and diagnose no-connects and split o
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, instanceId);
     }
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /SO-8 breakout/);
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_FIXTURE_WIRING"));
     const noConnect = connectPins(project, pin("5"), pin("1"));
     assert.ok(validateProject(noConnect).errors.some(error => error.rule === "REGULATOR_NC_CONNECTED"));
     assert.match(validatePcbFabrication(noConnect).errors.join("\n"), /pin 5 is no-connect/);
     const split = connectPins(connectPins(project, pin("3"), pin("1")), pin("6"), pin("4"));
     assert.ok(validateProject(split).errors.some(error => error.rule === "REGULATOR_OUTPUT_NET"));
     assert.match(validatePcbFabrication(split).errors.join("\n"), /pins 3 and 6 are permanently connected/);
+  }
+});
+
+test("ST SO-8 divider analysis handles each output and rejects invalid wiring", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.lm217ld13tr", "st.lm317ld13tr"]) {
+    for (const outputPin of ["2", "3", "6", "7"]) {
+      let project = createEmptyProject();
+      for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor", "passive.resistor"]) {
+        project = addComponent(project, part);
+      }
+      const [regulator, source, ground, upper, lower] = project.components;
+      source.value = "12 V";
+      upper.value = "100 Ω";
+      lower.value = "300 Ω";
+      const pin = (part, number) => part.instanceId + ":" + number;
+      for (const [a, b] of [
+        [pin(source, "+"), pin(regulator, "1")], [pin(source, "-"), pin(ground, "0")],
+        [pin(regulator, outputPin), pin(upper, "1")], [pin(upper, "2"), pin(regulator, "4")],
+        [pin(regulator, "4"), pin(lower, "1")], [pin(lower, "2"), pin(ground, "0")]
+      ]) project = connectPins(project, a, b);
+      const analysis = runProjectAnalysis(project);
+      assert.equal(analysis.state, "complete", analysis.message);
+      assert.match(analysis.message, /DocID2168/);
+      assert.ok(Math.abs(analysis.result.outputVoltageV - 5.015) < 1e-9);
+      assert.equal(analysis.scopeDcRecording.nodes[analysis.scopeDcRecording.preferredNet], analysis.result.outputVoltageV);
+      const bad = connectPins(project, pin(regulator, "8"), pin(ground, "0"));
+      const rejected = runProjectAnalysis(bad);
+      assert.ok(rejected.errors.some(error => error.code === "REGULATOR_NC_CONNECTED"));
+      assert.equal(rejected.scopeDcRecording, undefined);
+    }
   }
 });
