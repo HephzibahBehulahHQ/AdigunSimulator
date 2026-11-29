@@ -308,6 +308,44 @@ test("ST D²PAK triacs map A2 to the tab land in the recommended footprint", asy
   }
 });
 
+test("Studio routes and exports the ST D²PAK A2 tab as a single copper land", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  let project = addComponent(createEmptyProject(), "st.t1635-600g");
+  project = addComponent(project, "st.t1610-600g-tr");
+  const [first, second] = project.components;
+  project = connectPins(project, `${first.instanceId}:2`, `${second.instanceId}:2`);
+  const [{ id: netId }] = project.nets;
+  const tabs = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
+  assert.deepEqual(tabs.map(pad => [pad.instanceId, pad.pin, pad.widthMm, pad.heightMm]), [
+    [first.instanceId, "2", 8.9, 10.3],
+    [second.instanceId, "2", 8.9, 10.3]
+  ]);
+  const route = {
+    netId, layer: "F.Cu", widthMm: 0.25,
+    pointsMm: tabs.map(({ xMm, yMm }) => [xMm, yMm])
+  };
+  project.pcbFabrication.routes.push(route);
+  const preview = renderPcbPreviewSvg(project);
+  for (const { instanceId } of [first, second]) {
+    assert.ok(preview.includes(`data-pcb-pad="${instanceId}:2" data-pcb-net="${netId}"`));
+  }
+  const exported = exportPcbFabrication(project);
+  assert.equal(exported.status, "passed", exported.drc.errors.join("\n"));
+  assert.match(exported.files["board-F_Cu.gbr"], /R,8\.9X10\.3/);
+  assert.match(exported.files["board-F_Cu.gbr"], /R,3\.7X1\.3/);
+
+  const gate = project.pcbFabrication.pads.find(pad => pad.instanceId === first.instanceId && pad.pin === "3");
+  route.pointsMm.splice(1, 0, [gate.xMm, gate.yMm]);
+  const collision = exportPcbFabrication(project);
+  assert.equal(collision.status, "blocked");
+  assert.match(collision.drc.errors.join("\n"), /clearance|short/i);
+
+  project.pcbFabrication.routes.pop();
+  const disconnected = exportPcbFabrication(project);
+  assert.equal(disconnected.status, "blocked");
+  assert.match(disconnected.drc.errors.join("\n"), /has physical pads but no copper route/);
+});
+
 test("BCP SOT223 copper assets preserve both routed collector pads in the native PCB format", async () => {
   const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
   const ledger = await load("../library/parts-ledger.json");

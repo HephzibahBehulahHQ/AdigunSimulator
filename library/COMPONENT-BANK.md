@@ -36,4 +36,6 @@ The ledger contains 12,184 manufacturer records. It has 12,182 candidates, two i
 | Protection and related devices | 350 | 102 |
 | Total | 11,400 | 12,184 |
 
+The D²PAK PCB regression places two ST triacs through Studio's native project API and joins their A2 tabs. It checks the preview net, the front copper Gerber apertures, and DRC rejection of missing copper and a route across the gate land. This fixture covers one routed net. Hardware qualification, simulation, and breakout mapping remain pending.
+
 The family targets cover 4,079 current records when each family is capped at its target. The other families need 7,321 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
