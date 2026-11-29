@@ -26,7 +26,7 @@ const parts = new Map(ledger.records.filter(record => record.evidenceNote === "l
       designStatus: record.footprintAsset?.designStatus,
       views: { schematic: true, breadboard: false, pcb: Boolean(footprint) },
       mappingDiagnostics: {
-        breadboard: throughHole ? "Confirm the PDIP legs fit the BB400 center gap and check contact continuity before assigning holes."
+        breadboard: throughHole ? "Check the formed PDIP lead span against the BB400 center-gap rows and verify continuity from each numbered leg to its intended strip before assigning holes."
           : "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes.",
         pcb: footprint ? "Clear space on the PCB for the package footprint and add the part again."
           : "Obtain the TI NS 14-pin land pattern and verify its pad geometry and pin 1 orientation."

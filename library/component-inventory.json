@@ -866033,7 +866033,7 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "diagnostic": "Confirm the PDIP legs fit the BB400 center gap and check contact continuity before assigning holes."
+          "diagnostic": "Check the formed PDIP lead span against the BB400 center-gap rows and verify continuity from each numbered leg to its intended strip before assigning holes."
         },
         "schematic": true,
         "pcb": true
@@ -867186,7 +867186,7 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "diagnostic": "Confirm the PDIP legs fit the BB400 center gap and check contact continuity before assigning holes."
+          "diagnostic": "Check the formed PDIP lead span against the BB400 center-gap rows and verify continuity from each numbered leg to its intended strip before assigning holes."
         },
         "schematic": true,
         "pcb": true
