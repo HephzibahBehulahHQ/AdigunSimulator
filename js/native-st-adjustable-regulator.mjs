@@ -15,7 +15,8 @@ const sotPins = Object.freeze([...pins, "4"]);
 const sotPinPoints = Object.freeze({ ...pinPoints, "4": { x: 108, y: 12, side: "top" } });
 const outputTie = Object.freeze([Object.freeze(["2", "4"])]);
 const footprints = new Map([lm217, lm317, lm317s, lm317bs].map(land => [land.partId, land]));
-const parts = new Map(ledger.records.filter(record => footprints.has(record.id) && record.symbolAsset && record.footprintAsset)
+const parts = new Map(ledger.records.filter(record => record.manufacturer === "STMicroelectronics"
+  && record.datasheet?.url === "https://www.st.com/resource/en/datasheet/lm317.pdf" && record.symbolAsset)
   .map(record => [record.id, Object.freeze({
     id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
     manufacturer: record.manufacturer, prefix: "U", category: record.category,
@@ -23,12 +24,16 @@ const parts = new Map(ledger.records.filter(record => footprints.has(record.id) 
     pinPoints: record.package === "SOT-223" ? sotPinPoints : pinPoints,
     fixedContactPairs: record.package === "SOT-223" ? outputTie : undefined,
     fixedContactRule: "REGULATOR_OUTPUT_TAB_NET",
-    symbolSize, technology: "smd", package: record.package,
-    footprint: footprints.get(record.id), designStatus: record.footprintAsset.designStatus,
-    views: Object.freeze({ schematic: true, pcb: true, breadboard: false }),
+    symbolSize, technology: footprints.has(record.id) ? "smd" : "through-hole", package: record.package,
+    footprint: footprints.get(record.id), designStatus: record.footprintAsset?.designStatus,
+    views: Object.freeze({ schematic: true, pcb: footprints.has(record.id), breadboard: false }),
     mappingDiagnostics: Object.freeze({
-      breadboard: `Use a ${record.package} breakout with verified adjust, output tab and input mapping, and confirm breadboard fit.`,
-      pcb: `Clear a position on the PCB for the regulator's ${record.package} footprint and add the part again.`
+      breadboard: footprints.has(record.id)
+        ? `Use a ${record.package} breakout with verified adjust, output tab and input mapping, and confirm breadboard fit.`
+        : `Verify the ${record.package} lead fit and adjust, output and input hole mapping before breadboard placement.`,
+      pcb: footprints.has(record.id)
+        ? `Clear a position on the PCB for the regulator's ${record.package} footprint and add the part again.`
+        : `Qualify drill and copper land dimensions for the exact ${record.package} variant before PCB placement.`
     })
   })]));
 
