@@ -23,3 +23,6 @@ Keep candidate/in-review counts separate from verified parts. The target of 1,00
 
 `candidate` means source evidence is still being assembled. `in-review` means the evidence gate is complete and the record is queued for independent human review; it does not mean that review has happened. Only `verified` records with a named reviewer and dated review count toward the target or become insertable manufacturer parts.
 
+## Analog temperature sensor taxonomy gap
+
+The baseline master specification defines exactly 565 types. It has entries for NTC, RTD, thermocouple, and digital temperature sensors. LM35DZ/NOPB and MCP9700A-E/TO are linear analog ICs. Their records retain a missing type-code diagnostic pending an explicit taxonomy revision with a new stable code.
