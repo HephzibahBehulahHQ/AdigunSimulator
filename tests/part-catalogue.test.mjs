@@ -895,6 +895,36 @@ test("ST D²PAK regulators preserve native terminal and output tab identities", 
     assert.equal(output.netId, wired.nets[0].id);
     assert.equal(adjust.netId, "NC");
     assert.equal(input.netId, "NC");
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_FIXTURE_WIRING"));
+  }
+});
+
+test("ST D²PAK regulators run the bounded DS0433 DC divider fixture", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.lm217d2t-tr", "st.lm317d2t-tr"]) {
+    let project = createEmptyProject();
+    for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor", "passive.resistor"]) {
+      project = addComponent(project, part);
+    }
+    const [regulator, source, ground, upper, lower] = project.components;
+    source.value = "12 V";
+    upper.value = "100 Ω";
+    lower.value = "300 Ω";
+    const pin = (component, name) => component.instanceId + ":" + name;
+    for (const [a,b] of [
+      [pin(source,"+"),pin(regulator,"3")], [pin(source,"-"),pin(ground,"0")],
+      [pin(regulator,"2"),pin(upper,"1")], [pin(upper,"2"),pin(regulator,"1")],
+      [pin(regulator,"1"),pin(lower,"1")], [pin(lower,"2"),pin(ground,"0")]
+    ]) project = connectPins(project,a,b);
+    const analysis = runProjectAnalysis(project);
+    assert.equal(analysis.state,"complete",analysis.message);
+    assert.equal(analysis.result.referenceVoltageV,1.25);
+    assert.ok(Math.abs(analysis.result.outputVoltageV-5.015)<1e-9);
+    assert.equal(analysis.result.outputCurrentA,.0125);
+    const {nodes,preferredNet} = analysis.scopeDcRecording;
+    assert.equal(nodes[preferredNet],analysis.result.outputVoltageV);
+    project.components.find(item => item.instanceId===source.instanceId).value = "6 V";
+    assert.equal(runProjectAnalysis(project).errors[0].code,"REGULATOR_FIXTURE_RANGE");
   }
 });

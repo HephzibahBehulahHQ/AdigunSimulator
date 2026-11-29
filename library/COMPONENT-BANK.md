@@ -10,7 +10,7 @@ Continue in source-backed batches. Attach exact pin and package evidence, retain
 
 ## Sourcing coverage after the STMicroelectronics 16 A triac batch
 
-The ledger contains 12,194 manufacturer records. It has 12,192 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,781 with symbol assets, 1,738 with footprint assets, and 32 with supported runtime models across the ideal single-byte EEPROM, settled B3F DC, and nominal Kingbright segment fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
+The ledger contains 12,194 manufacturer records. It has 12,192 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,781 with symbol assets, 1,738 with footprint assets, and 34 with supported runtime models across the ideal single-byte EEPROM, settled B3F DC, nominal Kingbright segment, and nominal ST adjustable-regulator fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
 
 | Directive family | Target | Ledger records |
 | --- | ---: | ---: |
