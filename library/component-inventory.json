@@ -719244,6 +719244,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.04,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 0.66,
+          "maximum": 0.78,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-400mec/symbol.svg",
         "sha256": "f68b0df504f142fbaf3f4dee33cb13c7c97fbdf0778c503a05ae40a502975515",
@@ -719283,7 +719298,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719296,7 +719310,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719328,6 +719341,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.11,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 1.4,
+          "maximum": 1.7,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-111mec/symbol.svg",
         "sha256": "89f9c759a2e2674754e2a7c305ac0721c85ef82e189d52ca30a45c22ea29d137",
@@ -719367,7 +719395,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719380,7 +719407,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719412,6 +719438,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.25,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 2.5,
+          "maximum": 3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-251mec/symbol.svg",
         "sha256": "e6c5cac51135ebf58347237903af15538982060ee2300eb79ac5afde98b03ca3",
@@ -719451,7 +719492,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719464,7 +719504,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719496,6 +719535,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.33,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 3,
+          "maximum": 3.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-331mec/symbol.svg",
         "sha256": "d269cb58159a28d40e1a64ff0da824206fcaf467612080a0523e11804971a452",
@@ -719535,7 +719589,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719548,7 +719601,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719580,6 +719632,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.47,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 4.2,
+          "maximum": 5.1,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-471mec/symbol.svg",
         "sha256": "31bf0ca69085b537cd7a53881090a21d791ff499fb777064f70c28a1dab4a134",
@@ -719619,7 +719686,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719632,7 +719698,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719664,6 +719729,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.6,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 5.1,
+          "maximum": 5.9,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-601mec/symbol.svg",
         "sha256": "712d78db69b7805b7481ce40a2166536b80b4597c434c6f3a927705f0a5e480d",
@@ -719703,7 +719783,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719716,7 +719795,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719748,6 +719826,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.82,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 7.7,
+          "maximum": 8.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-821mec/symbol.svg",
         "sha256": "fdfbd937513be8531edcd00b09be593f9001d33ff9bee131cc0a6663b99105f6",
@@ -719787,7 +719880,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719800,7 +719892,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719832,6 +719923,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 1,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 8.2,
+          "maximum": 9,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-102mec/symbol.svg",
         "sha256": "ada9a2890d3363eab4b44e92ca2db0a5774a0298e7461ccd91e6fcacdaf1b516",
@@ -719871,7 +719977,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719884,7 +719989,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -719916,6 +720020,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 1.5,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 13,
+          "maximum": 14.3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-152mec/symbol.svg",
         "sha256": "f9375d7becfcc771ed3ba829ece594d78c3df4a17112fe970a64e802cdfd93d4",
@@ -719955,7 +720074,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -719968,7 +720086,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720000,6 +720117,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 2.2,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 19.5,
+          "maximum": 21.5,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-222mec/symbol.svg",
         "sha256": "829ab08588252d67bcac7b717ad2f83d93a07e358dc4f55247495cb695df4231",
@@ -720039,7 +720171,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720052,7 +720183,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720084,6 +720214,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 3.3,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 30.8,
+          "maximum": 34,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-332mec/symbol.svg",
         "sha256": "c348c7eee9af8b845cdcf2b9e9a96f538c954f30c34c8d8f90d4af748488126b",
@@ -720123,7 +720268,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720136,7 +720280,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720168,6 +720311,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 4.7,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 43,
+          "maximum": 47.3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-472mec/symbol.svg",
         "sha256": "0ef2fca23dce15834edf1c4869e87a2b7717e0c64e837e7c78d6445e7b053b57",
@@ -720207,7 +720365,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720220,7 +720377,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720252,6 +720408,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 5.6,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 48.7,
+          "maximum": 53.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-562mec/symbol.svg",
         "sha256": "b5f51f929c955fc651d43d63ef60004eaa5320e9a40c10ba8aa3b6c8de94fa47",
@@ -720291,7 +720462,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720304,7 +720474,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720336,6 +720505,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 6.8,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 63.6,
+          "maximum": 70,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-682mec/symbol.svg",
         "sha256": "8e8f95163ea98808e732c875b7783817e351e1450cc87c34d780b904a50e18e6",
@@ -720375,7 +720559,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720388,7 +720571,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -720420,6 +720602,21 @@
         }
       ],
       "evidenceNote": "library/evidence/coilcraft.xgl4020.md",
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 8.2,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 71,
+          "maximum": 78.1,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/coilcraft.xgl4020-822mec/symbol.svg",
         "sha256": "6c2fbd6a54cbc83aecad72cb0dfc87f93d9b50b10998225b847b0bc7aa19a0cf",
@@ -720459,7 +720656,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -720472,7 +720668,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "PACKAGE_EVIDENCE",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
