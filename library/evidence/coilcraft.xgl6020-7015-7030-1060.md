@@ -9,7 +9,11 @@ The manufacturer series tables list the selected MEC order codes and their nomin
 | [XGL7030](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl7030/) | 14 | 0.24–18 µH |
 | [XGL1060](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl1060/) | 11 | 1–10 µH |
 
-Studio supports schematic and PCB placement for all 46 order codes. Placement tests compare each code’s pads and package outline against its checksummed footprint asset. Physical breadboard placement requires a breakout with verified continuity. Lifecycle evidence, model validation, and independent review remain pending.
+Studio supports schematic and PCB placement for all 46 order codes. Placement tests compare each code’s pads and package outline against its checksummed footprint asset. Physical breadboard placement requires a breakout with verified continuity. Lifecycle evidence and independent review remain pending.
+
+## Small-signal AC models
+
+The Document 267 tables for [XGL6020](https://www.coilcraft.com/getmedia/6592036d-a87a-44c4-8cbe-b0fff9036ced/spice_XGL6020.pdf), [XGL7015](https://www.coilcraft.com/getmedia/5c1d113c-2515-48de-9cb7-032543442921/spice_xgl7015.pdf), [XGL7030](https://www.coilcraft.com/getmedia/f34bfb1b-c416-42fc-b7a4-728cfc2f67bc/spice_xgl7030.pdf), and [XGL1060](https://www.coilcraft.com/getmedia/121ee5c4-0ff0-4e40-a3e8-43219fac3ee6/spice_xgl1060.pdf) provide matching coefficients for all 46 catalogue codes. Studio enforces each winding’s published frequency range. The calculated port inductance at 1 MHz is within ±20% of nominal for each enabled code. The models describe zero-bias small-signal impedance and exclude DC bias, saturation, temperature rise, and transients.
 
 ## PCB mapping
 
