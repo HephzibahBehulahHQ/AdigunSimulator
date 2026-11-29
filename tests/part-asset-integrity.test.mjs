@@ -424,6 +424,40 @@ test("ST SOT-223 regulator exports both output lands on one routed net", async (
   }
 });
 
+test("ST SO-8 regulator exports four routed output lands and retains unwired NC lands", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const outputPins = ["2", "3", "6", "7"];
+  for (const id of ["st.lm217ld13tr", "st.lm317ld13tr"]) {
+    let project = addComponent(createEmptyProject(), id);
+    const [{ instanceId }] = project.components;
+    const endpoint = pin => `${instanceId}:${pin}`;
+    for (const pin of outputPins.slice(1)) project = connectPins(project, endpoint("2"), endpoint(pin));
+    const [{ id: netId }] = project.nets;
+    const outputPads = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
+    assert.deepEqual(outputPads.map(pad => pad.number), outputPins);
+    assert.deepEqual(project.pcbFabrication.pads.filter(pad => ["5", "8"].includes(pad.pin)).map(pad => pad.netId), ["NC", "NC"]);
+    const route = {
+      netId, layer: "F.Cu", widthMm: 0.25,
+      pointsMm: outputPads.map(({ xMm, yMm }) => [xMm, yMm])
+    };
+    project.pcbFabrication.routes.push(route);
+    const preview = renderPcbPreviewSvg(project);
+    for (const pin of outputPins) {
+      assert.ok(preview.includes(`data-pcb-pad="${instanceId}:${pin}" data-pcb-net="${netId}"`));
+    }
+    const result = exportPcbFabrication(project);
+    assert.equal(result.status, "passed", result.drc.errors.join("\n"));
+    const copper = result.files["board-F_Cu.gbr"];
+    assert.match(copper, /R,1\.4X0\.6/);
+    assert.equal((copper.match(/D03\*/g) ?? []).length, 8);
+
+    route.pointsMm.pop();
+    const incomplete = exportPcbFabrication(project);
+    assert.equal(incomplete.status, "blocked");
+    assert.match(incomplete.drc.errors.join("\n"), /\.7 .*not reached/);
+  }
+});
+
 test("BCP SOT223 copper assets preserve both routed collector pads in the native PCB format", async () => {
   const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
   const ledger = await load("../library/parts-ledger.json");
