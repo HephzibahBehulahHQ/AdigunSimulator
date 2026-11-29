@@ -865713,6 +865713,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -865752,7 +865771,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -865762,7 +865780,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -865836,6 +865853,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 105,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -865875,7 +865911,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -865885,7 +865920,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -865959,6 +865993,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -865999,7 +866052,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866009,7 +866061,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866083,6 +866134,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 1,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866122,7 +866192,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866132,7 +866201,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866206,6 +866274,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 1,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866245,7 +866332,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866255,7 +866341,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866329,6 +866414,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 20,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866368,7 +866472,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866378,7 +866481,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866452,6 +866554,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 20,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866491,7 +866612,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866501,7 +866621,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866611,6 +866730,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 20,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866645,7 +866783,6 @@
           "BREADBOARD_COMPATIBILITY",
           "FOOTPRINT_ASSET_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866656,7 +866793,6 @@
           "BREADBOARD_COMPATIBILITY",
           "FOOTPRINT_ASSET_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866730,6 +866866,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866769,7 +866924,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866779,7 +866933,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866853,6 +867006,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -866892,7 +867064,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -866902,7 +867073,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -866976,6 +867146,25 @@
         "checkedAt": "2026-11-29",
         "scope": "Exact order-code row in the TI package option addendum"
       },
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
+        },
+        {
+          "name": "signaling rate",
+          "maximum": 0.2,
+          "unit": "Mbps"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
         "sha256": "5da24ada598efdc462207a289f3732c142cc796be0f701c9626f37325cc593b4",
@@ -867016,7 +867205,6 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -867026,7 +867214,6 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
