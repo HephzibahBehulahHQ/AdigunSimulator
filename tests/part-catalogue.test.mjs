@@ -616,14 +616,14 @@ test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported
   }
 });
 
-test("XGL40xx, XGL50xx and XGL60xx order codes preserve pin identities and sourced copper in Studio", async () => {
+test("Native Coilcraft XGL order codes preserve pin identities and sourced copper in Studio", async () => {
   const { createEmptyProject, addComponent, serializeProject, parseProject, findLibraryPart } = await import("../js/core.mjs");
   const { projectComponentsForView } = await import("../js/view-projection.mjs");
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const { readFile } = await import("node:fs/promises");
-  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0|60[36]0) surface mount$/.test(row.package));
-  assert.equal(rows.length, 122);
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0|60[236]0|7015|7030|1060) surface mount$/.test(row.package));
+  assert.equal(rows.length, 168);
   for (const row of rows) {
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
     const [instance] = project.components;
@@ -631,9 +631,10 @@ test("XGL40xx, XGL50xx and XGL60xx order codes preserve pin identities and sourc
     assert.deepEqual(findLibraryPart(row.id).footprint.packageOutline, asset.packageOutline);
     assert.equal(project.pcbFabrication.parts[0].manufacturerPartNumber, row.manufacturerPartNumber);
     assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
+    const [originX, originY] = row.package === "XGL1060 surface mount" ? [10, 15] : [5, 5];
     for (const [index, pad] of project.pcbFabrication.pads.entries()) {
       assert.deepEqual([pad.xMm, pad.yMm, pad.widthMm, pad.heightMm],
-        [5 + asset.pads[index].xMm, 5 + asset.pads[index].yMm, asset.padPattern.widthMm, asset.padPattern.heightMm]);
+        [originX + asset.pads[index].xMm, originY + asset.pads[index].yMm, asset.padPattern.widthMm, asset.padPattern.heightMm]);
     }
     for (const view of ["schematic", "pcb"]) {
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
