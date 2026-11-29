@@ -2,12 +2,18 @@ import ledger from "../library/parts-ledger.json" with { type: "json" };
 import xgl4020Land from "../library/assets/footprints/coilcraft.xgl4020-102mec/footprint.json" with { type: "json" };
 
 import xgl4030Land from "../library/assets/footprints/coilcraft.xgl4030-102mec/footprint.json" with { type: "json" };
+import xgl5030TallLand from "../library/assets/footprints/coilcraft.xgl5030-181mec/footprint.json" with { type: "json" };
+import xgl5030Land from "../library/assets/footprints/coilcraft.xgl5030-901mec/footprint.json" with { type: "json" };
+import xgl5050Land from "../library/assets/footprints/coilcraft.xgl5050-103mec/footprint.json" with { type: "json" };
 
 const pins = Object.freeze(["1", "2"]);
 const lands = new Map([
-  ["library/evidence/coilcraft.xgl4020.md", xgl4020Land],
-  ["library/evidence/coilcraft.xgl4030.md", xgl4030Land]
+  ["XGL4020 surface mount", xgl4020Land],
+  ["XGL4030 surface mount", xgl4030Land],
+  ["XGL5030 surface mount", xgl5030Land],
+  ["XGL5050 surface mount", xgl5050Land]
 ]);
+const xgl5030TallWindings = new Set(["550", "181", "351", "401", "521", "601", "651", "821"]);
 // Document 267-2. The 420 winding does not establish a model for the 400 winding.
 // Winding code, upper MHz, R1 (Ω), R2 (Ω), C (pF), k1, k2, k3, k4, k5.
 const xgl4020Rows = [
@@ -62,10 +68,12 @@ const acModels = new Map([
 ])));
 export const getCoilcraftXglAcModel = id => acModels.get(id);
 const parts = new Map(ledger.records
-  .filter(record => lands.has(record.evidenceNote) &&
+  .filter(record => record.manufacturer === "Coilcraft" && lands.has(record.package) &&
     record.footprintAsset && record.symbolAsset)
   .map(record => {
-    const land = lands.get(record.evidenceNote);
+    const winding = record.manufacturerPartNumber.split("-")[1]?.slice(0, 3);
+    const land = record.package === "XGL5030 surface mount" && xgl5030TallWindings.has(winding)
+      ? xgl5030TallLand : lands.get(record.package);
     const { shape, widthMm, heightMm } = land.padPattern;
     const pads = land.pads.map(pad => ({ ...pad, shape, widthMm, heightMm }));
     const { widthMm: bodyWidth, lengthMm: bodyLength, planarToleranceMm } = land.packageOutline;
