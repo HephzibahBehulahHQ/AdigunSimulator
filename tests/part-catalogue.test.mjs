@@ -1024,11 +1024,16 @@ test("ST SO-8 regulators preserve all lands and diagnose no-connects and split o
   }
 });
 
-test("ST SO-8 divider analysis handles each output and rejects invalid wiring", async () => {
+test("ST low-current divider analysis uses each package's terminal identities", async () => {
   const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
-  for (const id of ["st.lm217ld13tr", "st.lm317ld13tr"]) {
-    for (const outputPin of ["2", "3", "6", "7"]) {
+  const so8Ids = ["st.lm217ld13tr", "st.lm317ld13tr"];
+  const to92Ids = ["st.lm217lz-tr", "st.lm317lz", "st.lm317lz-ap", "st.lm317lz-tr"];
+  for (const id of [...so8Ids, ...to92Ids]) {
+    const so8 = so8Ids.includes(id);
+    const input = so8 ? "1" : "2";
+    const adjust = so8 ? "4" : "1";
+    for (const outputPin of so8 ? ["2", "3", "6", "7"] : ["3"]) {
       let project = createEmptyProject();
       for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor", "passive.resistor"]) {
         project = addComponent(project, part);
@@ -1039,19 +1044,38 @@ test("ST SO-8 divider analysis handles each output and rejects invalid wiring", 
       lower.value = "300 Ω";
       const pin = (part, number) => part.instanceId + ":" + number;
       for (const [a, b] of [
-        [pin(source, "+"), pin(regulator, "1")], [pin(source, "-"), pin(ground, "0")],
-        [pin(regulator, outputPin), pin(upper, "1")], [pin(upper, "2"), pin(regulator, "4")],
-        [pin(regulator, "4"), pin(lower, "1")], [pin(lower, "2"), pin(ground, "0")]
+        [pin(source, "+"), pin(regulator, input)], [pin(source, "-"), pin(ground, "0")],
+        [pin(regulator, outputPin), pin(upper, "1")], [pin(upper, "2"), pin(regulator, adjust)],
+        [pin(regulator, adjust), pin(lower, "1")], [pin(lower, "2"), pin(ground, "0")]
       ]) project = connectPins(project, a, b);
       const analysis = runProjectAnalysis(project);
       assert.equal(analysis.state, "complete", analysis.message);
       assert.match(analysis.message, /DocID2168/);
       assert.ok(Math.abs(analysis.result.outputVoltageV - 5.015) < 1e-9);
       assert.equal(analysis.scopeDcRecording.nodes[analysis.scopeDcRecording.preferredNet], analysis.result.outputVoltageV);
-      const bad = connectPins(project, pin(regulator, "8"), pin(ground, "0"));
-      const rejected = runProjectAnalysis(bad);
-      assert.ok(rejected.errors.some(error => error.code === "REGULATOR_NC_CONNECTED"));
-      assert.equal(rejected.scopeDcRecording, undefined);
+      if (so8) {
+        const bad = connectPins(project, pin(regulator, "8"), pin(ground, "0"));
+        const rejected = runProjectAnalysis(bad);
+        assert.ok(rejected.errors.some(error => error.code === "REGULATOR_NC_CONNECTED"));
+        assert.equal(rejected.scopeDcRecording, undefined);
+      }
     }
+  }
+});
+
+test("ST TO-92 regulators preserve schematic identity and show the physical mapping gaps", async () => {
+  const { addComponent, createEmptyProject, findLibraryPart } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  for (const id of ["st.lm217lz-tr", "st.lm317lz", "st.lm317lz-ap", "st.lm317lz-tr"]) {
+    const project = addComponent(createEmptyProject(), id);
+    const [{ instanceId }] = project.components;
+    assert.deepEqual(findLibraryPart(id).pinLabels, { "1": "ADJ", "2": "IN", "3": "OUT" });
+    assert.equal(projectComponentsForView(project, "schematic").components[0].instanceId, instanceId);
+    for (const view of ["breadboard", "pcb"]) {
+      const [issue] = projectComponentsForView(project, view).reconciliationItems;
+      assert.equal(issue.instanceId, instanceId);
+      assert.match(issue.reason, /exact TO-92 lead form/);
+    }
+    assert.equal(project.pcbFabrication?.pads?.length ?? 0, 0);
   }
 });
