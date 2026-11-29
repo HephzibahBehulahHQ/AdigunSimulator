@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12246,
-      "in-review": 22,
+      "candidate": 12229,
+      "in-review": 39,
       "verified": 0,
       "rejected": 0
     }
@@ -53,7 +53,7 @@
       {
         "code": "E",
         "declaredTypes": 47,
-        "partRecords": 4,
+        "partRecords": 21,
         "verifiedRecords": 0,
         "coveredTypes": 0,
         "missingTypes": 47
@@ -475222,45 +475222,23 @@
     },
     {
       "partId": "st.l7805cdt-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7805cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7805cp",
@@ -475345,24 +475323,13 @@
     },
     {
       "partId": "st.l7805abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7805abp",
@@ -475447,24 +475414,13 @@
     },
     {
       "partId": "st.l7805acd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7805acp",
@@ -475555,24 +475511,13 @@
     },
     {
       "partId": "st.l7806cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7806abv",
@@ -475634,24 +475579,13 @@
     },
     {
       "partId": "st.l7806abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7806acv",
@@ -475771,24 +475705,13 @@
     },
     {
       "partId": "st.l7808cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7808abv",
@@ -475850,24 +475773,13 @@
     },
     {
       "partId": "st.l7808abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7808acv",
@@ -475987,24 +475899,13 @@
     },
     {
       "partId": "st.l7809cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7809cp",
@@ -476095,24 +475996,13 @@
     },
     {
       "partId": "st.l7809abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7809acv",
@@ -476199,24 +476089,13 @@
     },
     {
       "partId": "st.l7812cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7812cp",
@@ -476301,24 +476180,13 @@
     },
     {
       "partId": "st.l7812abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7812acv",
@@ -476376,24 +476244,13 @@
     },
     {
       "partId": "st.l7812acd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7815cv",
@@ -476451,24 +476308,13 @@
     },
     {
       "partId": "st.l7815cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7815cp",
@@ -476553,24 +476399,13 @@
     },
     {
       "partId": "st.l7815abd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7815acv",
@@ -476628,24 +476463,13 @@
     },
     {
       "partId": "st.l7815acd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7818cv",
@@ -476761,24 +476585,13 @@
     },
     {
       "partId": "st.l7824cd2t-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.l7824cp",
