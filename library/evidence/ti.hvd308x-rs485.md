@@ -10,3 +10,14 @@ The candidate D0008A SOIC lands use PDF page 34, with 0.050 in pitch, 0.213 in r
 ## SN65HVD3088ENSR PCB evidence
 
 TI’s product page links the [MSOP002A mechanical outline](https://www.ti.com/lit/pdf/MSOP002A) for the NS package and a separate [14-pin CAD entry](https://vendor.ultralibrarian.com/TI/embedded/?gpn=SN65HVD3088E&package=NS&pin=14). The outline identifies the package’s leads. A dimensioned copper pattern could not be retrieved from the CAD entry during this review. Keep PCB placement pending until that package-specific footprint can be inspected for pad dimensions, row spacing, pin 1 orientation, and reuse terms.
+## Simulation model provenance
+
+TI publishes IBIS 3.2 revision 1.0 files for three SN65HVD308xE devices. Each archive contains one SOIC D model. The eight declared pins match the datasheet’s D-package pin table, including A on pin 6 and B on pin 7. The following hashes identify the original model bytes inspected during review.
+
+| TI archive | IBIS file | Component | SHA-256 |
+| --- | --- | --- | --- |
+| [SLLC149](https://www.ti.com/lit/zip/SLLC149) | `hvd3082e.ibs` | `HVD3082ED` | `0e36f8775d80e03babcf3237d5ac1d5f7ccd782c44ff6ce9ab13f1f4ba9ce7fb` |
+| [SLLC222](https://www.ti.com/lit/zip/SLLC222) | `hvd3085e.ibs` | `HVD3085ED` | `5c31a40cc6c59f0a97aecdff718c949805f52d29e05a0ef6b85e6c37928cc506` |
+| [SLLC221](https://www.ti.com/lit/zip/SLLC221) | `HVD3088E.ibs` | `HVD3088ED` | `bfa2f9970081fdd86d42bc8dfac0f658cbb50619e9ca5d92cc7743c288f6299f` |
+
+These models are candidates for SOIC signal-integrity checks. Package parasitics need separate evidence for DGK, P, and NS. No exact SN75 model was located. Studio’s missing-model diagnostic remains active. A future qualification should check differential output at 54 Ω, receiver thresholds, and enable timing under the datasheet’s stated supply and loading conditions. Functional receiver and driver state behavior requires its own validation.
