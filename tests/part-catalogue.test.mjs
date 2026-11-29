@@ -1105,7 +1105,7 @@ test("ST L78 surface-mount variants preserve the sourced ground tab across nativ
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, first.instanceId);
     }
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /ground tab/);
-    const expectedCode = ["st.l7805cdt-tr", "st.l7805cd2t-tr"].includes(row.id) ? "L7805_FIXTURE_WIRING" : "L78_MODEL_UNAVAILABLE";
+    const expectedCode = "L7805_FIXTURE_WIRING";
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === expectedCode));
     project = connectPins(project, first.instanceId + ":2", second.instanceId + ":2");
     const [{ id: netId }] = project.nets;
@@ -1122,17 +1122,19 @@ test("ST L78 surface-mount variants preserve the sourced ground tab across nativ
   }
 });
 
-test("ST L7805C surface-mount variants run the DS0422 nominal DC fixture", async () => {
+test("ST L78 surface-mount variants run the DS0422 nominal DC fixture", async () => {
   const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
-  for (const id of ["st.l7805cdt-tr", "st.l7805cd2t-tr"]) {
+  const variants = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/l78.pdf") && row.footprintAsset);
+  assert.equal(variants.length, 17);
+  for (const { id, ratings: [{ value: output }] } of variants) {
     let project = createEmptyProject();
     for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor"]) {
       project = addComponent(project, part);
     }
     const [regulator, source, ground, load] = project.components;
-    source.value = "9 V";
-    load.value = "250 Ω";
+    source.value = `${output + 4} V`;
+    load.value = `${output * 50} Ω`;
     const pin = (part, number) => part.instanceId + ":" + number;
     for (const [a, b] of [
       [pin(source, "+"), pin(regulator, "1")], [pin(source, "-"), pin(ground, "0")],
@@ -1141,9 +1143,9 @@ test("ST L7805C surface-mount variants run the DS0422 nominal DC fixture", async
     ]) project = connectPins(project, a, b);
     const analysis = runProjectAnalysis(project);
     assert.equal(analysis.state, "complete", analysis.message);
-    assert.equal(analysis.result.outputVoltageV, 5);
+    assert.equal(analysis.result.outputVoltageV, output);
     assert.equal(analysis.result.outputCurrentA, .02);
-    assert.equal(analysis.scopeDcRecording.nodes[analysis.scopeDcRecording.preferredNet], 5);
+    assert.equal(analysis.scopeDcRecording.nodes[analysis.scopeDcRecording.preferredNet], output);
     project.components.find(item => item.instanceId === source.instanceId).value = "6 V";
     const blocked = runProjectAnalysis(project);
     assert.equal(blocked.errors[0].code, "L7805_FIXTURE_RANGE");
