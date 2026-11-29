@@ -357907,6 +357907,24 @@
         "sha256": "4539c2f0d83dc75378e217a14cfd655ca7656c857416e27fc299820b42395163",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "ST DS0433 Rev 22 Figures 1 and 19, Footprint_0079457.",
+        "assetPath": "library/assets/footprints/st.lm217d2t-tr/footprint.json",
+        "designNote": "The output is on tab land 2. Figure 19 shows only two outer lead lands."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm217d2t-tr/footprint.json",
+        "sha256": "ba3ee306f4a0ac7adb892f698c169359de11573dfe136b1c8afc4d59ea48b8e0",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     },
     {
@@ -357960,6 +357978,24 @@
         "sha256": "7952c1cf72fabb621b4ada1ffc25011bb6de8bb3185e290e3fbbe401b5d7c2d6",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "drawing": "ST DS0433 Rev 22 Figures 1 and 19, Footprint_0079457.",
+        "assetPath": "library/assets/footprints/st.lm317d2t-tr/footprint.json",
+        "designNote": "The output is on tab land 2. Figure 19 shows only two outer lead lands."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.lm317d2t-tr/footprint.json",
+        "sha256": "20b349a8f89864eadd4fe8fc63359d3038454d92a8e255b68cd54859dc022b65",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
       }
     },
     {
