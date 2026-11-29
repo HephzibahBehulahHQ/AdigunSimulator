@@ -3072,7 +3072,9 @@
       "datasheet": {
         "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP970X-Data-Sheet-DS20001942.pdf",
         "title": "MCP970X Low-Power Linear Active Thermistor ICs",
-        "accessedAt": "2026-11-23"
+        "accessedAt": "2026-11-29",
+        "sha256": "20c4b105afd1be242aff84061e0d9b9e8c241015773ae05ec9a149d5c9b2bc20",
+        "sha256Bytes": 592840
       },
       "manufacturerSources": [
         {
@@ -3163,6 +3165,25 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "modelStatus": "not-modelled",
+      "translations": {
+        "en": {
+          "name": "MCP9700A-E/TO analog temperature sensor",
+          "description": "Leaded temperature sensor with a linear analog output."
+        },
+        "de": {
+          "name": "MCP9700A-E/TO analoger Temperatursensor",
+          "description": "Bedrahteter Temperatursensor mit linearem Analogausgang."
+        },
+        "yo": {
+          "name": "MCP9700A-E/TO olùmọ̀ ìwọ̀n ooru",
+          "description": "Ẹ̀rọ oníẹsẹ̀ fún ìwọ̀n ooru tí foliteji àbájáde rẹ̀ ń yí padà pẹ̀lú ìwọ̀n ooru."
+        },
+        "pcm": {
+          "name": "MCP9700A-E/TO analog temperature sensor",
+          "description": "E get legs for board, and the analog voltage dey change linearly with temperature."
+        }
       }
     },
     {

@@ -14034,20 +14034,14 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "TYPE_CODE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "TYPE_CODE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
