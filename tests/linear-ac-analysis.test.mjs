@@ -115,6 +115,37 @@ test("XGL4030 AC models use their own bounds and port impedance", () => {
   assert.ok(pending.errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
 });
 
+test("XGL5030 and XGL5050 sweeps reproduce nominal inductance within tolerance at 1 MHz", () => {
+  const ranges = {
+    xgl5030: { 300: ["181"], 250: ["351", "401", "521", "601"], 200: ["651", "821", "901", "102", "122", "152", "182"],
+      100: ["222", "332", "472", "562", "682", "822", "103", "123", "153", "183", "223"] },
+    xgl5050: { 350: ["161"], 200: ["331", "501", "561", "721", "821"], 150: ["102", "122", "152", "182", "222", "282", "332", "472"],
+      100: ["562", "682", "822", "103"], 75: ["123", "153"], 50: ["183", "223", "333"] }
+  };
+  for (const [family, frequencyGroups] of Object.entries(ranges)) {
+    for (const [upperMhz, codes] of Object.entries(frequencyGroups)) {
+      for (const code of codes) {
+        const project = makeRlLowPass(`coilcraft.${family}-${code}mec`);
+        const run = stopHz => runProjectAnalysis({
+          ...project, linearAcSweep: { ...project.linearAcSweep, startHz: 1e6, stopHz }
+        });
+        const stopHz = Number(upperMhz) * 1e6;
+        const analysis = run(stopHz);
+        assert.equal(analysis.state, "complete", analysis.message);
+        assert.ok(analysis.modelIds.includes(`coilcraft-${family}-${code}-ac-v1`));
+        assert.equal(analysis.result.samples.at(-1).frequencyHz, stopHz);
+        const { magnitudeV, phaseDegrees } = analysis.result.samples[0].output;
+        const reactanceOhm = -100 * Math.sin(phaseDegrees * Math.PI / 180) / magnitudeV;
+        const nominalNanoHenry = Number(code.slice(0, 2)) * 10 ** Number(code[2]);
+        const fittedNanoHenry = reactanceOhm / (2 * Math.PI * 1e6) * 1e9;
+        assert.ok(Math.abs(fittedNanoHenry / nominalNanoHenry - 1) <= 0.2, `${family}-${code}: ${fittedNanoHenry} nH`);
+        assert.equal(run(stopHz + 1).state, "blocked");
+      }
+    }
+  }
+  assert.equal(runProjectAnalysis(makeRlLowPass("coilcraft.xgl5030-550mec")).state, "blocked");
+});
+
 test("linear AC sweep matches the analytical RC cutoff magnitude and phase", () => {
   const result = runProjectAnalysis(makeRcLowPass());
   assert.equal(result.state, "complete");
