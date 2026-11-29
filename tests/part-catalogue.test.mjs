@@ -748,3 +748,42 @@ test("B3F settled DC fixture computes both states and rejects unsupported loads"
     }
   }
 });
+
+test("Kingbright display placement preserves pin polarity and rejects split common nets", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { addComponent, connectPins, createEmptyProject, parseProject, serializeProject, validateProject } = await import("../js/core.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { findNativeKingbrightDisplay } = await import("../js/native-kingbright-display.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const { createPcbRoute } = await import("../js/pcb-routing.mjs");
+  const { exportPcbFabrication } = await import("../js/pcb-export.mjs");
+  const records = MANUFACTURER_PART_RECORDS.filter(row => row.evidenceNote === "library/evidence/kingbright.sa-sc56-11.md");
+  assert.equal(records.length, 8);
+  for (const row of records) {
+    const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
+    const [instance] = project.components;
+    const part = findNativeKingbrightDisplay(row.id);
+    const symbol = renderSchematicSymbol(part);
+    assert.match(symbol, row.manufacturerPartNumber.startsWith("SA") ? /common anode/ : /common cathode/);
+    assert.deepEqual([...symbol.matchAll(/data-symbol-pin="(\d+)"/g)].map(match => Number(match[1])).sort((a,b)=>a-b), [1,2,3,4,5,6,7,8,9,10]);
+    const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
+    assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.xMm, pad.yMm, pad.drillMm]),
+      asset.pads.map(pad => [pad.number, 15 + pad.xMm, 10 + pad.yMm, 1]));
+    assert.equal(projectComponentsForView(project, "pcb").components[0].instanceId, instance.instanceId);
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /15\.24 mm row spacing/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "DISPLAY_MODEL_UNAVAILABLE"));
+    let split = project;
+    for (const [a, b] of [[3, 2], [8, 9]]) {
+      const startPad = instance.instanceId + ":" + a;
+      const endPad = instance.instanceId + ":" + b;
+      const route = createPcbRoute(connectPins(split, startPad, endPad), { startPad, endPad });
+      assert.equal(route.status, "complete");
+      split = route.project;
+    }
+    assert.ok(validateProject(split).errors.some(error => error.rule === "DISPLAY_COMMON_NET"));
+    const exported = exportPcbFabrication(split);
+    assert.equal(exported.status, "blocked");
+    assert.match(exported.drc.errors.join(" "), /pins 3 and 8 are permanently connected/);
+  }
+});

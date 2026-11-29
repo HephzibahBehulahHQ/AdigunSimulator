@@ -1,3 +1,4 @@
+import { findNativeKingbrightDisplay } from "./native-kingbright-display.mjs";
 import { findNativeB3f } from "./native-b3f.mjs";
 import { runB3fSettledAnalysis } from "./b3f-settled-analysis.mjs";
 import { findNativeHvd308x } from "./native-hvd308x.mjs";
@@ -81,7 +82,7 @@ export function runProjectAnalysis(project) {
     const validation = validateProject(project);
     const wiringErrors = validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix }));
     const modelErrors = unmodelled.map(component => ({
-      code: findNativeHvd308x(component.libraryId) ? "RS485_MODEL_UNAVAILABLE" : findNativeSmbj(component.libraryId) ? "TVS_MODEL_UNAVAILABLE" : findNativeSamtecHeader(component.libraryId) ? "CONNECTOR_MODEL_UNAVAILABLE" : findNativeEeprom(component.libraryId) ? "EEPROM_MODEL_UNAVAILABLE" : findNativeMosfet(component.libraryId) ? "MOSFET_MODEL_UNAVAILABLE" : findNativeBipolar(component.libraryId).package === "SOT89" ? "BCX_MODEL_UNAVAILABLE" : "BCP_MODEL_UNAVAILABLE",
+      code: findNativeKingbrightDisplay(component.libraryId) ? "DISPLAY_MODEL_UNAVAILABLE" : findNativeHvd308x(component.libraryId) ? "RS485_MODEL_UNAVAILABLE" : findNativeSmbj(component.libraryId) ? "TVS_MODEL_UNAVAILABLE" : findNativeSamtecHeader(component.libraryId) ? "CONNECTOR_MODEL_UNAVAILABLE" : findNativeEeprom(component.libraryId) ? "EEPROM_MODEL_UNAVAILABLE" : findNativeMosfet(component.libraryId) ? "MOSFET_MODEL_UNAVAILABLE" : findNativeBipolar(component.libraryId).package === "SOT89" ? "BCX_MODEL_UNAVAILABLE" : "BCP_MODEL_UNAVAILABLE",
       message: `${component.reference} (${findNativeCataloguePart(component.libraryId).defaultValue}) has no validated device model.`,
       fix: "Use a supported device and circuit topology in a separate simulation project, or qualify a model for this exact order code."
     }));
