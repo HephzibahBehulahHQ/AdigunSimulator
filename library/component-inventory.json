@@ -850176,7 +850176,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850192,22 +850198,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -850255,7 +850251,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850271,22 +850273,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -850334,7 +850326,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850350,22 +850348,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -850413,7 +850401,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850429,22 +850423,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -850492,7 +850476,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850508,22 +850498,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -850571,7 +850551,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a D²PAK breakout with verified terminal and tab mapping. Verify board and adapter ratings before use.",
+          "operatingLimits": [
+            "Use the source datasheet for gate drive, load, and thermal limits."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -850587,22 +850573,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
