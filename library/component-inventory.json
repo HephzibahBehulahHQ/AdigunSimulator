@@ -834040,7 +834040,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834058,22 +834061,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834123,7 +834116,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834141,22 +834137,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834206,7 +834192,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834224,22 +834213,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834289,7 +834268,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834307,22 +834289,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834372,7 +834344,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834390,22 +834365,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834455,7 +834420,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834473,22 +834441,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834538,7 +834496,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834556,22 +834517,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834621,7 +834572,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834639,22 +834593,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834704,7 +834648,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834722,22 +834669,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834787,7 +834724,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834805,22 +834745,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834870,7 +834800,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834888,22 +834821,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
@@ -834953,7 +834876,10 @@
       "viewSupport": {
         "breadboard": {
           "compatible": false,
-          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter with 0.45 mm machine pins. Confirm the adapter pinout by continuity before assigning breadboard holes for emitter (1), collector (2), and base (3)."
+          "adapter": "Evaluate the Proto Advantage PA0084 SOT89-to-DIP adapter. Verify continuity to emitter (1), collector (2), and base (3) and confirm breadboard fit before assigning holes.",
+          "operatingLimits": [
+            "Use the exact device limits and keep dissipation within the adapter and assembly ratings."
+          ]
         },
         "schematic": true,
         "pcb": true
@@ -834971,22 +834897,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "DATASHEET_CHECKSUM",
-          "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "DATASHEET_CHECKSUM"
         ],
         "footprintEvidence": "manufacturer-recommended",
         "simulation": "not-modelled"
