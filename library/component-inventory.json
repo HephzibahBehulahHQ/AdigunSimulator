@@ -719312,7 +719312,8 @@
       },
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "reason": "Coilcraft Document 267 lists the 420 winding. The exact 400 winding needs matching AC coefficients or manufacturer confirmation of equivalence.",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf"
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/76c9c081-4945-4c85-9129-9356e1ad6734/xgl4020.pdf",
