@@ -1,3 +1,4 @@
+import { findNativeB3f, renderNativeB3f } from "./native-b3f.mjs";
 import { findNativeHvd308x, renderNativeHvd308x } from "./native-hvd308x.mjs";
 import { findNativeEeprom, renderNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, renderNativeSamtecHeader } from "./native-samtec-headers.mjs";
@@ -10,6 +11,8 @@ import { SCHEMATIC_PRIMITIVES } from "./schematic-primitives.mjs";
 const escape = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" })[c]);
 export function renderSchematicSymbol(part, component) {
   if (!part || !Array.isArray(part.pins) || !part.pins.length) return null;
+  const tactile = findNativeB3f(part.id);
+  if (tactile) return renderNativeB3f(tactile);
   const rs485 = findNativeHvd308x(part.id);
   if (rs485) return renderNativeHvd308x(rs485);
   const header = findNativeSamtecHeader(part.id);

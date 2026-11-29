@@ -667,3 +667,29 @@ test("PCB export blocks a routed board that omits a physical native catalogue pa
   assert.deepEqual(incomplete.files, {});
   assert.match(incomplete.drc.errors.join("\n"), /SN65HVD3088ENSR.*TI NS 14-pin land pattern/);
 });
+
+test("B3F native placement preserves candidate pads and catches split contact nets", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { addComponent, connectPins, createEmptyProject, validateProject } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { findNativeB3f } = await import("../js/native-b3f.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const records = MANUFACTURER_PART_RECORDS.filter(row => row.evidenceNote === "library/evidence/omron.b3f-switches.md");
+  assert.equal(records.length, 20);
+  for (const row of records) {
+    const project = addComponent(createEmptyProject(), row.id);
+    const [part] = project.components;
+    const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
+    const pads = project.pcbFabrication.pads;
+    assert.deepEqual(pads.map(pad => [pad.number, pad.xMm, pad.yMm, pad.drillMm]), asset.pads.map(pad => [pad.number, 5 + pad.xMm, 5 + pad.yMm, 1]));
+    assert.deepEqual([...renderSchematicSymbol(findNativeB3f(row.id)).matchAll(/data-symbol-pin="(\d)"/g)].map(match => match[1]), ["1", "2", "3", "4"]);
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /B3F adapter/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "SWITCH_MODEL_UNAVAILABLE"));
+    const pin = number => part.instanceId + ":" + number;
+    const wired = connectPins(connectPins(project, pin(1), pin(2)), pin(3), pin(4));
+    assert.equal(validateProject(wired).errors.some(error => error.rule === "SWITCH_FIXED_CONTACT_NET"), false);
+    const conflicting = connectPins(connectPins(project, pin(1), pin(3)), pin(2), pin(4));
+    assert.equal(validateProject(conflicting).errors.filter(error => error.rule === "SWITCH_FIXED_CONTACT_NET").length, 2);
+  }
+});

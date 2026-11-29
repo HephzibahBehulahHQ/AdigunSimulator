@@ -1,3 +1,4 @@
+import { findNativeB3f } from "./native-b3f.mjs";
 import { findNativeHvd308x, hvd308xPinPoint } from "./native-hvd308x.mjs";
 import { eepromPinPoint, findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, samtecHeaderPinPoint } from "./native-samtec-headers.mjs";
@@ -62,6 +63,8 @@ const customPinSides = {
 // Visual anchors for the editor's named electrical terminals.
 // Pin order here defines schematic placement only; it does not assert physical package pin numbers.
 export function schematicSymbolSize(libraryId) {
+  const tactile = findNativeB3f(libraryId);
+  if (tactile) return tactile.symbolSize;
   const rs485 = findNativeHvd308x(libraryId);
   if (rs485) return rs485.symbolSize;
   const header = findNativeSamtecHeader(libraryId);
@@ -106,6 +109,8 @@ function basePinPoint(component, pins, pin) {
     const point = smbjPinPoint(smbj, pin);
     return { x: x + point.x, y: y + point.y, side: point.side };
   }
+  const tactilePoint = findNativeB3f(component.libraryId)?.pinPoints[pin];
+  if (tactilePoint) return { ...tactilePoint, x: x + tactilePoint.x, y: y + tactilePoint.y };
   const rs485 = findNativeHvd308x(component.libraryId);
   if (rs485) {
     const point = hvd308xPinPoint(rs485, pin);
