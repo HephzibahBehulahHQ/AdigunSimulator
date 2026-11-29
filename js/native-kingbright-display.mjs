@@ -17,6 +17,11 @@ const parts = new Map(ledger.records.filter(row => row.evidenceNote === "library
     manufacturer: row.manufacturer, prefix: "DISP", category: "Instruments", technology: "through-hole",
     pins, pinPoints, symbolSize, pcbBodySize, commonAnode: row.symbolPinMap["3"] === "Common anode",
     pinLabels: row.symbolPinLabels, fixedContactPairs: [["3", "8"]], fixedContactRule: "DISPLAY_COMMON_NET",
+    runtimeModel: Object.freeze({
+      id: "kingbright-segment-dc", status: "supported", scope: "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+      forwardVoltageV: row.ratings.find(rating => rating.name === "Typical forward voltage at 10 mA and 25 °C").value,
+      testCurrentA: 0.01
+    }),
     footprint: {
       ...land, partId: row.id, pads,
       padPattern: { ...land.padPattern, drillSourceUrl: row.datasheet.url },

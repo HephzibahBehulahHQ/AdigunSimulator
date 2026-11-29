@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1747,
     "manufacturerRecordsWithFootprintAssets": 1730,
-    "manufacturerRecordsWithSupportedRuntimeModels": 24,
+    "manufacturerRecordsWithSupportedRuntimeModels": 32,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -847830,8 +847830,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.9,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
@@ -847845,7 +847848,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847857,13 +847859,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847955,8 +847957,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.8,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
@@ -847970,7 +847975,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847982,13 +847986,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848080,8 +848084,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.95,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
@@ -848095,7 +848102,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848107,13 +848113,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848205,8 +848211,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 2,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
@@ -848220,7 +848229,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848232,13 +848240,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848330,8 +848338,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.9,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
@@ -848345,7 +848356,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848357,13 +848367,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848455,8 +848465,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.8,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
@@ -848470,7 +848483,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848482,13 +848494,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848580,8 +848592,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 1.95,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
@@ -848595,7 +848610,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848607,13 +848621,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -848705,8 +848719,11 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact segment electrical behavior has not been qualified."
+        "id": "kingbright-segment-dc",
+        "status": "supported",
+        "scope": "5 V single-segment DC fixture at nominal 10 mA and 25 °C",
+        "forwardVoltageV": 2,
+        "testCurrentA": 0.01
       },
       "sources": [
         "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
@@ -848720,7 +848737,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -848732,13 +848748,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     }
   ]

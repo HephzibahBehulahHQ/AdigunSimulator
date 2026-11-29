@@ -15,3 +15,5 @@ Page 2 of each exact datasheet lists typical and maximum forward voltage at 10 m
 | YWA | 1.95 V | 2.40 V | 305 Ω |
 
 The resistor values come from `(5 V − typical forward voltage) / 10 mA`. They reproduce the tabulated point under a fixed-drop assumption. The tables also give a 10 µA maximum reverse current at 5 V. These checkpoints support a nominal single-segment DC fixture. Production current tolerance, brightness, multiplexing, and reverse behavior require additional model evidence.
+
+Studio supports the nominal 5 V, 10 mA, 25 °C single-segment fixture for all eight order codes. Use one DC source, the listed series resistor, one segment and at least one common terminal, with signal ground at source negative. The oscilloscope shows calculated steady voltages. Reverse polarity and unsupported test points produce diagnostics.

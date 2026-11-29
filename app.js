@@ -1175,6 +1175,10 @@ function renderResultDashboard(analysis) {
   if(result.kind==='ladder-scan'){
     metrics.push(['Instructions',String(result.instructionCount)],['Scan',result.scanMs+' ms'],['Recorded scans',String(result.samples.length)]);
     waveform='<div class="ladder-results"><p>Logical scan · output tags update together; contact feedback takes one scan. No physical current or motor model.</p><table><thead><tr><th>Output / tag</th><th>Final bit</th></tr></thead><tbody>'+Object.entries(result.samples.at(-1).bits).map(([tag,value])=>`<tr><td>${escape(tag)}</td><td>${value}</td></tr>`).join('')+'</tbody></table></div>';
+  } else if (result.kind === "kingbright-segment-dc") {
+    metrics.push(["Segment", result.segment],
+      ["Nominal segment current", Number((result.currentA * 1000).toPrecision(6)) + " mA"],
+      ["Typical forward voltage", result.forwardVoltageV + " V"]);
   } else if (result.kind === "b3f-settled-dc") {
     metrics.push(["Released current", result.releasedCurrentA + " A"],
       ["Pressed current", Number((result.pressedCurrentA * 1000).toPrecision(6)) + " mA"],
