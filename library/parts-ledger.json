@@ -359313,7 +359313,20 @@
             "minimumFinishedHoleMm": 1.063,
             "worstCaseLeadDiagonalMm": 1.124,
             "result": "fails-worst-case-fit",
-            "note": "At the published lower tolerance, the hole is smaller than the conservative lead envelope before insertion clearance. Copper land qualification cannot resolve this hole-fit failure."
+            "note": "At the published lower tolerance, the hole is smaller than the conservative lead envelope before insertion clearance. Copper land qualification cannot resolve this hole-fit failure.",
+            "alternativeScreen": {
+              "status": "analytical-only",
+              "scope": "Illustrative two-layer, 1 oz process. No native footprint or manufacturing approval.",
+              "nominalHoleMm": 1.35,
+              "nominalPadMm": 2.15,
+              "nominalPitchMm": 2.54,
+              "minimumHoleMm": 1.27,
+              "maximumHoleMm": 1.48,
+              "diametralLeadClearanceMm": 0.146,
+              "residualAnnularRingMm": 0.26,
+              "nominalCopperGapMm": 0.39,
+              "assumptions": "Subtract 0.075 mm hole registration from the concentric ring at the maximum hole diameter. Copper etch tolerance, relative lead and hole position, and insertion fit are outside this screen."
+            }
           }
         }
       },
