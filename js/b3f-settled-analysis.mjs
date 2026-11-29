@@ -41,8 +41,13 @@ export function runB3fSettledAnalysis(project) {
       pressedCurrentA >= minRatedCurrentA - 1e-12 && pressedCurrentA <= maxRatedCurrentA + 1e-12)) {
     return block("B3F_FIXTURE_LOAD_LIMIT", `Use 3–24 V DC and a positive resistance that gives ${minRatedCurrentA * 1000}–${maxRatedCurrentA * 1000} mA when pressed.`);
   }
+  const junction = [...seriesNets].find(net => net !== positive && net !== negative);
+  const pressedContactDropV = pressedCurrentA * pressedResistanceOhm;
+  const junctionVoltage = switchNets.includes(positive) ? volts - pressedContactDropV : pressedContactDropV;
   return { ...base, state: "complete", errors: [],
     message: "Settled DC only. The released state is ideal open. The pressed state uses the maximum initial contact resistance. Bounce and leakage require measurements.",
-    result: { kind: "b3f-settled-dc", releasedCurrentA: 0, pressedCurrentA, pressedContactDropV: pressedCurrentA * pressedResistanceOhm }
+    result: { kind: "b3f-settled-dc", releasedCurrentA: 0, pressedCurrentA, pressedContactDropV },
+    scopeDcRecording: { kind: "analytical-dc-output", model: "B3F settled pressed-state DC voltage",
+      preferredNet: junction, nodes: { [positive]: volts, [negative]: 0, [junction]: junctionVoltage } }
   };
 }
