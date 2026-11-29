@@ -7,7 +7,7 @@
     "manufacturerRecords": 12160,
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
-    "manufacturerRecordsWithSymbolAssets": 1739,
+    "manufacturerRecordsWithSymbolAssets": 1747,
     "manufacturerRecordsWithFootprintAssets": 1730,
     "manufacturerRecordsWithSupportedRuntimeModels": 24,
     "byKind": {
@@ -847811,7 +847811,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sa56-11ewa/symbol.svg",
+        "sha256": "d0e3e05a4b261f5a4e134edf3575a6dd9bdbf9dadcf6e65ddaff4caeced4a333",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ewa/footprint.json",
         "sha256": "da7446b37a59d6d1b5946bd77d2ee430b7e7454e68cf2f1b1cba71309f167be5",
@@ -847843,7 +847848,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847854,7 +847858,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847933,7 +847936,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sa56-11srwa/symbol.svg",
+        "sha256": "e540e096933c7a5e80e7059b40c180b64dcad536ba9a927a2619bbec961e81d7",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11srwa/footprint.json",
         "sha256": "254612cca0db3af41039edcc83fb74a6bc0ff40612d73a3819cde09bc0cf7be7",
@@ -847965,7 +847973,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847976,7 +847983,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848055,7 +848061,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sa56-11ywa/symbol.svg",
+        "sha256": "4856152c1c9e28f0d59c3d8845f6b61a1855e5ceb607d6b901cc2005c744e3cb",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ywa/footprint.json",
         "sha256": "f847585ce11f9f214bd5e8c9b59298ee21751b42a266fab44f82e24ba03fd82c",
@@ -848087,7 +848098,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848098,7 +848108,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848177,7 +848186,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sa56-11gwa/symbol.svg",
+        "sha256": "e8d1b54c41072dc3aab34642a6531eda35233ef0000588a0189d2d6a13d97827",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11gwa/footprint.json",
         "sha256": "5043b986ff6f2ea586ab2077c944951a5144c243a48bc1119fedb55da2c6ceac",
@@ -848209,7 +848223,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848220,7 +848233,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848299,7 +848311,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sc56-11ewa/symbol.svg",
+        "sha256": "0b6e58c70147acdb754f5bb77f25163558942461799354da813f9f85c8e31358",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ewa/footprint.json",
         "sha256": "2c7e863c9473da21f2367a46436b748a558fe86256d181c1e0fe04752692356a",
@@ -848331,7 +848348,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848342,7 +848358,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848421,7 +848436,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sc56-11srwa/symbol.svg",
+        "sha256": "96bb0af546478ec42b491fec6a2b9d8b27cbfc57ab6a43fe8afd7e73a0575c19",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11srwa/footprint.json",
         "sha256": "1a360bfef82e9b283bbb1de8f0e65ec101ff62403491512952612fc3cb7f2d69",
@@ -848453,7 +848473,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848464,7 +848483,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848543,7 +848561,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sc56-11ywa/symbol.svg",
+        "sha256": "dfdb0f7fa754c67e595c9d77328c220255a185e95e632214aa8179222a72a694",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ywa/footprint.json",
         "sha256": "2cc595693c0bad34363e913b53808666cc925e8c9746fbbef83de5019089dd59",
@@ -848575,7 +848598,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848586,7 +848608,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848665,7 +848686,12 @@
           "pad": "10"
         }
       ],
-      "symbolAsset": null,
+      "symbolAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/kingbright.sc56-11gwa/symbol.svg",
+        "sha256": "343db09ba1f9fd2decb308ff6f642cb72910b30308042bc982978836633d1104",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11gwa/footprint.json",
         "sha256": "68e96177cb10601e3e651e364397d212e39ad0b0ff849783af9ca14f834a10b3",
@@ -848697,7 +848723,6 @@
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848708,7 +848733,6 @@
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
           "RATINGS_UNITS",
-          "SYMBOL_ASSET_EVIDENCE",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"

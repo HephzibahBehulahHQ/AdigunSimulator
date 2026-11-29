@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 192" role="img" aria-labelledby="title" data-license="CC0-1.0">
+<title id="title">SA56-11SRWA common anode segment circuit</title>
+<style>path{stroke:#111;stroke-width:1.5;fill:none}circle{fill:#111}text{font:10px sans-serif}</style>
+<path d="M126 50V150"/>
+<g data-pin="1" data-pin-name="E" data-electrical-type="passive"><path d="M12 30H48"/><text x="16" y="26" data-pin-label-for="1">E</text><text x="38" y="26">1</text></g><path d="M48 30H71M87 30H126M87 25L71 30L87 35ZM71 24V36"/><circle cx="126" cy="30" r="1.6"/>
+<g data-pin="2" data-pin-name="D" data-electrical-type="passive"><path d="M12 50H48"/><text x="16" y="46" data-pin-label-for="2">D</text><text x="38" y="46">2</text></g><path d="M48 50H71M87 50H126M87 45L71 50L87 55ZM71 44V56"/><circle cx="126" cy="50" r="1.6"/>
+<g data-pin="4" data-pin-name="C" data-electrical-type="passive"><path d="M12 70H48"/><text x="16" y="66" data-pin-label-for="4">C</text><text x="38" y="66">4</text></g><path d="M48 70H71M87 70H126M87 65L71 70L87 75ZM71 64V76"/><circle cx="126" cy="70" r="1.6"/>
+<g data-pin="5" data-pin-name="DP" data-electrical-type="passive"><path d="M12 90H48"/><text x="16" y="86" data-pin-label-for="5">DP</text><text x="38" y="86">5</text></g><path d="M48 90H71M87 90H126M87 85L71 90L87 95ZM71 84V96"/><circle cx="126" cy="90" r="1.6"/>
+<g data-pin="6" data-pin-name="B" data-electrical-type="passive"><path d="M12 110H48"/><text x="16" y="106" data-pin-label-for="6">B</text><text x="38" y="106">6</text></g><path d="M48 110H71M87 110H126M87 105L71 110L87 115ZM71 104V116"/><circle cx="126" cy="110" r="1.6"/>
+<g data-pin="7" data-pin-name="A" data-electrical-type="passive"><path d="M12 130H48"/><text x="16" y="126" data-pin-label-for="7">A</text><text x="38" y="126">7</text></g><path d="M48 130H71M87 130H126M87 125L71 130L87 135ZM71 124V136"/><circle cx="126" cy="130" r="1.6"/>
+<g data-pin="9" data-pin-name="F" data-electrical-type="passive"><path d="M12 150H48"/><text x="16" y="146" data-pin-label-for="9">F</text><text x="38" y="146">9</text></g><path d="M48 150H71M87 150H126M87 145L71 150L87 155ZM71 144V156"/><circle cx="126" cy="150" r="1.6"/>
+<g data-pin="10" data-pin-name="G" data-electrical-type="passive"><path d="M12 170H48"/><text x="16" y="166" data-pin-label-for="10">G</text><text x="38" y="166">10</text></g><path d="M48 170H71M87 170H126M87 165L71 170L87 175ZM71 164V176"/><circle cx="126" cy="170" r="1.6"/>
+<path d="M126 30V50M126 150V170"/>
+<g data-pin="3" data-pin-name="Common anode" data-electrical-type="passive"><path d="M126 50H156"/><text x="133" y="46" data-pin-label-for="3">CA</text><text x="157" y="46">3</text></g>
+<g data-pin="8" data-pin-name="Common anode" data-electrical-type="passive"><path d="M126 150H156"/><text x="133" y="146" data-pin-label-for="8">CA</text><text x="157" y="146">8</text></g>
+</svg>
