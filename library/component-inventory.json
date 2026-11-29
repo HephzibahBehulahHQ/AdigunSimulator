@@ -843031,7 +843031,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm the formed leads seat across the 7.62 mm BB400 center gap and check contact continuity for all eight pins before assigning holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843148,7 +843151,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm the formed leads seat across the 7.62 mm BB400 center gap and check contact continuity for all eight pins before assigning holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843265,7 +843271,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm the formed leads seat across the 7.62 mm BB400 center gap and check contact continuity for all eight pins before assigning holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843359,7 +843368,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm square-post seating depth and continuity, then assign the numbered pins to separate BB400 strips at 2.54 mm pitch."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843456,7 +843468,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm square-post seating depth and continuity, then assign the numbered pins to separate BB400 strips at 2.54 mm pitch."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843565,7 +843580,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm square-post seating depth and continuity, then assign the numbered pins to separate BB400 strips at 2.54 mm pitch."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843686,7 +843704,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm square-post seating depth and continuity, then assign the numbered pins to separate BB400 strips at 2.54 mm pitch."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851348,7 +851369,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851460,7 +851484,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851572,7 +851599,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm the PDIP legs fit the BB400 center gap and check contact continuity before assigning holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851685,7 +851715,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851797,7 +851830,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -851909,7 +851945,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852021,7 +852060,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852163,7 +852205,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -852277,7 +852322,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852389,7 +852437,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a breakout for this exact package and verify every pad-to-header connection before assigning breadboard holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -852501,7 +852552,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Confirm the PDIP legs fit the BB400 center gap and check contact continuity before assigning holes."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -857241,7 +857295,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220 (single gauge) lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857325,7 +857382,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220 (single gauge) lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857409,7 +857469,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220 (single gauge) lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857493,7 +857556,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220 (double gauge) lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857577,7 +857643,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220 (double gauge) lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857667,7 +857736,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a D²PAK breakout with verified adjust, output tab and input mapping, and confirm breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -857751,7 +857823,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a D²PAK breakout with verified adjust, output tab and input mapping, and confirm breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -857829,7 +857904,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the TO-220FP lead fit and adjust, output and input hole mapping before breadboard placement."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -857925,7 +858003,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a SOT-223 breakout with verified adjust, output tab and input mapping, and confirm breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -858016,7 +858097,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Use a SOT-223 breakout with verified adjust, output tab and input mapping, and confirm breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -858131,7 +858215,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify a SO-8 breakout's eight pad-to-header mappings and breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -858209,7 +858296,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the exact TO-92 lead form and map ADJ, IN and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858329,7 +858419,10 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify a SO-8 breakout's eight pad-to-header mappings and breadboard fit."
+        },
         "schematic": true,
         "pcb": true
       },
@@ -858407,7 +858500,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the exact TO-92 lead form and map ADJ, IN and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858491,7 +858587,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the exact TO-92 lead form and map ADJ, IN and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858575,7 +858674,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify the exact TO-92 lead form and map ADJ, IN and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858664,7 +858766,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858748,7 +858853,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -858991,7 +859099,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859074,7 +859185,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859157,7 +859271,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859320,7 +859437,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859403,7 +859523,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859486,7 +859609,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859649,7 +859775,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859733,7 +859862,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859817,7 +859949,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -859981,7 +860116,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860065,7 +860203,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860229,7 +860370,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860313,7 +860457,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860397,7 +860544,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860481,7 +860631,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860645,7 +860798,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860729,7 +860885,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860893,7 +861052,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -860977,7 +861139,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861061,7 +861226,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861145,7 +861313,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861309,7 +861480,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861393,7 +861567,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861477,7 +861654,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861641,7 +861821,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861725,7 +861908,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861808,7 +861994,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -861971,7 +862160,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862054,7 +862246,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862137,7 +862332,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862300,7 +862498,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862383,7 +862584,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862546,7 +862750,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862629,7 +862836,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862792,7 +863002,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862875,7 +863088,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -862958,7 +863174,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863121,7 +863340,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863204,7 +863426,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863367,7 +863592,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863451,7 +863679,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863535,7 +863766,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863618,7 +863852,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863781,7 +864018,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220FP lead fit (outer lead span 4.95–5.20 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863864,7 +864104,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -863947,7 +864190,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -864030,7 +864276,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -864114,7 +864363,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (dual gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
@@ -864198,7 +864450,10 @@
       },
       "footprintAsset": null,
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "diagnostic": "Verify TO-220 (single gauge) lead fit (outer lead span 4.95–5.15 mm) and map IN, GND and OUT to compatible breadboard holes."
+        },
         "schematic": true,
         "pcb": false
       },
