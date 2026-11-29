@@ -128,12 +128,16 @@ test("Coilcraft model batches reproduce nominal inductance within tolerance at 1
     xgl6020: { 100: ["332", "472", "562", "682", "822", "103"], 150: ["102", "152", "222"], 200: ["471", "681"], 250: ["331"], 300: ["181"], 1000: ["550"] },
     xgl7015: { 100: ["152", "222"], 200: ["381", "561", "821", "102"], 250: ["201"] },
     xgl7030: { 50: ["153", "183"], 100: ["472", "562", "682", "822", "103"], 150: ["222", "332"], 200: ["471", "681", "102", "152"], 250: ["241"] },
-    xgl1060: { 100: ["182", "222", "272", "332", "472", "562", "682", "822", "103"], 150: ["102", "152"] }
+    xgl1060: { 100: ["182", "222", "272", "332", "472", "562", "682", "822", "103"], 150: ["102", "152"] },
+    xgl1010: { 200: ["271", "521"], 150: ["801", "122"], 100: ["152", "222", "332"],
+      50: ["472", "562", "682", "822", "103", "153"], 25: ["223", "333", "473", "563"] },
+    xgl1313: { 100: ["152", "222", "332", "472"], 75: ["682"], 50: ["822", "103", "153"], 25: ["223", "333", "473"] }
   };
   for (const [family, frequencyGroups] of Object.entries(ranges)) {
+    const suffix = ["xgl1010", "xgl1313"].includes(family) ? "med" : "mec";
     for (const [upperMhz, codes] of Object.entries(frequencyGroups)) {
       for (const code of codes) {
-        const project = makeRlLowPass(`coilcraft.${family}-${code}mec`);
+        const project = makeRlLowPass(`coilcraft.${family}-${code}${suffix}`);
         const run = stopHz => runProjectAnalysis({
           ...project, linearAcSweep: { ...project.linearAcSweep, startHz: 1e6, stopHz }
         });

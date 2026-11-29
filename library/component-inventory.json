@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 65,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
-    "manufacturerRecordsWithSupportedRuntimeModels": 280,
+    "manufacturerRecordsWithSupportedRuntimeModels": 308,
     "manufacturerRecordsWithSchematicSupport": 462,
     "manufacturerRecordsWithPcbSupport": 400,
     "manufacturerRecordsWithBreadboardFitDiagnostic": 1819,
@@ -733115,8 +733115,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-271-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733150,7 +733154,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733198,8 +733203,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-521-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733233,7 +733242,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733281,8 +733291,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-801-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–150 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 150000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733316,7 +733330,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733364,8 +733379,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-122-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–150 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 150000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733399,7 +733418,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733447,8 +733467,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-152-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733482,7 +733506,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733530,8 +733555,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-222-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733565,7 +733594,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733613,8 +733643,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-332-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733648,7 +733682,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733696,8 +733731,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-472-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733731,7 +733770,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733779,8 +733819,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-562-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733814,7 +733858,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733862,8 +733907,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-682-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733897,7 +733946,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -733945,8 +733995,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-822-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -733980,7 +734034,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734028,8 +734083,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-103-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734063,7 +734122,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734111,8 +734171,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-153-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734146,7 +734210,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734194,8 +734259,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-223-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734229,7 +734298,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734277,8 +734347,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-333-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734312,7 +734386,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734360,8 +734435,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-473-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734395,7 +734474,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734443,8 +734523,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1010-563-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/c01db688-9f5f-48cd-b179-bfc6ed7bfc5b/spice_xgl1010.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1010/",
@@ -734478,7 +734562,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734526,8 +734611,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-152-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734561,7 +734650,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734609,8 +734699,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-222-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734644,7 +734738,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734692,8 +734787,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-332-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734727,7 +734826,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734775,8 +734875,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-472-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734810,7 +734914,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734858,8 +734963,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-682-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–75 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 75000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734893,7 +735002,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -734941,8 +735051,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-822-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -734976,7 +735090,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735024,8 +735139,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-103-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -735059,7 +735178,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735107,8 +735227,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-153-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -735142,7 +735266,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735190,8 +735315,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-223-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -735225,7 +735354,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735273,8 +735403,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-333-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -735308,7 +735442,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -735356,8 +735491,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl1313-473-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–25 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/196738a3-cd58-432f-b7ef-c75400c822cc/spice_xgl1313.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 25000000
       },
       "sources": [
         "https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xgl/xgl1313/",
@@ -735391,7 +735530,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
