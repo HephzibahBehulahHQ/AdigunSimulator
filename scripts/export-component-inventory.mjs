@@ -33,6 +33,11 @@ const manufacturerRows = MANUFACTURER_PART_RECORDS.map(part => {
     category: part.category,
     function: part.type,
     pinMap: evidence.pinMap,
+    ...(part.datasheet.sha256 ? { datasheetChecksum: {
+      sourceUrl: part.datasheet.checksumSourceUrl ?? part.datasheet.url,
+      sha256: part.datasheet.sha256,
+      bytes: part.datasheet.sha256Bytes ?? null
+    } } : {}),
     symbolAsset: part.symbolAsset ?? null,
     footprintAsset: part.footprintAsset ?? null,
     viewSupport: {
@@ -77,7 +82,7 @@ const inventory = {
   records
 };
 const columns = ["kind", "id", "manufacturer", "partNumber", "package", "category", "function", "pinMap",
-  "symbolAsset", "footprintAsset", "viewSupport", "simulationModel", "sources", "readiness"];
+  "symbolAsset", "footprintAsset", "viewSupport", "simulationModel", "sources", "readiness", "datasheetChecksum"];
 const csvCell = value => {
   let cell = value == null ? "" : typeof value === "string" ? value : JSON.stringify(value);
   if (/^[=+\-@\t\r]/.test(cell)) cell = "'" + cell;
