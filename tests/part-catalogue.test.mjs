@@ -1170,6 +1170,9 @@ test("ST L78 through-hole parts retain schematic identities with physical diagno
       assert.equal(issue.instanceId, instanceId);
       assert.match(issue.reason, reason);
     }
+    const expectedDiagonal = row.package === "TO-220FP" ? "1.22" : "1.12";
+    assert.ok(projectComponentsForView(project, "pcb").reconciliationItems[0].reason.includes(
+      `Maximum lead diagonal is approximately ${expectedDiagonal} mm before assembly clearance.`));
     assert.equal(project.pcbFabrication?.parts?.length ?? 0, 0);
     project.pcbFabrication = {
       board: { widthMm: 40, heightMm: 24, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
