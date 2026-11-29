@@ -655,6 +655,11 @@
         "drawing": "SOD27 (DO-35) package outline. The axial package has two leads; the datasheet does not specify a fixed board pad pitch.",
         "assetPath": "library/assets/footprints/nexperia.1n4148/footprint.json",
         "designNote": "The 7.62 mm pitch is an application-selected layout convention, not a datasheet-defined footprint. Pad/drill dimensions are CC0 application defaults; pad 1/2 are schematic connection IDs mapped to anode/cathode, not manufacturer physical pin numbers."
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.nexperia.com/product/1N4148",
+        "checkedAt": "2026-11-29",
+        "scope": "Nexperia legacy glass-diode family. Nexperia reports transfer of manufacturing, sales and support to Tak Cheong under license."
       }
     },
     {

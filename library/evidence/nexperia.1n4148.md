@@ -12,7 +12,7 @@ Nexperia identifies the glass-diode family as axial SOD27 (DO-35), two leads. It
 
 ## Symbol limits
 
-The original CC0 SVG labels the two schematic connections A (anode) and K (cathode). Its connection IDs 1 and 2 are assigned by this application for schematic wiring; they are not manufacturer physical lead numbers. This family-level record is not an exact Tak Cheong orderable record. No physical footprint is attached. No device-specific simulation model, datasheet checksum, current producer lifecycle status, or independent human review is recorded. The candidate remains unverified.
+The original CC0 SVG labels the two schematic connections A (anode) and K (cathode). Its connection IDs 1 and 2 are assigned by this application for schematic wiring; they are not manufacturer physical lead numbers. This family-level record is not an exact Tak Cheong orderable record. The ledger records the downloaded legacy datasheet checksum and links an educational footprint. No device-specific simulation model or independent human review is recorded. Nexperia’s transfer statement documents the legacy family transition. Current Tak Cheong order codes and their lifecycle require separate evidence.
 
 
 ## Educational footprint
