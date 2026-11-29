@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "st.lm317bs-tr",
+  "package": "SOT-223",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.st.com/resource/en/application_note/cd00004438.pdf",
+    "drawing": "ST AN1703 Figure 8 pad geometry and DS0433 Figures 1 and 22 regulator pinout and package."
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -2.3,
+      "yMm": 3.2,
+      "widthMm": 1.2,
+      "heightMm": 1.5,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": 0,
+      "yMm": 3.2,
+      "widthMm": 1.2,
+      "heightMm": 1.5,
+      "shape": "rectangle"
+    },
+    {
+      "number": "3",
+      "xMm": 2.3,
+      "yMm": 3.2,
+      "widthMm": 1.2,
+      "heightMm": 1.5,
+      "shape": "rectangle"
+    },
+    {
+      "number": "4",
+      "xMm": 0,
+      "yMm": -3.2,
+      "widthMm": 3.3,
+      "heightMm": 1.5,
+      "shape": "rectangle"
+    }
+  ],
+  "orientation": "Top view with the output tab above the adjust, output and input leads.",
+  "limitations": [
+    "AN1703 specifies generic ST SOT-223 MOSFET lands. Verify regulator assembly fit and thermal copper for the actual board."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
