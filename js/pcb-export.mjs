@@ -6,9 +6,26 @@ import { pcbCopperPads, validatePcbVias } from "./pcb-vias.mjs";
 import { boardOutlinePoints } from "./pcb-outline.mjs";
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
 import { nativePcbBodyErrors } from "./bcp-pcb-placement.mjs";
+import { findNativeStTriac } from "./native-st-triac.mjs";
 const round = (value) => Number(Number(value).toFixed(6)).toString();
 const gerberCoord = (value) => String(Math.round(value * 1_000_000)).padStart(10,"0");
 const pointEqual = (a,b) => Array.isArray(b) && b.length === 2 && b.every(Number.isFinite) && Math.hypot(a.xMm-b[0],a.yMm-b[1]) <= 0.001;
+function matchesTriacFootprint(pads, lands, rotation) {
+  const tab = pads.find(pad => pad.pin === "2");
+  if (!tab || pads.length !== lands.length) return false;
+  const quarterTurns = rotation / 90;
+  return lands.every(land => {
+    const pad = pads.find(item => item.pin === land.number && item.number === land.number);
+    if (pad?.technology !== "smd" || pad.shape !== land.shape || pad.copperRects !== undefined) return false;
+    let { xMm, yMm, widthMm, heightMm } = land;
+    for (let turn = 0; turn < quarterTurns; turn++) {
+      [xMm, yMm] = [-yMm, xMm];
+      [widthMm, heightMm] = [heightMm, widthMm];
+    }
+    return pad.widthMm === widthMm && pad.heightMm === heightMm
+      && pointEqual(pad, [tab.xMm + xMm, tab.yMm + yMm]);
+  });
+}
 function segmentHitsRect(a,b,rect,padding=0){
   if (![a,b].every((point) => Array.isArray(point) && point.length === 2 && point.every(Number.isFinite))) return false;
   const x0=rect.xMm-padding,y0=rect.yMm-padding,x1=rect.xMm+rect.widthMm+padding,y1=rect.yMm+rect.heightMm+padding;
@@ -79,6 +96,17 @@ export function validatePcbFabrication(project) {
   }
   for (const component of project.components ?? []) {
     const isPhysical = partIds.has(component.instanceId);
+    const triac = findNativeStTriac(component.libraryId);
+    if (isPhysical && triac) {
+      const part = parts.find(item => item.instanceId === component.instanceId);
+      const rotation = part.rotationDeg ?? 0;
+      const lands = pcb.pads.filter(pad => pad.instanceId === component.instanceId);
+      if (part.footprint !== triac.package || part.technology !== "smd" ||
+          (Number.isInteger(rotation) && rotation >= 0 && rotation < 360 && rotation % 90 === 0 &&
+          !matchesTriacFootprint(lands, triac.footprint.pads, rotation))) {
+        errors.push(`PCB footprint for ${component.reference} differs from the source-backed D²PAK land pattern. Restore the three numbered lands, including A2 on the tab.`);
+      }
+    }
     if (isPhysical) for (const pin of (project.nets ?? []).flatMap((net) => net.endpoints ?? []).filter((endpoint) => endpoint.startsWith(component.instanceId + ":")).map((endpoint) => endpoint.split(":")[1])) {
       if (!padKeys.has(`${component.instanceId}:${pin}`)) errors.push(`PCB footprint for ${component.reference} is missing electrical pin ${pin}.`);
     }

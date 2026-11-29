@@ -310,7 +310,12 @@ test("ST D²PAK triacs map A2 to the tab land in the recommended footprint", asy
 
 test("Studio routes and exports the ST D²PAK A2 tab as a single copper land", async () => {
   const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { rotatePcbFootprint } = await import("../js/pcb-rotate.mjs");
   let project = addComponent(createEmptyProject(), "st.t1635-600g");
+  const rotated = rotatePcbFootprint(project, project.components[0].instanceId, 90);
+  assert.equal(rotated.status, "complete");
+  const rotatedExport = exportPcbFabrication(rotated.project);
+  assert.deepEqual(rotatedExport.drc.errors, ["At least one routed copper net is required."]);
   project = addComponent(project, "st.t1610-600g-tr");
   const [first, second] = project.components;
   project = connectPins(project, `${first.instanceId}:2`, `${second.instanceId}:2`);
@@ -333,6 +338,18 @@ test("Studio routes and exports the ST D²PAK A2 tab as a single copper land", a
   assert.equal(exported.status, "passed", exported.drc.errors.join("\n"));
   assert.match(exported.files["board-F_Cu.gbr"], /R,8\.9X10\.3/);
   assert.match(exported.files["board-F_Cu.gbr"], /R,3\.7X1\.3/);
+
+  const malformed = structuredClone(project);
+  const alteredTab = malformed.pcbFabrication.pads.find(pad => pad.instanceId === first.instanceId && pad.pin === "2");
+  alteredTab.widthMm = 8;
+  const altered = exportPcbFabrication(malformed);
+  assert.equal(altered.status, "blocked");
+  assert.match(altered.drc.errors.join("\n"), /source-backed D²PAK land pattern/);
+
+  const missingGate = structuredClone(project);
+  missingGate.pcbFabrication.pads = missingGate.pcbFabrication.pads.filter(pad =>
+    pad.instanceId !== first.instanceId || pad.pin !== "3");
+  assert.match(exportPcbFabrication(missingGate).drc.errors.join("\n"), /source-backed D²PAK land pattern/);
 
   const gate = project.pcbFabrication.pads.find(pad => pad.instanceId === first.instanceId && pad.pin === "3");
   route.pointsMm.splice(1, 0, [gate.xMm, gate.yMm]);
