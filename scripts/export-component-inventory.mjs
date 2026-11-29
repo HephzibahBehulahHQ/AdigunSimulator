@@ -80,6 +80,11 @@ const inventory = {
     manufacturerRecordsWithSymbolAssets: manufacturerRows.filter(row => row.symbolAsset).length,
     manufacturerRecordsWithFootprintAssets: manufacturerRows.filter(row => row.footprintAsset).length,
     manufacturerRecordsWithSupportedRuntimeModels: manufacturerRows.filter(row => row.readiness.supportedRuntimeModel).length,
+    manufacturerRecordsWithSchematicSupport: manufacturerRows.filter(row => row.viewSupport.schematic === true).length,
+    manufacturerRecordsWithPcbSupport: manufacturerRows.filter(row => row.viewSupport.pcb === true).length,
+    manufacturerRecordsWithBreadboardFitDiagnostic: manufacturerRows.filter(row => row.viewSupport.breadboard?.compatible === false).length,
+    manufacturerRecordsWithDatasheetChecksums: manufacturerRows.filter(row => row.datasheetChecksum).length,
+    manufacturerRecordsWithLifecycleEvidence: manufacturerRows.filter(row => row.lifecycleEvidence).length,
     byKind,
     manufacturerByStatus: Object.fromEntries(Object.entries(Object.groupBy(manufacturerRows, row => row.readiness.verification))
       .map(([status, rows]) => [status, rows.length]))
