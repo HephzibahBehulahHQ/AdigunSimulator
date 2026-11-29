@@ -6,6 +6,7 @@ import { pcbCopperPads, validatePcbVias } from "./pcb-vias.mjs";
 import { boardOutlinePoints } from "./pcb-outline.mjs";
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
 import { nativePcbBodyErrors } from "./bcp-pcb-placement.mjs";
+import { findNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
 const round = (value) => Number(Number(value).toFixed(6)).toString();
@@ -106,7 +107,8 @@ export function validatePcbFabrication(project) {
     const isPhysical = partIds.has(component.instanceId);
     const triac = findNativeStTriac(component.libraryId);
     const regulator = findNativeStAdjustableRegulator(component.libraryId);
-    const sourcePart = triac ?? regulator ?? findNativeStLowCurrentRegulator(component.libraryId);
+    const fixedRegulator = findNativeStL78(component.libraryId);
+    const sourcePart = triac ?? regulator ?? findNativeStLowCurrentRegulator(component.libraryId) ?? fixedRegulator;
     if (isPhysical && sourcePart?.footprint) {
       const part = parts.find(item => item.instanceId === component.instanceId);
       const rotation = part.rotationDeg ?? 0;
@@ -114,7 +116,7 @@ export function validatePcbFabrication(project) {
       if (part.footprint !== sourcePart.package || part.technology !== "smd" ||
           (Number.isInteger(rotation) && rotation >= 0 && rotation < 360 && rotation % 90 === 0 &&
           !matchesSourceLands(lands, sourcePart.footprint.pads, rotation))) {
-        const tab = triac ? "A2" : "OUT";
+        const tab = fixedRegulator ? "GND" : triac ? "A2" : "OUT";
         const hint = sourcePart.package === "SO-8" ? "Restore all eight numbered lands and their original geometry."
           : `Restore the numbered lands, including ${tab} on the tab.`;
         errors.push(`PCB footprint for ${component.reference} differs from the source-backed ${sourcePart.package} land pattern. ${hint}`);

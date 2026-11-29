@@ -4,6 +4,7 @@ import { findNativeHvd308x, renderNativeHvd308x } from "./native-hvd308x.mjs";
 import { findNativeEeprom, renderNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, renderNativeSamtecHeader } from "./native-samtec-headers.mjs";
 import { findNativeStAdjustableRegulator, renderNativeStAdjustableRegulator, findNativeStLowCurrentRegulator, renderNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
+import { findNativeStL78, renderNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac, renderNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj, renderNativeSmbj } from "./native-smbj.mjs";
 import { findNativeMosfet, renderNativeMosfet } from "./native-mosfet-parts.mjs";
@@ -24,6 +25,7 @@ export function renderSchematicSymbol(part, component) {
   if (header) return renderNativeSamtecHeader(header);
   if (findNativeStLowCurrentRegulator(part.id)) return renderNativeStLowCurrentRegulator(part);
   if (findNativeStAdjustableRegulator(part.id)) return renderNativeStAdjustableRegulator(part);
+  if (findNativeStL78(part.id)) return renderNativeStL78();
   if (findNativeStTriac(part.id)) return renderNativeStTriac();
   const smbj = findNativeSmbj(part.id);
   if (smbj) return renderNativeSmbj(smbj);

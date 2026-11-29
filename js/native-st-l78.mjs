@@ -1,0 +1,31 @@
+import ledger from "../library/parts-ledger.json" with { type: "json" };
+import dpak from "../library/assets/footprints/st.l7805cdt-tr/footprint.json" with { type: "json" };
+import d2pak from "../library/assets/footprints/st.l7805cd2t-tr/footprint.json" with { type: "json" };
+
+const pins = Object.freeze(["1", "2", "3"]);
+const symbolSize = Object.freeze({ width: 180, height: 132 });
+const pinPoints = Object.freeze({
+  "1": { x: 12, y: 48, side: "left" },
+  "2": { x: 87, y: 120, side: "bottom" },
+  "3": { x: 168, y: 48, side: "right" }
+});
+const lands = new Map([dpak, d2pak].map(footprint => [footprint.package, footprint]));
+const parts = new Map(ledger.records.filter(row => row.datasheet?.url === dpak.packageOutline.sourceUrl
+  && row.symbolAsset && row.footprintAsset && lands.has(row.package)).map(row => [row.id, Object.freeze({
+  id: row.id, type: row.type, defaultValue: row.manufacturerPartNumber,
+  manufacturer: row.manufacturer, prefix: "U", category: row.category,
+  pins, pinPoints, symbolSize, technology: "smd", package: row.package,
+  footprint: { ...lands.get(row.package), partId: row.id },
+  designStatus: row.footprintAsset.designStatus,
+  views: { schematic: true, pcb: true, breadboard: false },
+  mappingDiagnostics: {
+    breadboard: `Verify a ${row.package} breakout's IN, ground tab and OUT mapping and breadboard fit.`,
+    pcb: `Clear a position on the PCB for the ${row.package} footprint and add the regulator again.`
+  }
+})]));
+
+export const findNativeStL78 = id => parts.get(id) ?? null;
+
+export function renderNativeStL78() {
+  return `<svg class="schematic-symbol" viewBox="0 0 180 132" preserveAspectRatio="none" role="img" aria-label="Fixed positive voltage regulator"><path class="symbol-stroke" d="M42 30H132V90H42Z"/><path class="symbol-stroke" data-symbol-pin="1" d="M12 48H42"/><path class="symbol-stroke" data-symbol-pin="2" d="M87 90V120"/><path class="symbol-stroke" data-symbol-pin="3" d="M132 48H168"/><text class="symbol-text" x="18" y="42">IN</text><text class="symbol-text" x="93" y="108">GND</text><text class="symbol-text" x="138" y="42">OUT</text></svg>`;
+}

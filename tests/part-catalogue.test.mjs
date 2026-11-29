@@ -1079,3 +1079,44 @@ test("ST TO-92 regulators preserve schematic identity and show the physical mapp
     assert.equal(project.pcbFabrication?.pads?.length ?? 0, 0);
   }
 });
+
+test("ST L78 surface-mount variants preserve the sourced ground tab across native views and export", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { addComponent, connectPins, createEmptyProject, findLibraryPart } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { exportPcbFabrication } = await import("../js/pcb-export.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/l78.pdf") && row.footprintAsset);
+  assert.equal(rows.length, 17);
+  for (const row of rows) {
+    const part = findLibraryPart(row.id);
+    const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url), "utf8"));
+    assert.deepEqual(part.footprint, asset);
+    let project = createEmptyProject();
+    project.pcbFabrication = {
+      board: { widthMm: 60, heightMm: 40, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
+      parts: [], pads: [], routes: []
+    };
+    project = addComponent(addComponent(project, row.id), row.id);
+    const [first, second] = project.components;
+    assert.match(renderSchematicSymbol(part), /data-symbol-pin="2".*GND/);
+    for (const view of ["schematic", "pcb"]) {
+      assert.equal(projectComponentsForView(project, view).components[0].instanceId, first.instanceId);
+    }
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /ground tab/);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "L78_MODEL_UNAVAILABLE"));
+    project = connectPins(project, first.instanceId + ":2", second.instanceId + ":2");
+    const [{ id: netId }] = project.nets;
+    const tabs = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
+    assert.deepEqual(tabs.map(pad => pad.number), ["2", "2"]);
+    project.pcbFabrication.routes.push({ netId, layer: "F.Cu", widthMm: 0.25,
+      pointsMm: tabs.map(pad => [pad.xMm, pad.yMm]) });
+    const exported = exportPcbFabrication(project);
+    assert.equal(exported.status, "passed", exported.drc.errors.join("\n"));
+    const { widthMm, heightMm } = asset.pads[1];
+    assert.ok(exported.files["board-F_Cu.gbr"].includes("R," + widthMm + "X" + heightMm));
+    tabs[0].widthMm -= 0.2;
+    assert.match(exportPcbFabrication(project).drc.errors.join("\n"), /including GND on the tab/);
+  }
+});
