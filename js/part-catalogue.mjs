@@ -1,5 +1,7 @@
 import ledger from "../library/parts-ledger.json" with { type: "json" };
 import { getPartVerificationReadiness } from "./part-ledger.mjs";
+import { findNativeStAdjustableRegulator } from "./native-st-adjustable-regulator.mjs";
+import { regulatorDcModel } from "./st-adjustable-regulator-analysis.mjs";
 import { findNativeKingbrightDisplay } from "./native-kingbright-display.mjs";
 import { findNativeB3f } from "./native-b3f.mjs";
 import { findNativeEeprom } from "./native-eeprom-parts.mjs";
@@ -43,7 +45,7 @@ export function getManufacturerPartEvidenceSummary(record) {
     missingEvidenceCodes: readiness.missingEvidenceCodes,
     evidenceBlockerCodes: readiness.evidenceBlockerCodes,
     simulationStatus: record.modelStatus ?? record.simulationModel?.status ?? "unspecified",
-    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? null,
+    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null),
     datasheetUrl: record.datasheet?.url ?? null,
     datasheetChecksumPresent: Boolean(record.datasheet?.sha256),
     pinMap: Object.freeze(pinMap.map(Object.freeze)),
