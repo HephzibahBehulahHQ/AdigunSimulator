@@ -8,9 +8,9 @@ The sourcing target is 11,400 distinct orderable manufacturer entries across the
 
 Continue in source-backed batches. Attach exact pin and package evidence, retain the existing verification gates, and validate native placement and analysis before reporting an entry ready for those uses.
 
-## Sourcing coverage after the Omron B3F switch batch
+## Sourcing coverage after the Kingbright display batch
 
-The ledger contains 12,152 manufacturer records. It has 12,150 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,739 with symbol assets, 1,722 with footprint assets, and 24 with supported runtime models across the ideal single-byte EEPROM and settled B3F DC fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
+The ledger contains 12,160 manufacturer records. It has 12,158 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,739 with symbol assets, 1,722 with footprint assets, and 24 with supported runtime models across the ideal single-byte EEPROM and settled B3F DC fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
 
 | Directive family | Target | Ledger records |
 | --- | ---: | ---: |
@@ -30,10 +30,10 @@ The ledger contains 12,152 manufacturer records. It has 12,150 candidates, two i
 | Interface and communication ICs | 400 | 11 |
 | Sensors and measurement ICs | 500 | 2 |
 | Optoelectronics and isolation | 300 | 1 |
-| Displays and user-output devices | 250 | 0 |
+| Displays and user-output devices | 250 | 8 |
 | Connectors and interconnects | 500 | 8 |
 | Switches and electromechanical devices | 400 | 20 |
 | Protection and related devices | 350 | 102 |
-| Total | 11,400 | 12,152 |
+| Total | 11,400 | 12,160 |
 
-The family targets cover 4,047 current records when each family is capped at its target. The other families need 7,353 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
+The family targets cover 4,055 current records when each family is capped at its target. The other families need 7,345 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
