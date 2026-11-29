@@ -11716,6 +11716,11 @@
           "pad": "8"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/LM555/part-details/LM555CN/NOPB",
+        "checkedAt": "2026-11-12"
+      },
       "ratings": [
         {
           "name": "operating supply voltage",
@@ -11838,6 +11843,11 @@
           "pad": "8"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/amplifiers-and-comparators/lm358.html",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "Operating supply voltage",
@@ -11912,6 +11922,11 @@
       "category": "Active components",
       "function": "32-bit ARM microcontroller",
       "pinMap": [],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/microcontrollers-microprocessors/stm32g031k8.html",
+        "checkedAt": "2026-11-14"
+      },
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -12142,6 +12157,11 @@
           "pad": "28"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "in production",
+        "sourceUrl": "https://www.microchip.com/en-us/product/ATMEGA328P",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "operating supply voltage",
@@ -12229,6 +12249,12 @@
           "pad": "2"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "end-of-life",
+        "sourceUrl": "https://www.nexperia.com/product/1N4148",
+        "checkedAt": "2026-11-29",
+        "scope": "Nexperia legacy glass-diode family. Nexperia reports transfer of manufacturing, sales and support to Tak Cheong under license."
+      },
       "datasheetChecksum": {
         "sourceUrl": "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf",
         "sha256": "cc5a33f31a2690a270cc8961b33a9d412dac473e2cfe77faa16ef79502f56400",
@@ -12311,6 +12337,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.onsemi.com/products/discrete-power-modules/general-purpose-and-low-vcesat-transistors/2n3904t",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "collector-emitter voltage",
@@ -12466,6 +12497,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC00/part-details/SN74HC00N",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "operating supply voltage",
@@ -12558,6 +12594,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/LM7800/part-details/LM7805CT/NOPB",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "fixed output voltage",
@@ -12666,6 +12707,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "production",
+        "sourceUrl": "https://www.nexperia.com/product/BSS138BK",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "drain-source voltage",
@@ -12802,6 +12848,11 @@
           "pad": "8"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "in production",
+        "sourceUrl": "https://www.microchip.com/en-us/product/MCP6002",
+        "checkedAt": "2026-11-02"
+      },
       "ratings": [
         {
           "name": "operating supply voltage",
@@ -12965,6 +13016,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC74/part-details/SN74HC74N",
+        "checkedAt": "2026-11-03"
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13123,6 +13179,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC14/part-details/SN74HC14N",
+        "checkedAt": "2026-11-03"
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13282,6 +13343,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC08/part-details/SN74HC08N",
+        "checkedAt": "2026-11-03"
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13440,6 +13506,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC32/part-details/SN74HC32N",
+        "checkedAt": "2026-11-03"
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13598,6 +13669,11 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC86/part-details/SN74HC86N",
+        "checkedAt": "2026-11-03"
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13768,6 +13844,12 @@
           "pad": "16"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC138/part-details/SN74HC138N",
+        "checkedAt": "2026-11-03",
+        "availabilityNote": "TI listed the orderable as active; the page showed out of stock at the time checked."
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -13926,6 +14008,12 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC04/part-details/SN74HC04N",
+        "checkedAt": "2026-11-13",
+        "availabilityNote": "TI lists SN74HC04N as active; the orderable page reported out of stock at the time checked."
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -14086,6 +14174,12 @@
           "pad": "14"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/SN74HC02/part-details/SN74HC02N",
+        "checkedAt": "2026-11-13",
+        "availabilityNote": "TI lists SN74HC02N as active; the orderable page reported out of stock at the time checked."
+      },
       "ratings": [
         {
           "name": "recommended supply voltage",
@@ -14275,6 +14369,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.ti.com/product/LM35/part-details/LM35DZ/NOPB",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Operating supply",
@@ -841167,6 +841266,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx51-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841255,6 +841359,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx51-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841343,6 +841452,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx51-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841431,6 +841545,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx53-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841519,6 +841638,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx53-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841607,6 +841731,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/serie/bcx53-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841695,6 +841824,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx56-q-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841785,6 +841919,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx56-q-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841875,6 +842014,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx56-q-series",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -841965,6 +842109,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx51-q-series-general",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -842055,6 +842204,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx51-q-series-general",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -842145,6 +842299,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.nexperia.com/products/automotive-qualified-products-aec-q100-q101/automotive-bipolar-transistors/general-purpose-bipolar-transistors/medium-power-transistors/serie/bcx51-q-series-general",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Collector-emitter voltage magnitude limit",
@@ -854697,6 +854856,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -854822,6 +854986,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -854947,6 +855116,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855072,6 +855246,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855197,6 +855376,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855322,6 +855506,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855447,6 +855636,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855572,6 +855766,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855697,6 +855896,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855822,6 +856026,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -855947,6 +856156,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856072,6 +856286,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856197,6 +856416,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856322,6 +856546,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856447,6 +856676,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856572,6 +856806,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856697,6 +856936,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856822,6 +857066,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -856947,6 +857196,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -857072,6 +857326,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Resistive load rated minimum current",
@@ -858340,6 +858599,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858446,6 +858710,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858547,6 +858816,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858653,6 +858927,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858754,6 +859033,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858855,6 +859139,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -858961,6 +859250,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859062,6 +859356,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859163,6 +859462,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/bta16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859264,6 +859568,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859370,6 +859679,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859471,6 +859785,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859577,6 +859896,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859678,6 +860002,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859779,6 +860108,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859885,6 +860219,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -859986,6 +860325,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860087,6 +860431,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/btb16.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860188,6 +860537,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860288,6 +860642,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860388,6 +860747,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860488,6 +860852,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860588,6 +860957,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1650.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860688,6 +861062,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Repetitive peak off-state voltage",
@@ -860788,6 +861167,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217t/symbol.svg",
         "sha256": "a34773956437cd7f060c83d1ce0410152586bb33005e5ae19a5bce2730c4a846",
@@ -860875,6 +861259,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317t/symbol.svg",
         "sha256": "31932f12a18f7a93ceff51edb240f72d14ac9fe2577860abe17000cb95b38fc5",
@@ -860962,6 +861351,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317bt/symbol.svg",
         "sha256": "f5219a4b2152a266d4d13cf439519c53c1597f84a83b7270068f6aa4315d58c7",
@@ -861049,6 +861443,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217t-dg/symbol.svg",
         "sha256": "2cbd6fe31bd551494084d1bb36c416476ecca271d7cccad1485ce8c7e1dd2806",
@@ -861136,6 +861535,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317t-dg/symbol.svg",
         "sha256": "3999a408bdfe443120d6d93a1701da6feeafc6801650452f874e19d5fc66a319",
@@ -861223,6 +861627,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217d2t-tr/symbol.svg",
         "sha256": "4539c2f0d83dc75378e217a14cfd655ca7656c857416e27fc299820b42395163",
@@ -861310,6 +861719,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317d2t-tr/symbol.svg",
         "sha256": "7952c1cf72fabb621b4ada1ffc25011bb6de8bb3185e290e3fbbe401b5d7c2d6",
@@ -861397,6 +861811,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317p/symbol.svg",
         "sha256": "21a35b94313b2042dbe2af10cc484868e22f65a8a6a653620b51be49669af348",
@@ -861490,6 +861909,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317s-tr/symbol.svg",
         "sha256": "b3f798c4d5fcfa8b6441fdfa1e662b10cf758ec62093f0837910112aaaef7f68",
@@ -861584,6 +862008,11 @@
           "pad": "4"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317bs-tr/symbol.svg",
         "sha256": "81554bb460fdc67d67d0af13866c5135c0f677c568f8c003d93eba2279a5af5f",
@@ -861702,6 +862131,11 @@
           "pad": "8"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm217l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217ld13tr/symbol.svg",
         "sha256": "6c1a3b3bbda0bcfed676934cf975e8b98272d014fe93cf1a44d70d18cc86c111",
@@ -861789,6 +862223,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm217l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm217lz-tr/symbol.svg",
         "sha256": "add38eee159e089d40c8eea6545f25fee6960dd6b6e2984b96ba208b1d3b9422",
@@ -861906,6 +862345,11 @@
           "pad": "8"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317ld13tr/symbol.svg",
         "sha256": "f06d74503e5d9c9162c222cf924ef5324bbae0ea4c2c85cfcd8e0f7f83c2076e",
@@ -861993,6 +862437,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz/symbol.svg",
         "sha256": "8a2262123d5a72f9f7fadec30395c848d041eee9e4ed6b9d4c4851fc65e54a04",
@@ -862080,6 +862529,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-ap/symbol.svg",
         "sha256": "53e8aeaf7668b2d4ecd51cb9184d90215910d3ed7a8f585c452a22d7b49cf90a",
@@ -862167,6 +862621,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
+      },
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm317lz-tr/symbol.svg",
         "sha256": "169a5f5efdb5ea6b5db3033d0583e77f2d6b83b8371eabdfa856ac215386a18d",
@@ -862254,6 +862713,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862348,6 +862812,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862441,6 +862910,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862528,6 +863002,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862615,6 +863094,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862708,6 +863192,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862801,6 +863290,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862894,6 +863388,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -862981,6 +863480,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -863074,6 +863578,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -863167,6 +863676,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -863260,6 +863774,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -863629,6 +864148,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -863904,6 +864428,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -864367,6 +864896,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -864642,6 +865176,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865105,6 +865644,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865474,6 +866018,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865655,6 +866204,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865748,6 +866302,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865841,6 +866400,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -865928,6 +866492,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866021,6 +866590,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866114,6 +866688,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866207,6 +866786,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866294,6 +866878,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866387,6 +866976,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866480,6 +867074,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866567,6 +867166,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866660,6 +867264,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866753,6 +867362,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866840,6 +867454,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -866933,6 +867552,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867026,6 +867650,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867119,6 +867748,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867206,6 +867840,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867299,6 +867938,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867392,6 +868036,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867667,6 +868316,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867760,6 +868414,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867853,6 +868512,11 @@
           "pad": "3"
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -867940,6 +868604,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -868033,6 +868702,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
@@ -868126,6 +868800,11 @@
           "pad": null
         }
       ],
+      "lifecycleEvidence": {
+        "status": "active",
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
+      },
       "ratings": [
         {
           "name": "Nominal output voltage",
