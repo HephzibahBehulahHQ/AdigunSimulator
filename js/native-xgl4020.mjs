@@ -1,12 +1,13 @@
 import ledger from "../library/parts-ledger.json" with { type: "json" };
-import land from "../library/assets/footprints/coilcraft.xgl4020-102mec/footprint.json" with { type: "json" };
+import xgl4020Land from "../library/assets/footprints/coilcraft.xgl4020-102mec/footprint.json" with { type: "json" };
+
+import xgl4030Land from "../library/assets/footprints/coilcraft.xgl4030-102mec/footprint.json" with { type: "json" };
 
 const pins = Object.freeze(["1", "2"]);
-const pads = land.pads.map(pad => ({
-  ...pad, shape: land.padPattern.shape,
-  widthMm: land.padPattern.widthMm, heightMm: land.padPattern.heightMm
-}));
-const bodyExtent = land.packageOutline.widthMm + land.packageOutline.planarToleranceMm;
+const lands = new Map([
+  ["library/evidence/coilcraft.xgl4020.md", xgl4020Land],
+  ["library/evidence/coilcraft.xgl4030.md", xgl4030Land]
+]);
 const sourceUrl = "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf";
 // Document 267-2. The 420 winding does not establish a model for the 400 winding.
 // Winding code, upper MHz, R1 (Ω), R2 (Ω), C (pF), k1, k2, k3, k4, k5.
@@ -37,21 +38,27 @@ const acModels = new Map([
 ]));
 export const getXgl4020AcModel = id => acModels.get(id);
 const parts = new Map(ledger.records
-  .filter(record => record.evidenceNote === "library/evidence/coilcraft.xgl4020.md" &&
+  .filter(record => lands.has(record.evidenceNote) &&
     record.footprintAsset && record.symbolAsset)
-  .map(record => [record.id, Object.freeze({
-    id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
-    manufacturer: record.manufacturer, prefix: "L", category: "Passive", pins,
-    pinNames: record.symbolPinMap, package: record.package, technology: "smd",
-    designStatus: record.footprintAsset.designStatus,
-    ...(acModels.has(record.id) ? { runtimeModel: acModels.get(record.id).metadata } : {}),
-    footprint: { ...land, partId: record.id, pads },
-    pcbBodySize: { widthMm: bodyExtent, heightMm: bodyExtent },
-    views: { breadboard: false, schematic: true, pcb: true },
-    mappingDiagnostics: {
-      breadboard: "Use an XGL4020 breakout and verify winding-start pad 1 and pad 2 continuity to the seated breadboard headers.",
-      pcb: "Clear space for the XGL4020 footprint and add the part again."
-    }
-  })]));
+  .map(record => {
+    const land = lands.get(record.evidenceNote);
+    const { shape, widthMm, heightMm } = land.padPattern;
+    const pads = land.pads.map(pad => ({ ...pad, shape, widthMm, heightMm }));
+    const { widthMm: bodyWidth, lengthMm: bodyLength, planarToleranceMm } = land.packageOutline;
+    return [record.id, Object.freeze({
+      id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
+      manufacturer: record.manufacturer, prefix: "L", category: "Passive", pins,
+      pinNames: record.symbolPinMap, package: record.package, technology: "smd",
+      designStatus: record.footprintAsset.designStatus,
+      ...(acModels.has(record.id) ? { runtimeModel: acModels.get(record.id).metadata } : {}),
+      footprint: { ...land, partId: record.id, pads },
+      pcbBodySize: { widthMm: bodyWidth + planarToleranceMm, heightMm: bodyLength + planarToleranceMm },
+      views: { breadboard: false, schematic: true, pcb: true },
+      mappingDiagnostics: {
+        breadboard: `Use a ${land.package} breakout and verify winding-start pad 1 and pad 2 continuity to the seated breadboard headers.`,
+        pcb: `Clear space for the ${land.package} footprint and add the part again.`
+      }
+    })];
+  }));
 
-export const findNativeXgl4020 = id => parts.get(id) ?? null;
+export const findNativeCoilcraftXgl = id => parts.get(id) ?? null;

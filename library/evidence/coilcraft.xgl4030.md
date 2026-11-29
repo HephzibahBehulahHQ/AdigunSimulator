@@ -8,4 +8,6 @@ The [manufacturer drawing](https://www.coilcraft.com/getattachment/7914338e-f23b
 
 ## Shared XGL4030 land pattern
 
-All 19 XGL4030 order codes use the series drawing’s 0.98 × 3.40 mm lands on 2.37 mm centers. Each ledger record has its own checksummed symbol and footprint. The native RL fixture covers XGL4030-102MEC. Run `node scripts/map-coilcraft-inductors.mjs` to fill missing mappings before regenerating the inventories.
+All 19 XGL4030 order codes use the series drawing’s 0.98 × 3.40 mm lands on 2.37 mm centers. Each ledger record has its own checksummed symbol and footprint. Studio places all 19 codes in Schematic and PCB and shows the breakout diagnostic in Breadboard. The native RL fixture covers XGL4030-102MEC.
+
+[Coilcraft Document 267](https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf) lists corresponding zero-bias AC model rows for all 19 windings, each starting at 100 kHz. Studio model validation remains pending. The 271 row's fitted winding inductance term crosses zero inside its tabulated range, so compare the complete port impedance against vendor evidence before qualifying that row.
