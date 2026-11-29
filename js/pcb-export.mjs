@@ -5,6 +5,7 @@ import { auditPcbCopper, netPairClearance, disconnectedPcbNets } from "./pcb-cop
 import { pcbCopperPads, validatePcbVias } from "./pcb-vias.mjs";
 import { boardOutlinePoints } from "./pcb-outline.mjs";
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
+import { nativePcbBodyErrors } from "./bcp-pcb-placement.mjs";
 const round = (value) => Number(Number(value).toFixed(6)).toString();
 const gerberCoord = (value) => String(Math.round(value * 1_000_000)).padStart(10,"0");
 const pointEqual = (a,b) => Array.isArray(b) && b.length === 2 && b.every(Number.isFinite) && Math.hypot(a.xMm-b[0],a.yMm-b[1]) <= 0.001;
@@ -37,6 +38,7 @@ export function validatePcbFabrication(project) {
   const copperIssues = auditPcbCopper(pcb);
   if (copperIssues.some((issue) => ["invalid-geometry", "work-limit"].includes(issue.type))) return { status:"blocked", errors:[...errors,"Copper clearance audit blocked: invalid or excessive geometry."], warnings };
   errors.push(...boardGeometryErrors(pcb));
+  errors.push(...nativePcbBodyErrors(project, pcb));
   const components = new Map((project.components ?? []).map((component) => [component.instanceId,component]));
   const knownNets = new Map((project.nets ?? []).map((net) => [net.id,new Set(net.endpoints ?? [])]));
   const endpointNets = new Map((project.nets ?? []).flatMap(net => (net.endpoints ?? []).map(endpoint => [endpoint, net.id])));

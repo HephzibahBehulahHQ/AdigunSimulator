@@ -769,7 +769,7 @@ test("Kingbright display placement preserves pin polarity and rejects split comm
     assert.deepEqual([...symbol.matchAll(/data-symbol-pin="(\d+)"/g)].map(match => Number(match[1])).sort((a,b)=>a-b), [1,2,3,4,5,6,7,8,9,10]);
     const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
     assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.xMm, pad.yMm, pad.drillMm]),
-      asset.pads.map(pad => [pad.number, 15 + pad.xMm, 10 + pad.yMm, 1]));
+      asset.pads.map(pad => [pad.number, 10 + pad.xMm, 10 + pad.yMm, 1]));
     assert.equal(projectComponentsForView(project, "pcb").components[0].instanceId, instance.instanceId);
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /15\.24 mm row spacing/);
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "DISPLAY_MODEL_UNAVAILABLE"));
@@ -786,4 +786,22 @@ test("Kingbright display placement preserves pin polarity and rejects split comm
     assert.equal(exported.status, "blocked");
     assert.match(exported.drc.errors.join(" "), /pins 3 and 8 are permanently connected/);
   }
+});
+
+test("Kingbright display bodies fit the default PCB and older overlaps fail export", async () => {
+  const { addComponent, createEmptyProject } = await import("../js/core.mjs");
+  const { validatePcbFabrication } = await import("../js/pcb-export.mjs");
+  let project = addComponent(createEmptyProject(), "kingbright.sa56-11ewa");
+  project = addComponent(project, "kingbright.sc56-11ewa");
+  const [first, second] = project.components;
+  const firstCommon = project.pcbFabrication.pads.find(p => p.instanceId === first.instanceId && p.pin === "3");
+  const secondCommon = project.pcbFabrication.pads.find(p => p.instanceId === second.instanceId && p.pin === "3");
+  assert.ok(secondCommon.xMm - firstCommon.xMm >= 12.7);
+  assert.ok(!validatePcbFabrication(project).errors.some(error => /body|bodies/.test(error)));
+  const overlapOffset = firstCommon.xMm - secondCommon.xMm;
+  for (const pad of project.pcbFabrication.pads.filter(p => p.instanceId === second.instanceId)) {
+    pad.xMm += overlapOffset;
+    pad.yMm += 2;
+  }
+  assert.match(validatePcbFabrication(project).errors.join(" "), /bodies overlap/);
 });

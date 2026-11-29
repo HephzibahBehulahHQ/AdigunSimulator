@@ -4,6 +4,7 @@ import land from "../library/assets/footprints/kingbright.sa56-11ewa/footprint.j
 const segments = ["7", "6", "4", "2", "1", "9", "10", "5"];
 const pins = Object.freeze(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]);
 const symbolSize = Object.freeze({ width: 144, height: 166 });
+const pcbBodySize = Object.freeze({ widthMm: 12.7, heightMm: 19.05 });
 const pinPoints = Object.freeze({
   ...Object.fromEntries(segments.map((pin, index) => [pin, { x: 4, y: 18 + index * 18, side: "left" }])),
   "3": { x: 140, y: 36, side: "right" },
@@ -14,7 +15,7 @@ const parts = new Map(ledger.records.filter(row => row.evidenceNote === "library
   .map(row => [row.id, Object.freeze({
     id: row.id, type: row.type, defaultValue: row.manufacturerPartNumber, package: row.package,
     manufacturer: row.manufacturer, prefix: "DISP", category: "Instruments", technology: "through-hole",
-    pins, pinPoints, symbolSize, commonAnode: row.symbolPinMap["3"] === "Common anode",
+    pins, pinPoints, symbolSize, pcbBodySize, commonAnode: row.symbolPinMap["3"] === "Common anode",
     pinLabels: row.symbolPinLabels, fixedContactPairs: [["3", "8"]], fixedContactRule: "DISPLAY_COMMON_NET",
     footprint: {
       ...land, partId: row.id, pads,
