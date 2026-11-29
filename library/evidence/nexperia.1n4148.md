@@ -30,3 +30,9 @@ NXP notice PCN201501003F01 maps the legacy SOD27 ordering codes to Tak Cheong it
 | 933083990143 | PH1N4148T26B |
 
 [NXP transfer notice and qualification report](https://assets.nexperia.com/documents/quality-document/TAK-Cheong-licensing-1N4148_1N4448_BAW62-glass-diodes.pdf)
+
+## Availability observation
+
+On 2026-11-29, ODG Electronics listed PH1N4148TB as Tak Cheong stock. This is a distributor observation. Manufacturer lifecycle and current package specifications remain unconfirmed for PH1N4148TB, PH1N4148TR, and PH1N4148T26B.
+
+[ODG Electronics PH1N4148TB listing](https://www.origin-ic.com/products/detail/PH1N4148TB/16407023)
