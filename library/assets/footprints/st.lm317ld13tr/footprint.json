@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "st.lm317ld13tr",
+  "package": "SO-8",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+    "drawing": "ST DocID2168 Rev 7 Figure 2 terminal orientation and Figure 16 recommended footprint, 0016023_G_FU."
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -2.65,
+      "yMm": -1.905,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": -2.65,
+      "yMm": -0.635,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "3",
+      "xMm": -2.65,
+      "yMm": 0.635,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "4",
+      "xMm": -2.65,
+      "yMm": 1.905,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "5",
+      "xMm": 2.65,
+      "yMm": 1.905,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "6",
+      "xMm": 2.65,
+      "yMm": 0.635,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "7",
+      "xMm": 2.65,
+      "yMm": -0.635,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    },
+    {
+      "number": "8",
+      "xMm": 2.65,
+      "yMm": -1.905,
+      "widthMm": 1.4,
+      "heightMm": 0.6,
+      "shape": "rectangle"
+    }
+  ],
+  "orientation": "Pin 1 is upper left. Numbering proceeds down the left row and up the right row.",
+  "limitations": [
+    "Review PCB assembly, package-body fit and thermal copper for the actual board."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
