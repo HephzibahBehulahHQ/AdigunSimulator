@@ -45,7 +45,7 @@ export function getManufacturerPartEvidenceSummary(record) {
     missingEvidenceCodes: readiness.missingEvidenceCodes,
     evidenceBlockerCodes: readiness.evidenceBlockerCodes,
     simulationStatus: record.modelStatus ?? record.simulationModel?.status ?? "unspecified",
-    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null),
+    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id)?.package === "D²PAK" ? regulatorDcModel : null),
     datasheetUrl: record.datasheet?.url ?? null,
     datasheetChecksumPresent: Boolean(record.datasheet?.sha256),
     pinMap: Object.freeze(pinMap.map(Object.freeze)),
