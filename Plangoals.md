@@ -1,4 +1,4 @@
-# ADIGUNSIMULATOR — MASTER PRODUCT, ENGINEERING, UX, QA AND DELIVERY SPECIFICATION
+# AdigunSimulator product and engineering specification
 
 **Status:** Draft for approval — planning only; this document does not authorize repository changes, cloud configuration, releases, or deployment.  
 **Product owner:** Hephzibah Behulah  
@@ -8,7 +8,9 @@
 
 ---
 
-## 1. Executive instruction and verified starting point
+## 1. Delivery requirements and current baseline
+
+Use [README.md](README.md) for the current production baseline. The numbered requirements below describe product targets and acceptance criteria. Current catalogue and verification counts come from the checked-in example index, manifest, and component inventory.
 
 Act as a coordinated team of senior electrical and electronics engineers, circuit-simulation engineers, PCB engineers, software architects, frontend and backend engineers, UX designers, QA engineers, accessibility specialists, technical writers, and security engineers. Build a credible engineering application—not a static mockup of one.
 

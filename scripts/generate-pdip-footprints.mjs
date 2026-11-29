@@ -109,7 +109,7 @@ for (const config of selectedConfigs) {
     throw new Error(`Pin count mismatch for ${config.partId}; refusing to generate a misleading footprint.`);
   }
   const assetPath = `library/assets/footprints/${config.partId}/footprint.json`;
-  const sourceUrl = `https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/${assetPath}`;
+  const sourceUrl = `https://adigunsimulator.hephzibahbehulah.com/${assetPath}`;
   const footprint = {
     schemaVersion: 1,
     kind: "educational-through-hole-footprint",

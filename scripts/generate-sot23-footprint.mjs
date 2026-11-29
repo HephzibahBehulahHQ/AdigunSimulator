@@ -92,14 +92,14 @@ record.footprintEvidence = {
   designNote: "Manufacturer pad dimensions are retained. Pad-center coordinates are reconstructed from labeled pattern dimensions and require human review."
 };
 record.symbolAsset = {
-  sourceUrl: `https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/${symbolPath}`,
+  sourceUrl: `https://adigunsimulator.hephzibahbehulah.com/${symbolPath}`,
   sha256: createHash("sha256").update(symbol).digest("hex"),
   licenseId: "CC0-1.0",
   licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 };
 record.lifecycleEvidence = { sourceUrl: "https://www.nexperia.com/product/BSS138BK", checkedAt: "2026-11-02" };
 record.footprintAsset = {
-  sourceUrl: `https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/${assetPath}`,
+  sourceUrl: `https://adigunsimulator.hephzibahbehulah.com/${assetPath}`,
   sha256: createHash("sha256").update(bytes).digest("hex"),
   licenseId: "CC0-1.0",
   licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
