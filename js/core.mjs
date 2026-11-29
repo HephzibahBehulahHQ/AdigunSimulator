@@ -474,7 +474,7 @@ export function addComponent(project, libraryId) {
     position: positions
   };
   const next = { ...project, components: [...project.components, item], metadata: { ...project.metadata, updatedAt: new Date().toISOString() } };
-  const withBoard = findNativeCataloguePart(libraryId) ? placeNativeCatalogueFootprint(next, item, part) : next;
+  const withBoard = findNativeCataloguePart(libraryId)?.views.pcb ? placeNativeCatalogueFootprint(next, item, part) : next;
   return findBcpPart(libraryId) ? placeBcpBreadboardAdapter(withBoard, item) : placeEepromOnBreadboard(withBoard, item);
 }
 
@@ -675,7 +675,7 @@ export function validateProject(project) {
     }
     for (const pin of part.pins) {
       if (part.noConnectPins?.includes(pin)) {
-        if (endpointOwners.has(endpoint(item, pin))) errors.push({ rule: "EEPROM_NC_CONNECTED", message: `${item.reference} pin ${pin} is a no-connect terminal.`, fix: `Disconnect pin ${pin} from its project net.` });
+        if (endpointOwners.has(endpoint(item, pin))) errors.push({ rule: part.noConnectRule ?? "EEPROM_NC_CONNECTED", message: `${item.reference} pin ${pin} is a no-connect terminal.`, fix: `Disconnect pin ${pin} from its project net.` });
         continue;
       }
       if (!endpointOwners.has(endpoint(item, pin))) warnings.push({ rule: "UNCONNECTED_PIN", message: `${item.reference} pin ${pin} is not connected to a project net.`, fix: `Connect ${item.reference} pin ${pin} to the intended net with a schematic wire, then validate and run again.` });
