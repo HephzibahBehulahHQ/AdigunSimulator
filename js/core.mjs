@@ -677,7 +677,7 @@ export function validateProject(project) {
       const first = endpointOwners.get(endpoint(item, a));
       const second = endpointOwners.get(endpoint(item, b));
       if (first && second && first !== second) {
-        errors.push({ rule: "SWITCH_FIXED_CONTACT_NET", message: `${item.reference} pins ${a} and ${b} are permanently connected but assigned to different nets.`, fix: "Assign both pins to the same intended net." });
+        errors.push({ rule: part.fixedContactRule ?? "SWITCH_FIXED_CONTACT_NET", message: `${item.reference} pins ${a} and ${b} are permanently connected but assigned to different nets.`, fix: "Assign both pins to the same intended net." });
       }
     }
     for (const pin of part.pins) {

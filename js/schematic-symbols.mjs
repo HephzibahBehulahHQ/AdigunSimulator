@@ -1,3 +1,4 @@
+import { findNativeKingbrightDisplay, renderNativeKingbrightDisplay } from "./native-kingbright-display.mjs";
 import { findNativeB3f, renderNativeB3f } from "./native-b3f.mjs";
 import { findNativeHvd308x, renderNativeHvd308x } from "./native-hvd308x.mjs";
 import { findNativeEeprom, renderNativeEeprom } from "./native-eeprom-parts.mjs";
@@ -11,6 +12,8 @@ import { SCHEMATIC_PRIMITIVES } from "./schematic-primitives.mjs";
 const escape = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" })[c]);
 export function renderSchematicSymbol(part, component) {
   if (!part || !Array.isArray(part.pins) || !part.pins.length) return null;
+  const display = findNativeKingbrightDisplay(part.id);
+  if (display) return renderNativeKingbrightDisplay(display);
   const tactile = findNativeB3f(part.id);
   if (tactile) return renderNativeB3f(tactile);
   const rs485 = findNativeHvd308x(part.id);
