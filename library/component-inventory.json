@@ -837074,7 +837074,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837089,16 +837095,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837140,7 +837142,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837155,16 +837163,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837206,7 +837210,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837221,16 +837231,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837272,7 +837278,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837287,16 +837299,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837338,7 +837346,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837353,16 +837367,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837404,7 +837414,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837419,16 +837435,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837470,7 +837482,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837485,16 +837503,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837536,7 +837550,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837551,16 +837571,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837602,7 +837618,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837617,16 +837639,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837668,7 +837686,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837683,16 +837707,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837734,7 +837754,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837749,16 +837775,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837800,7 +837822,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837815,16 +837843,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837866,7 +837890,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837881,16 +837911,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837932,7 +837958,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -837947,16 +837979,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -837998,7 +838026,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838013,16 +838047,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838064,7 +838094,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838079,16 +838115,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838130,7 +838162,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838145,16 +838183,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838196,7 +838230,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838211,16 +838251,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838262,7 +838298,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838277,16 +838319,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838328,7 +838366,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838343,16 +838387,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838394,7 +838434,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838409,16 +838455,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838460,7 +838502,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838475,16 +838523,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838526,7 +838570,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838541,16 +838591,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838592,7 +838638,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838607,16 +838659,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838658,7 +838706,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838673,16 +838727,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838724,7 +838774,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838739,16 +838795,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838790,7 +838842,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838805,16 +838863,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838856,7 +838910,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838871,16 +838931,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838922,7 +838978,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -838937,16 +838999,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -838988,7 +839046,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839003,16 +839067,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839054,7 +839114,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839069,16 +839135,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839120,7 +839182,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839135,16 +839203,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839186,7 +839250,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839201,16 +839271,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839252,7 +839318,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839267,16 +839339,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839318,7 +839386,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839333,16 +839407,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839384,7 +839454,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839399,16 +839475,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839450,7 +839522,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839465,16 +839543,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839516,7 +839590,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839531,16 +839611,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839582,7 +839658,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839597,16 +839679,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839648,7 +839726,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839663,16 +839747,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839714,7 +839794,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839729,16 +839815,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839780,7 +839862,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839795,16 +839883,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839846,7 +839930,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839861,16 +839951,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839912,7 +839998,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839927,16 +840019,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -839978,7 +840066,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -839993,16 +840087,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840044,7 +840134,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840059,16 +840155,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840110,7 +840202,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840125,16 +840223,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840176,7 +840270,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840191,16 +840291,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840242,7 +840338,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840257,16 +840359,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840308,7 +840406,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840323,16 +840427,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840374,7 +840474,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840389,16 +840495,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840440,7 +840542,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840455,16 +840563,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840506,7 +840610,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840521,16 +840631,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840572,7 +840678,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840587,16 +840699,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840638,7 +840746,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840653,16 +840767,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840704,7 +840814,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840719,16 +840835,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840770,7 +840882,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840785,16 +840903,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840836,7 +840950,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840851,16 +840971,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840902,7 +841018,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840917,16 +841039,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -840968,7 +841086,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -840983,16 +841107,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841034,7 +841154,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841049,16 +841175,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841100,7 +841222,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841115,16 +841243,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841166,7 +841290,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841181,16 +841311,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841232,7 +841358,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841247,16 +841379,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841298,7 +841426,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841313,16 +841447,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841364,7 +841494,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841379,16 +841515,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841430,7 +841562,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841445,16 +841583,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841496,7 +841630,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841511,16 +841651,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841562,7 +841698,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841577,16 +841719,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841628,7 +841766,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841643,16 +841787,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841694,7 +841834,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841709,16 +841855,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841760,7 +841902,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841775,16 +841923,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841826,7 +841970,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841841,16 +841991,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841892,7 +842038,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841907,16 +842059,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -841958,7 +842106,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -841973,16 +842127,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842024,7 +842174,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842039,16 +842195,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842090,7 +842242,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842105,16 +842263,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842156,7 +842310,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842171,16 +842331,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842222,7 +842378,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842237,16 +842399,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842288,7 +842446,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842303,16 +842467,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842354,7 +842514,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842369,16 +842535,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842420,7 +842582,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842435,16 +842603,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842486,7 +842650,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842501,16 +842671,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842552,7 +842718,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842567,16 +842739,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842618,7 +842786,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842633,16 +842807,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842684,7 +842854,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842699,16 +842875,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842750,7 +842922,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842765,16 +842943,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842816,7 +842990,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842831,16 +843011,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842882,7 +843058,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842897,16 +843079,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -842948,7 +843126,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -842963,16 +843147,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843014,7 +843194,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843029,16 +843215,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843080,7 +843262,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843095,16 +843283,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843146,7 +843330,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843161,16 +843351,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843212,7 +843398,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843227,16 +843419,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843278,7 +843466,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843293,16 +843487,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843344,7 +843534,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843359,16 +843555,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843410,7 +843602,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843425,16 +843623,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843476,7 +843670,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843491,16 +843691,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843542,7 +843738,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843557,16 +843759,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843608,7 +843806,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843623,16 +843827,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843674,7 +843874,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843689,16 +843895,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
@@ -843740,7 +843942,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+          "operatingLimits": [
+            "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -843755,16 +843963,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
