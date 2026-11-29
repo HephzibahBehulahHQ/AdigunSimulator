@@ -616,14 +616,14 @@ test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported
   }
 });
 
-test("XGL4020 order codes preserve their pin identities and sourced copper in Studio", async () => {
+test("XGL4020 and XGL4030 order codes preserve pin identities and sourced copper in Studio", async () => {
   const { createEmptyProject, addComponent, serializeProject, parseProject, findLibraryPart } = await import("../js/core.mjs");
   const { projectComponentsForView } = await import("../js/view-projection.mjs");
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const { readFile } = await import("node:fs/promises");
-  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.evidenceNote === "library/evidence/coilcraft.xgl4020.md");
-  assert.equal(rows.length, 15);
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL40[23]0 surface mount$/.test(row.package));
+  assert.equal(rows.length, 34);
   for (const row of rows) {
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
     const [instance] = project.components;
@@ -638,7 +638,7 @@ test("XGL4020 order codes preserve their pin identities and sourced copper in St
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
     }
     assert.match(renderSchematicSymbol(findLibraryPart(row.id)), /<svg/);
-    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /XGL4020.*breadboard holes/);
+    assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /XGL40[23]0.*breadboard holes/);
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
   }
 });

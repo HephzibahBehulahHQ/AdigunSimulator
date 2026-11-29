@@ -7,7 +7,7 @@ import { findNativeStAdjustableRegulator, renderNativeStAdjustableRegulator, fin
 import { findNativeStL78, renderNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac, renderNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj, renderNativeSmbj } from "./native-smbj.mjs";
-import { findNativeXgl4020 } from "./native-xgl4020.mjs";
+import { findNativeCoilcraftXgl } from "./native-xgl4020.mjs";
 import { findNativeMosfet, renderNativeMosfet } from "./native-mosfet-parts.mjs";
 import { findNativeBipolar, renderNativeBipolarSchematic } from "./bcp-native-parts.mjs";
 import { schematicPinPoint, schematicSymbolSize } from "./schematic-pin-layout.mjs";
@@ -16,7 +16,7 @@ import { SCHEMATIC_PRIMITIVES } from "./schematic-primitives.mjs";
 const escape = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" })[c]);
 export function renderSchematicSymbol(part, component) {
   if (!part || !Array.isArray(part.pins) || !part.pins.length) return null;
-  if (findNativeXgl4020(part.id)) return renderSchematicSymbol({ ...part, id: "passive.inductor" }, component);
+  if (findNativeCoilcraftXgl(part.id)) return renderSchematicSymbol({ ...part, id: "passive.inductor" }, component);
   const display = findNativeKingbrightDisplay(part.id);
   if (display) return renderNativeKingbrightDisplay(display);
   const tactile = findNativeB3f(part.id);
