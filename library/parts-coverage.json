@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12266,
-      "in-review": 2,
+      "candidate": 12255,
+      "in-review": 13,
       "verified": 0,
       "rejected": 0
     }
@@ -256,7 +256,7 @@
     },
     {
       "partId": "ti.sn74hc00n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -266,7 +266,7 @@
     },
     {
       "partId": "ti.lm7805ct-nopb",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -289,7 +289,7 @@
     },
     {
       "partId": "microchip.mcp6002-i-p",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -299,7 +299,7 @@
     },
     {
       "partId": "ti.sn74hc74n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -309,7 +309,7 @@
     },
     {
       "partId": "ti.sn74hc14n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -319,7 +319,7 @@
     },
     {
       "partId": "ti.sn74hc08n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -329,7 +329,7 @@
     },
     {
       "partId": "ti.sn74hc32n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -339,7 +339,7 @@
     },
     {
       "partId": "ti.sn74hc86n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -349,7 +349,7 @@
     },
     {
       "partId": "ti.sn74hc138n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -359,7 +359,7 @@
     },
     {
       "partId": "ti.sn74hc04n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",
@@ -369,7 +369,7 @@
     },
     {
       "partId": "ti.sn74hc02n",
-      "currentStatus": "candidate",
+      "currentStatus": "in-review",
       "readyForHumanReview": true,
       "missingEvidenceCodes": [
         "REVIEWER_IDENTITY",

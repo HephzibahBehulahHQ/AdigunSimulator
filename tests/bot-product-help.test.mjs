@@ -38,8 +38,8 @@ test("Adigun BOT answers exact manufacturer-part questions from ledger evidence 
     assert.equal(result.action, "answer");
     assert.match(result.answer, heading);
     assert.match(result.answer, /Texas Instruments/);
-    assert.match(result.answer, /candidate/i);
-    assert.match(result.answer, /not a verified part|nicht verifiziert|kò tíì fìdí apá yìí múlẹ̀|never verify this part/i);
+    assert.match(result.answer, /in-review/i);
+    assert.match(result.answer, /not independent engineering approval|keine unabhängige technische Freigabe|kì í ṣe ìfọwọ́sí ẹ̀rọ olómìnira|no be independent engineering approval/i);
     assert.match(result.answer, /does not establish integration|belegt weder die Integration|kò fi hàn pé a ti so apá|no prove say simulator don integrate/i);
     assert.match(result.answer, /https:\/\/www\.ti\.com\/product\/SN74HC00\/part-details\/SN74HC00N/);
     assert.match(result.answer, /https:\/\/www\.ti\.com\/lit\/ds\/symlink\/sn74hc00\.pdf/);

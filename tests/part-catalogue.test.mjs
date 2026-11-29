@@ -46,10 +46,10 @@ test("manufacturer evidence browser provides a searchable review snapshot for ev
   assert.equal(reviewReady.verified, false);
 });
 
-test("SN74HC04N footprint remains an unverified educational candidate", () => {
+test("SN74HC04N footprint remains educational while the record is queued for review", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "ti.sn74hc04n");
   const summary = getManufacturerPartEvidenceSummary(record);
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(record.modelStatus, "not-modelled");
   assert.equal(record.footprintAsset.designStatus, "educational-candidate");
   assert.equal(Object.keys(record.footprintPadMap).length, 14);
@@ -57,9 +57,9 @@ test("SN74HC04N footprint remains an unverified educational candidate", () => {
   assert.deepEqual(summary.evidenceBlockerCodes, []);
 });
 
-test("SN74HC02N educational footprint preserves the pin map and candidate status", () => {
+test("SN74HC02N queued educational footprint preserves the pin map", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "ti.sn74hc02n");
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(record.footprintAsset.designStatus, "educational-candidate");
   assert.equal(Object.keys(record.footprintPadMap).length, 14);
   assert.deepEqual(record.footprintPadMap, Object.fromEntries(Array.from({ length: 14 }, (_, index) => [String(index + 1), String(index + 1)])));
@@ -109,19 +109,19 @@ test("1N4148 datasheet checksum is recorded without promoting the family candida
   assert.equal(getManufacturerPartEvidenceSummary(record).readyForHumanReview, false);
 });
 
-test("SN74HC02N datasheet checksum is recorded without promoting the candidate", () => {
+test("SN74HC02N queued record retains the datasheet checksum", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "ti.sn74hc02n");
   assert.match(record.datasheet.sha256, /^[a-f0-9]{64}$/);
   assert.equal(record.datasheet.sha256Bytes, 2497827);
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(getManufacturerPartEvidenceSummary(record).readyForHumanReview, true);
 });
 
-test("SN74HC04N datasheet checksum is recorded without promoting the candidate", () => {
+test("SN74HC04N queued record retains the datasheet checksum", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "ti.sn74hc04n");
   assert.equal(record.datasheet.sha256, "a48266c5ce3f22a87a30cd78b0fdb80e99820220534b215a11a9b67a35f41101");
   assert.equal(record.datasheet.sha256Bytes, 2153970);
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(getManufacturerPartEvidenceSummary(record).readyForHumanReview, true);
 });
 
