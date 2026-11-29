@@ -363,6 +363,39 @@ test("Studio routes and exports the ST D²PAK A2 tab as a single copper land", a
   assert.match(disconnected.drc.errors.join("\n"), /has physical pads but no copper route/);
 });
 
+test("ST D²PAK regulator test coupon exports the OUT tab geometry", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  let project = createEmptyProject();
+  project.pcbFabrication = {
+    board: { widthMm: 60, heightMm: 40, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
+    parts: [], pads: [], routes: []
+  };
+  project = addComponent(project, "st.lm217d2t-tr");
+  project = addComponent(project, "st.lm317d2t-tr");
+  const [first, second] = project.components;
+  project = connectPins(project, `${first.instanceId}:2`, `${second.instanceId}:2`);
+  const [{ id: netId }] = project.nets;
+  const tabs = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
+  assert.deepEqual(tabs.map(pad => [pad.pin, pad.widthMm, pad.heightMm]), [
+    ["2", 12.2, 9.75], ["2", 12.2, 9.75]
+  ]);
+  project.pcbFabrication.routes.push({
+    netId, layer: "F.Cu", widthMm: 0.25,
+    pointsMm: tabs.map(({ xMm, yMm }) => [xMm, yMm])
+  });
+  const preview = renderPcbPreviewSvg(project);
+  assert.ok(preview.includes(`data-pcb-pad="${first.instanceId}:2" data-pcb-net="${netId}"`));
+  const exported = exportPcbFabrication(project);
+  assert.equal(exported.status, "passed", exported.drc.errors.join("\n"));
+  assert.match(exported.files["board-F_Cu.gbr"], /R,12\.2X9\.75/);
+  assert.match(exported.files["board-F_Cu.gbr"], /R,1\.6X3\.5/);
+
+  tabs[0].widthMm = 8.9;
+  const altered = exportPcbFabrication(project);
+  assert.equal(altered.status, "blocked");
+  assert.match(altered.drc.errors.join("\n"), /including OUT on the tab/);
+});
+
 test("BCP SOT223 copper assets preserve both routed collector pads in the native PCB format", async () => {
   const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
   const ledger = await load("../library/parts-ledger.json");
