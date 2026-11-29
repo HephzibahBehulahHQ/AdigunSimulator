@@ -17,3 +17,11 @@ Page 2 of each exact datasheet lists typical and maximum forward voltage at 10 m
 The resistor values come from `(5 V − typical forward voltage) / 10 mA`. They reproduce the tabulated point under a fixed-drop assumption. The tables also give a 10 µA maximum reverse current at 5 V. These checkpoints support a nominal single-segment DC fixture. Production current tolerance, brightness, multiplexing, and reverse behavior require additional model evidence.
 
 Studio supports the nominal 5 V, 10 mA, 25 °C single-segment fixture for all eight order codes. Use one DC source, the listed series resistor, one segment and at least one common terminal, with signal ground at source negative. The oscilloscope shows calculated steady voltages. Reverse polarity and unsupported test points produce diagnostics.
+
+## Ordering and lifecycle observations
+
+The Kingbright USA exact-part pages show distributor inventory for SA56-11EWA, SA56-11GWA, SC56-11EWA, SC56-11GWA, and SC56-11YWA. These listings establish a distributor availability observation. Manufacturer production status remains unconfirmed.
+
+Kingbright notice S202502003 concerns a plant relocation, with no stated form, fit, function, or specification change. Its proposed first shipment date was September 2025. It contains no exact-code lifecycle decision.
+
+[Kingbright plant relocation notice](https://www.mouser.com/PCN/Kingbright_PCN_No._S202502003___Kingbright_manufacturing_plant_relocation.pdf)
