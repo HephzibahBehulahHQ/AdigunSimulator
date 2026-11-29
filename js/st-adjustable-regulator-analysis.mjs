@@ -36,11 +36,12 @@ export function runStAdjustableRegulatorAnalysis(project) {
   }
   const owners = new Map(nets.flatMap(net => net.endpoints.map(endpoint => [endpoint, net.id])));
   const terminal = (item, pin) => owners.get(item.instanceId + ":" + pin);
-  const input = terminal(regulator, lowCurrent ? "1" : "3");
-  const outputs = lowCurrent ? ["2", "3", "6", "7"]
+  const so8 = lowCurrent?.package === "SO-8";
+  const input = terminal(regulator, so8 ? "1" : lowCurrent ? "2" : "3");
+  const outputs = so8 ? ["2", "3", "6", "7"] : lowCurrent ? ["3"]
     : findNativeStAdjustableRegulator(regulator.libraryId).package === "SOT-223" ? ["2", "4"] : ["2"];
   const output = outputs.map(pin => terminal(regulator, pin)).find(Boolean);
-  const adjust = terminal(regulator, lowCurrent ? "4" : "1");
+  const adjust = terminal(regulator, so8 ? "4" : "1");
   const zero = terminal(source, "-");
   const connects = (item, a, b) => {
     const first = terminal(item, "1");

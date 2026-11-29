@@ -66,6 +66,26 @@ const lowCurrentParts = new Map([lm217l, lm317l].map(footprint => {
     }
   })];
 }));
+const to92PinPoints = Object.freeze({
+  "1": { x: 188, y: 64, side: "right" },
+  "2": { x: 12, y: 42, side: "left" },
+  "3": { x: 188, y: 42, side: "right" }
+});
+for (const record of ledger.records.filter(row => row.manufacturer === "STMicroelectronics"
+  && row.datasheet?.url === "https://www.st.com/resource/en/datasheet/lm317l.pdf"
+  && row.package === "TO-92" && row.symbolAsset)) {
+  lowCurrentParts.set(record.id, Object.freeze({
+    id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
+    manufacturer: record.manufacturer, prefix: "U", category: record.category,
+    pins, pinPoints: to92PinPoints, symbolSize: { width: 200, height: 94 },
+    pinLabels: record.symbolPinLabels, technology: "through-hole", package: record.package,
+    views: { schematic: true, pcb: false, breadboard: false },
+    mappingDiagnostics: {
+      breadboard: "Verify the exact TO-92 lead form and map ADJ, IN and OUT to compatible breadboard holes.",
+      pcb: "Qualify the exact TO-92 lead form, finished drill and copper land dimensions before PCB placement."
+    }
+  }));
+}
 
 export const findNativeStLowCurrentRegulator = id => lowCurrentParts.get(id) ?? null;
 
@@ -75,7 +95,8 @@ export function renderNativeStLowCurrentRegulator(part) {
     const left = side === "left";
     return `<path class="symbol-stroke" data-symbol-pin="${pin}" d="M${x} ${y}H${left ? 52 : 148}"/><text class="symbol-text" x="${left ? 60 : 140}" y="${y + 3}" text-anchor="${left ? "start" : "end"}">${part.pinLabels[pin]}</text>`;
   }).join("");
-  return `<svg class="schematic-symbol" viewBox="0 0 200 138" preserveAspectRatio="none" role="img" aria-label="Low-current adjustable voltage regulator"><path class="symbol-stroke" d="M52 22H148V128H52Z"/>${terminals}</svg>`;
+  const { width, height } = part.symbolSize;
+  return `<svg class="schematic-symbol" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="Low-current adjustable voltage regulator"><path class="symbol-stroke" d="M52 22H148V${height - 10}H52Z"/>${terminals}</svg>`;
 }
 
 export function renderNativeStAdjustableRegulator(part) {
