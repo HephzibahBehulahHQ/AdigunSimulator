@@ -358742,7 +358742,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -358753,6 +358753,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -358794,6 +358798,10 @@
         "sha256": "9762ce59ec0f63e5d954247856915a2afaf7b40ddc8bd27b01b3b9c0c3e7a9aa",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358803,7 +358811,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -358814,6 +358822,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -358855,6 +358867,10 @@
         "sha256": "cc10ad9aef5f108d903720d474266a0399f5c9594bfa9adecf394b5cd1dc2af1",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358864,7 +358880,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "DPAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -358875,6 +358891,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -358934,6 +358954,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358943,7 +358967,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -358954,6 +358978,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359013,6 +359041,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359022,7 +359054,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359033,6 +359065,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359074,6 +359110,10 @@
         "sha256": "53bc5d4bceaa82757393e023baba15b5f0fb169b832b545c11a50f6677834af2",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359083,7 +359123,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359094,6 +359134,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359135,6 +359179,10 @@
         "sha256": "b363a9b6ab9b19339ef1a26665fdc1107c88a7f0009791dcf14b75aa308ae598",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359144,7 +359192,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359155,6 +359203,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359196,6 +359248,10 @@
         "sha256": "7c5dff4b1e3f0145bbede860db08c75a70f8f604ada67757d9e568580c921a61",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359205,7 +359261,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359216,6 +359272,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359275,6 +359335,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359284,7 +359348,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359295,6 +359359,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359336,6 +359404,10 @@
         "sha256": "25746358cf71e96b3f32a6c5b8390ecac10d447244dcfcc4e6f6fd4c52731285",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359345,7 +359417,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359356,6 +359428,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359397,6 +359473,10 @@
         "sha256": "101dedc359aa7bf02dd5882b7ca4a66ddb9dee7c3aca4ba6529bca29871173d3",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359406,7 +359486,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359417,6 +359497,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359458,6 +359542,10 @@
         "sha256": "17e442a9e6d9f7dd306fae89537cbc6e6ca50fa36c651a8c3a53ddc6d6609b1d",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359467,7 +359555,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359478,6 +359566,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359537,6 +359629,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359729,7 +359825,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359740,6 +359836,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -359799,6 +359899,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -359930,7 +360034,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -359941,6 +360045,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -360000,6 +360108,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -360253,7 +360365,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -360264,6 +360376,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -360323,6 +360439,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -360454,7 +360574,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -360465,6 +360585,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -360524,6 +360648,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -360777,7 +360905,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -360788,6 +360916,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -360847,6 +360979,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361039,7 +361175,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361050,6 +361186,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361109,6 +361249,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361179,7 +361323,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361190,6 +361334,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361231,6 +361379,10 @@
         "sha256": "b7ba4df9e60b7b8057ec9fcadc9d53f21253fb0f32274fb1a9406ed5c55ede5c",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361240,7 +361392,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361251,6 +361403,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361292,6 +361448,10 @@
         "sha256": "d0a4ddd41ad04145190cf356732cb3f61cfd578c66b09f2f1f66893303b1b584",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361301,7 +361461,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361312,6 +361472,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361371,6 +361535,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361380,7 +361548,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361391,6 +361559,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361432,6 +361604,10 @@
         "sha256": "a847f495b5428cefcfd42087cf72523213f975bb5c1b6ee21485e9d66ba7e8a7",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361441,7 +361617,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361452,6 +361628,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361493,6 +361673,10 @@
         "sha256": "fb01c461030429b74b36d62f71e8b9cd653a2d8cc53c995775aaf3374badd4b2",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361502,7 +361686,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361513,6 +361697,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361554,6 +361742,10 @@
         "sha256": "67fbf2e0f25a020796d4f49d2b23d51bd65adc5bd66593e7496f8da0ea298e1b",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361563,7 +361755,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361574,6 +361766,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361633,6 +361829,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361642,7 +361842,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361653,6 +361853,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361694,6 +361898,10 @@
         "sha256": "fd258b5c6056310719c9c7cca680466d9248f6af64bbb61895fb1e40ecfb6135",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361703,7 +361911,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361714,6 +361922,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361755,6 +361967,10 @@
         "sha256": "f5999ef227069fd3c0584fa9b3b41ca00582f04543809ef696e3b767bf429e14",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361764,7 +361980,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361775,6 +361991,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361834,6 +362054,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361843,7 +362067,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361854,6 +362078,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361895,6 +362123,10 @@
         "sha256": "b779085a3fef4bac5ccc21308cff28f4043fd7c4ba76dfa020b39ee63cc87b2d",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361904,7 +362136,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361915,6 +362147,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -361956,6 +362192,10 @@
         "sha256": "0aeace341aa803e3326cfa25ceaed7749b8f58d43c1385d33d70ab8b433bd59f",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -361965,7 +362205,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -361976,6 +362216,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362035,6 +362279,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362044,7 +362292,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362055,6 +362303,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362096,6 +362348,10 @@
         "sha256": "523f26226362915a08ca56098de97da0fd049e0a3f614297839987acc5256f52",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362105,7 +362361,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362116,6 +362372,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362157,6 +362417,10 @@
         "sha256": "a7c700a886ad7556fb65902a611aa29f3d40969315667363d8cbca04cce42721",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362166,7 +362430,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362177,6 +362441,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362218,6 +362486,10 @@
         "sha256": "af8e6a6bff9e3ab19e290b74aecf8dd91770b0a7fb9037b10207313491189aa7",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362227,7 +362499,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362238,6 +362510,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362297,6 +362573,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362306,7 +362586,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362317,6 +362597,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362358,6 +362642,10 @@
         "sha256": "573e23a3e8afcc7749c4adb5189223969da0019ee9e91cd1eff2a35251fa0117",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362367,7 +362655,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362378,6 +362666,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362419,6 +362711,10 @@
         "sha256": "e268fcfe52302d260549148f7d7738691fa5889eb006e440ceed2407e1d51466",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362428,7 +362724,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362439,6 +362735,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362498,6 +362798,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362629,7 +362933,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362640,6 +362944,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362681,6 +362989,10 @@
         "sha256": "b60a0cb85bd3e2fc4ac395ae7a2fa275714932fcae9a3efe708a6296695efc46",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362690,7 +363002,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362701,6 +363013,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362742,6 +363058,10 @@
         "sha256": "60e5bfbdd61a88949b7b46bccfa48fcf03a35b067cf37005aa07e37fa1dd81fa",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362751,7 +363071,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362762,6 +363082,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362821,6 +363145,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362830,7 +363158,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362841,6 +363169,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362882,6 +363214,10 @@
         "sha256": "f9fa638ea6b979018700f9ef4a1fcecd527092329136a87df6e3be382bc75e73",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362891,7 +363227,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362902,6 +363238,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -362943,6 +363283,10 @@
         "sha256": "a12a49d73c81e835f984b72f9afcc0ff102e896469b5fd12bb2cac9d258bb672",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -362952,7 +363296,7 @@
       "category": "Power-management ICs",
       "type": "Positive fixed linear voltage regulator",
       "package": "TO-220 (dual gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
@@ -362963,6 +363307,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/l78.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "ratings": [
@@ -363004,6 +363352,10 @@
         "sha256": "cdf016e63998625334ba81e73cdea22febf4c48af87712cc19c000a06c1a8d36",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/l78.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
