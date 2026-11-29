@@ -1105,7 +1105,8 @@ test("ST L78 surface-mount variants preserve the sourced ground tab across nativ
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, first.instanceId);
     }
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /ground tab/);
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "L78_MODEL_UNAVAILABLE"));
+    const expectedCode = ["st.l7805cdt-tr", "st.l7805cd2t-tr"].includes(row.id) ? "L7805_FIXTURE_WIRING" : "L78_MODEL_UNAVAILABLE";
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === expectedCode));
     project = connectPins(project, first.instanceId + ":2", second.instanceId + ":2");
     const [{ id: netId }] = project.nets;
     const tabs = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
@@ -1118,5 +1119,34 @@ test("ST L78 surface-mount variants preserve the sourced ground tab across nativ
     assert.ok(exported.files["board-F_Cu.gbr"].includes("R," + widthMm + "X" + heightMm));
     tabs[0].widthMm -= 0.2;
     assert.match(exportPcbFabrication(project).drc.errors.join("\n"), /including GND on the tab/);
+  }
+});
+
+test("ST L7805C surface-mount variants run the DS0422 nominal DC fixture", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const id of ["st.l7805cdt-tr", "st.l7805cd2t-tr"]) {
+    let project = createEmptyProject();
+    for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor"]) {
+      project = addComponent(project, part);
+    }
+    const [regulator, source, ground, load] = project.components;
+    source.value = "9 V";
+    load.value = "250 Ω";
+    const pin = (part, number) => part.instanceId + ":" + number;
+    for (const [a, b] of [
+      [pin(source, "+"), pin(regulator, "1")], [pin(source, "-"), pin(ground, "0")],
+      [pin(regulator, "2"), pin(ground, "0")], [pin(regulator, "3"), pin(load, "1")],
+      [pin(load, "2"), pin(ground, "0")]
+    ]) project = connectPins(project, a, b);
+    const analysis = runProjectAnalysis(project);
+    assert.equal(analysis.state, "complete", analysis.message);
+    assert.equal(analysis.result.outputVoltageV, 5);
+    assert.equal(analysis.result.outputCurrentA, .02);
+    assert.equal(analysis.scopeDcRecording.nodes[analysis.scopeDcRecording.preferredNet], 5);
+    project.components.find(item => item.instanceId === source.instanceId).value = "6 V";
+    const blocked = runProjectAnalysis(project);
+    assert.equal(blocked.errors[0].code, "L7805_FIXTURE_RANGE");
+    assert.equal(blocked.scopeDcRecording, undefined);
   }
 });

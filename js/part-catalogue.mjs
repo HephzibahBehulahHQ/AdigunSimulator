@@ -1,6 +1,7 @@
 import ledger from "../library/parts-ledger.json" with { type: "json" };
 import { getPartVerificationReadiness } from "./part-ledger.mjs";
 import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
+import { hasL7805DcModel, l7805DcModel } from "./st-l78-analysis.mjs";
 import { regulatorDcModel, lowCurrentRegulatorDcModel } from "./st-adjustable-regulator-analysis.mjs";
 import { findNativeKingbrightDisplay } from "./native-kingbright-display.mjs";
 import { findNativeB3f } from "./native-b3f.mjs";
@@ -45,7 +46,7 @@ export function getManufacturerPartEvidenceSummary(record) {
     missingEvidenceCodes: readiness.missingEvidenceCodes,
     evidenceBlockerCodes: readiness.evidenceBlockerCodes,
     simulationStatus: record.modelStatus ?? record.simulationModel?.status ?? "unspecified",
-    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null) ?? (findNativeStLowCurrentRegulator(record.id) ? lowCurrentRegulatorDcModel : null),
+    runtimeModel: findNativeEeprom(record.id)?.runtimeModel ?? findNativeB3f(record.id)?.runtimeModel ?? findNativeKingbrightDisplay(record.id)?.runtimeModel ?? (findNativeStAdjustableRegulator(record.id) ? regulatorDcModel : null) ?? (findNativeStLowCurrentRegulator(record.id) ? lowCurrentRegulatorDcModel : null) ?? (hasL7805DcModel(record.id) ? l7805DcModel : null),
     datasheetUrl: record.datasheet?.url ?? null,
     datasheetChecksumPresent: Boolean(record.datasheet?.sha256),
     pinMap: Object.freeze(pinMap.map(Object.freeze)),

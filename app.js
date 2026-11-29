@@ -1175,6 +1175,8 @@ function renderResultDashboard(analysis) {
   if(result.kind==='ladder-scan'){
     metrics.push(['Instructions',String(result.instructionCount)],['Scan',result.scanMs+' ms'],['Recorded scans',String(result.samples.length)]);
     waveform='<div class="ladder-results"><p>Logical scan · output tags update together; contact feedback takes one scan. No physical current or motor model.</p><table><thead><tr><th>Output / tag</th><th>Final bit</th></tr></thead><tbody>'+Object.entries(result.samples.at(-1).bits).map(([tag,value])=>`<tr><td>${escape(tag)}</td><td>${value}</td></tr>`).join('')+'</tbody></table></div>';
+  } else if (result.kind === "st-l7805c-dc") {
+    waveform = '<p>Nominal output: ' + result.outputVoltageV.toFixed(3) + ' V · Load current: ' + (result.outputCurrentA * 1000).toFixed(2) + ' mA</p>';
   } else if (result.kind === "st-adjustable-regulator-dc") {
     waveform = '<p>Nominal output: ' + result.outputVoltageV.toFixed(3) + ' V · Divider current: ' + (result.outputCurrentA * 1000).toFixed(2) + ' mA</p>';
   } else if (result.kind === "kingbright-segment-dc") {
