@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12254,
-      "in-review": 14,
+      "candidate": 12248,
+      "in-review": 20,
       "verified": 0,
       "rejected": 0
     }
@@ -474654,81 +474654,63 @@
     },
     {
       "partId": "st.t1610-600g-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.t1610-800g-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.t1635-600g-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.t1635-800g-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.t1650-600g-tr",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.t1635-600g",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "st.lm217t",

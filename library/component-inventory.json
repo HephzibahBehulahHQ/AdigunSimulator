@@ -6,7 +6,7 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12268,
     "verifiedManufacturerRecords": 0,
-    "manufacturerRecordsReadyForHumanReview": 14,
+    "manufacturerRecordsReadyForHumanReview": 20,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
     "manufacturerRecordsWithSupportedRuntimeModels": 116,
@@ -17,8 +17,8 @@
       "manufacturer-record": 12268
     },
     "manufacturerByStatus": {
-      "in-review": 14,
-      "candidate": 12254
+      "in-review": 20,
+      "candidate": 12248
     }
   },
   "records": [
@@ -850192,19 +850192,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
@@ -850267,19 +850265,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1610.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
@@ -850342,19 +850338,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
@@ -850417,19 +850411,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
@@ -850492,19 +850484,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1650.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1650.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
@@ -850567,19 +850557,17 @@
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/btb16.pdf",
-        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html"
+        "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
+        "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "DATASHEET_CHECKSUM"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
