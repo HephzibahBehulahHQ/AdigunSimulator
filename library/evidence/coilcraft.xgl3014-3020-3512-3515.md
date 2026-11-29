@@ -9,7 +9,7 @@ The manufacturer’s series tables list the following MEC candidates with ±20% 
 | [XGL3512](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3512/) | 11 | 0.082–1.2 µH |
 | [XGL3515](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl3515/) | 14 | 0.09–2.2 µH |
 
-Lifecycle evidence, native mapping, model validation and independent review remain pending.
+Studio supports schematic and PCB placement for all 48 codes. Lifecycle evidence, model validation, and independent review remain pending.
 
 ## Symbol and PCB mapping
 
