@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-through-hole-footprint",
+  "partId": "omron.b3f-1025",
+  "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
+    "drawing": "Omron A070-E1 page 4, without ground terminal, top view."
+  },
+  "padPattern": {
+    "shape": "circle",
+    "diameterMm": 1.8,
+    "drillMm": 1,
+    "drillSourceUrl": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf"
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": 3.25,
+      "yMm": 2.25
+    },
+    {
+      "number": "2",
+      "xMm": -3.25,
+      "yMm": 2.25
+    },
+    {
+      "number": "3",
+      "xMm": 3.25,
+      "yMm": -2.25
+    },
+    {
+      "number": "4",
+      "xMm": -3.25,
+      "yMm": -2.25
+    }
+  ],
+  "limitations": [
+    "Omron reference holes use 6.5 × 4.5 mm spacing and 1.0 mm nominal diameter. The 1.8 mm copper land is an educational design choice. Verify finished-hole and assembly fit."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
