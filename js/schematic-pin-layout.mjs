@@ -7,6 +7,7 @@ import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from
 import { findNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj, smbjPinPoint } from "./native-smbj.mjs";
+import { findNativeXgl4020 } from "./native-xgl4020.mjs";
 import { findNativeMosfet } from "./native-mosfet-parts.mjs";
 import { bipolarSchematicPin, bipolarSchematicSize, findNativeBipolar } from "./bcp-native-parts.mjs";
 import { SCHEMATIC_PRIMITIVES } from "./schematic-primitives.mjs";
@@ -148,7 +149,7 @@ function basePinPoint(component, pins, pin) {
     const sidePins = sides[left ? 0 : 1];
     return { x: x + (left ? 6 : 50), y: y + 11 + (sidePins.indexOf(pin) + 1) * 36 / (sidePins.length + 1), side: left ? "left" : "right" };
   }
-  const primitive = SCHEMATIC_PRIMITIVES[component.libraryId];
+  const primitive = SCHEMATIC_PRIMITIVES[findNativeXgl4020(component.libraryId) ? "passive.inductor" : component.libraryId];
   if (primitive) {
     const point = primitive.pins[pin];
     const size = schematicSymbolSize(component.libraryId);

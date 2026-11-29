@@ -3,6 +3,7 @@ import { runKingbrightSegmentAnalysis } from "./kingbright-segment-analysis.mjs"
 import { findNativeB3f } from "./native-b3f.mjs";
 import { runB3fSettledAnalysis } from "./b3f-settled-analysis.mjs";
 import { findNativeHvd308x } from "./native-hvd308x.mjs";
+import { findNativeXgl4020 } from "./native-xgl4020.mjs";
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
 import { findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader } from "./native-samtec-headers.mjs";
@@ -91,7 +92,7 @@ export function runProjectAnalysis(project) {
     const validation = validateProject(project);
     const wiringErrors = validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix }));
     const modelErrors = unmodelled.map(component => ({
-      code: findNativeStL78(component.libraryId) ? "L78_MODEL_UNAVAILABLE" : findNativeStTriac(component.libraryId) ? "TRIAC_MODEL_UNAVAILABLE" : findNativeHvd308x(component.libraryId) ? "RS485_MODEL_UNAVAILABLE" : findNativeSmbj(component.libraryId) ? "TVS_MODEL_UNAVAILABLE" : findNativeSamtecHeader(component.libraryId) ? "CONNECTOR_MODEL_UNAVAILABLE" : findNativeEeprom(component.libraryId) ? "EEPROM_MODEL_UNAVAILABLE" : findNativeMosfet(component.libraryId) ? "MOSFET_MODEL_UNAVAILABLE" : findNativeBipolar(component.libraryId).package === "SOT89" ? "BCX_MODEL_UNAVAILABLE" : "BCP_MODEL_UNAVAILABLE",
+      code: findNativeXgl4020(component.libraryId) ? "INDUCTOR_MODEL_UNAVAILABLE" : findNativeStL78(component.libraryId) ? "L78_MODEL_UNAVAILABLE" : findNativeStTriac(component.libraryId) ? "TRIAC_MODEL_UNAVAILABLE" : findNativeHvd308x(component.libraryId) ? "RS485_MODEL_UNAVAILABLE" : findNativeSmbj(component.libraryId) ? "TVS_MODEL_UNAVAILABLE" : findNativeSamtecHeader(component.libraryId) ? "CONNECTOR_MODEL_UNAVAILABLE" : findNativeEeprom(component.libraryId) ? "EEPROM_MODEL_UNAVAILABLE" : findNativeMosfet(component.libraryId) ? "MOSFET_MODEL_UNAVAILABLE" : findNativeBipolar(component.libraryId).package === "SOT89" ? "BCX_MODEL_UNAVAILABLE" : "BCP_MODEL_UNAVAILABLE",
       message: `${component.reference} (${findNativeCataloguePart(component.libraryId).defaultValue}) has no validated device model.`,
       fix: "Use a supported device and circuit topology in a separate simulation project, or qualify a model for this exact order code."
     }));
