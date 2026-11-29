@@ -25,7 +25,7 @@ async function writeAsset(folder, filename, contents, metadata) {
   await writeFile(path(name), contents);
   return {
     ...metadata,
-    sourceUrl: `https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/${name}`,
+    sourceUrl: `https://adigunsimulator.hephzibahbehulah.com/${name}`,
     sha256: createHash("sha256").update(contents).digest("hex")
   };
 }

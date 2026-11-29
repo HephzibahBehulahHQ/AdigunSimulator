@@ -2,3 +2,23 @@ node_modules/
 .DS_Store
 coverage/
 
+.env
+.env.*
+!.env.example
+!.env.template
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+Thumbs.db
+dist/
+.wrangler/
+playwright-report/
+test-results/
+/*-review/
+/*-review-*/
+/*-print-*/
+/*-settled-live-*/

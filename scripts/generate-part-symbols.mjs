@@ -21,7 +21,7 @@ for (const record of selectedRecords) {
   await mkdir(dirname(filePath), { recursive: true });
   await writeFile(filePath, content, "utf8");
   record.symbolAsset = {
-    sourceUrl: `https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/${relativePath}`,
+    sourceUrl: `https://adigunsimulator.hephzibahbehulah.com/${relativePath}`,
     sha256: createHash("sha256").update(content).digest("hex"),
     licenseId: "CC0-1.0",
     licenseUrl
