@@ -15,6 +15,12 @@ const parts = new Map(ledger.records.filter(row => row.evidenceNote === "library
     id: row.id, type: row.type, defaultValue: row.manufacturerPartNumber, package: row.package,
     manufacturer: row.manufacturer, prefix: "SW", category: "Inputs", technology: "through-hole",
     pins, pinPoints, symbolSize, fixedContactPairs: [["1", "2"], ["3", "4"]],
+    runtimeModel: Object.freeze({
+      id: "b3f-settled-dc", status: "supported", scope: "Single DC series-resistor fixture, settled states only",
+      minRatedCurrentA: row.ratings.find(rating => rating.name === "Resistive load rated minimum current").value / 1000,
+      maxRatedCurrentA: row.ratings.find(rating => rating.name === "Resistive load rated maximum current").value / 1000,
+      pressedResistanceOhm: row.ratings.find(rating => rating.name === "Maximum initial contact resistance").value
+    }),
     footprint: { ...land, partId: row.id, package: row.package, pads,
       packageOutline: { ...land.packageOutline, drawing: row.packageEvidence.drawing } },
     views: { schematic: true, pcb: true, breadboard: false },

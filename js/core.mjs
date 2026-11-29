@@ -741,11 +741,11 @@ function endpoint(component, pin) {
   return `${component.instanceId}:${pin}`;
 }
 
-function voltageValue(value) {
+export function voltageValue(value) {
   return engineeringValue(value, "V");
 }
 
-function resistanceValue(value) {
+export function resistanceValue(value) {
   return engineeringValue(value, "Ω");
 }
 
