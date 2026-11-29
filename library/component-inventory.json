@@ -6,7 +6,7 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12268,
     "verifiedManufacturerRecords": 0,
-    "manufacturerRecordsReadyForHumanReview": 39,
+    "manufacturerRecordsReadyForHumanReview": 59,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
     "manufacturerRecordsWithSupportedRuntimeModels": 116,
@@ -17,8 +17,8 @@
       "manufacturer-record": 12268
     },
     "manufacturerByStatus": {
-      "in-review": 39,
-      "candidate": 12229
+      "in-review": 59,
+      "candidate": 12209
     }
   },
   "records": [
@@ -845388,7 +845388,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845405,26 +845411,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845478,7 +845471,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845495,26 +845494,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845568,7 +845554,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845585,26 +845577,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845658,7 +845637,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845675,26 +845660,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845748,7 +845720,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845765,26 +845743,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845838,7 +845803,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845855,26 +845826,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -845928,7 +845886,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -845945,26 +845909,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846018,7 +845969,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846035,26 +845992,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846108,7 +846052,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846125,26 +846075,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846198,7 +846135,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846215,26 +846158,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846288,7 +846218,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846305,26 +846241,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846378,7 +846301,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846395,26 +846324,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846468,7 +846384,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846485,26 +846407,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846558,7 +846467,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846575,26 +846490,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846648,7 +846550,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846665,26 +846573,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846738,7 +846633,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846755,26 +846656,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846828,7 +846716,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846845,26 +846739,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -846918,7 +846799,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -846935,26 +846822,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -847008,7 +846882,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847025,26 +846905,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
@@ -847098,7 +846965,13 @@
         "designStatus": "educational-candidate"
       },
       "viewSupport": {
-        "breadboard": null,
+        "breadboard": {
+          "compatible": false,
+          "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+          "operatingLimits": [
+            "Observe the exact variant’s resistive load ratings."
+          ]
+        },
         "schematic": true,
         "pcb": true
       },
@@ -847115,26 +846988,13 @@
         "https://components.omron.com/sg-en/products/switches/B3F"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
-        "blockers": [
-          "BREADBOARD_COMPATIBILITY",
-          "LIFECYCLE_EVIDENCE",
-          "LIMITS_AND_ALTERNATES",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled",
         "supportedRuntimeModel": true
