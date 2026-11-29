@@ -4,4 +4,6 @@ The [TI datasheet and package option addendum](https://www.ti.com/lit/ds/symlink
 
 TI SLLS562O Figures 5-1 and 5-2 and Tables 5-1 and 5-2 specify two different top-view pinouts. The eight-pin D, P, and DGK packages use R, active-low RE, DE, D, GND, A, B, and VCC in pin-number order. The catalogue labels active-low RE as `RE_N`.
 
-The 14-pin NS package uses Y and Z for the differential bus on pins 9 and 10. Pins 6 and 7 are GND, pins 13 and 14 are VCC, and pins 1, 8, 11, and 12 are no-connect. Each terminal retains its physical number in the candidate pad map. Candidate symbol assets preserve the physical numbers and electrical types, including each no-connect terminal. Studio placement, footprint geometry, device models, and independent verification remain open.
+The 14-pin NS package uses Y and Z for the differential bus on pins 9 and 10. Pins 6 and 7 are GND, pins 13 and 14 are VCC, and pins 1, 8, 11, and 12 are no-connect. Each terminal retains its physical number in the candidate pad map. Candidate symbol assets preserve the physical numbers and electrical types, including each no-connect terminal.
+
+The candidate D0008A SOIC lands use PDF page 34, with 0.050 in pitch, 0.213 in row span, and 0.061 × 0.024 in copper. The DGK0008A VSSOP lands use PDF page 38, with 0.65 mm pitch, 4.40 mm row span, and 1.40 × 0.45 mm copper. The assets use rectangular copper. Corner radii, mask, and paste require fabrication review. The PDIP and NS land patterns, Studio placement, models, and independent review remain open.

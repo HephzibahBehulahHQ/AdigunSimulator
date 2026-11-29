@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "ti.sn75hvd3082edgkr",
+  "package": "VSSOP-8 (TI DGK)",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+    "drawing": "TI DGK0008A example board layout, PDF page 38."
+  },
+  "drawingCornerRadiusMm": 0.05,
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -2.2,
+      "yMm": -0.975,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": -2.2,
+      "yMm": -0.325,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "3",
+      "xMm": -2.2,
+      "yMm": 0.325,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "4",
+      "xMm": -2.2,
+      "yMm": 0.975,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "5",
+      "xMm": 2.2,
+      "yMm": 0.975,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "6",
+      "xMm": 2.2,
+      "yMm": 0.325,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "7",
+      "xMm": 2.2,
+      "yMm": -0.325,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    },
+    {
+      "number": "8",
+      "xMm": 2.2,
+      "yMm": -0.975,
+      "widthMm": 1.4,
+      "heightMm": 0.45,
+      "shape": "rectangle"
+    }
+  ],
+  "limitations": [
+    "Rectangular copper uses the TI example dimensions. The small drawing corner radii, solder mask and paste require fabrication review."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
