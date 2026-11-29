@@ -358294,7 +358294,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "SO-8",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358305,6 +358305,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm217l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in SO-8, supplied as tape and reel.",
@@ -358377,6 +358381,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm217l.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358386,7 +358394,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "TO-92",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358397,6 +358405,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm217l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as tape and reel.",
@@ -358431,6 +358443,10 @@
         "sha256": "add38eee159e089d40c8eea6545f25fee6960dd6b6e2984b96ba208b1d3b9422",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm217l.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358440,7 +358456,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "SO-8",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358451,6 +358467,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in SO-8, supplied as tape and reel.",
@@ -358523,6 +358543,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358532,7 +358556,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "TO-92",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358543,6 +358567,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as bag.",
@@ -358577,6 +358605,10 @@
         "sha256": "8a2262123d5a72f9f7fadec30395c848d041eee9e4ed6b9d4c4851fc65e54a04",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358586,7 +358618,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "TO-92",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358597,6 +358629,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as ammopack.",
@@ -358631,6 +358667,10 @@
         "sha256": "53e8aeaf7668b2d4ecd51cb9184d90215910d3ed7a8f585c452a22d7b49cf90a",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358640,7 +358680,7 @@
       "category": "Power-management ICs",
       "type": "Low-current positive adjustable linear voltage regulator",
       "package": "TO-92",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
@@ -358651,6 +358691,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317l.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as tape and reel.",
@@ -358685,6 +358729,10 @@
         "sha256": "169a5f5efdb5ea6b5db3033d0583e77f2d6b83b8371eabdfa856ac215386a18d",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
+        "checkedAt": "2026-11-29"
       }
     }
   ],
