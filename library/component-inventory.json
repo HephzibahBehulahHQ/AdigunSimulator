@@ -13952,26 +13952,19 @@
         "reason": "The native example uses an ideal linear transfer. No qualified device-specific numerical model is attached."
       },
       "sources": [
-        "https://www.ti.com/lit/ds/symlink/lm35.pdf"
+        "https://www.ti.com/lit/ds/symlink/lm35.pdf",
+        "https://www.ti.com/product/LM35/part-details/LM35DZ/NOPB"
       ],
       "readiness": {
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
-          "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "TYPE_CODE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS",
-          "TYPE_CODE",
-          "VERIFIED_EVIDENCE"
+          "TYPE_CODE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
