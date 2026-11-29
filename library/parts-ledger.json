@@ -355463,11 +355463,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-600bwrg",
@@ -355489,11 +355502,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-600crg",
@@ -355515,11 +355541,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-600cwrg",
@@ -355541,11 +355580,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-600swrg",
@@ -355567,11 +355619,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-800brg",
@@ -355593,11 +355658,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-800bwrg",
@@ -355619,11 +355697,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-800cwrg",
@@ -355645,11 +355736,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.bta16-800swrg",
@@ -355671,11 +355775,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB Ins.",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-600brg",
@@ -355697,11 +355814,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-600bwrg",
@@ -355723,11 +355853,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-600crg",
@@ -355749,11 +355892,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-600cwrg",
@@ -355775,11 +355931,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-600swrg",
@@ -355801,11 +355970,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-800brg",
@@ -355827,11 +356009,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-800bwrg",
@@ -355853,11 +356048,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-800cwrg",
@@ -355879,11 +356087,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.btb16-800swrg",
@@ -355905,11 +356126,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "TO-220AB",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figure 13, TO-220AB mechanical outline."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1610-600g-tr",
@@ -355931,11 +356165,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1610-800g-tr",
@@ -355957,11 +356204,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1635-600g-tr",
@@ -355983,11 +356243,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1635-800g-tr",
@@ -356009,11 +356282,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1650-600g-tr",
@@ -356035,11 +356321,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     },
     {
       "id": "st.t1635-600g",
@@ -356061,11 +356360,24 @@
           "kind": "manufacturer-order-code-table"
         }
       ],
-      "evidenceNote": "Exact order code and package from DS2114 section 3.2, Table 9.",
+      "evidenceNote": "DS2114 Rev 11 Table 9 identifies the exact order code and package. Figures 16 and 17 identify the voltage suffix. Native pins and pads require drawing review.",
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Native triac analysis has not been validated."
-      }
+      },
+      "packageEvidence": {
+        "package": "D²PAK",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+        "drawing": "DS2114 Rev 11 p. 1 and Figures 14–15, including recommended land pattern."
+      },
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        }
+      ]
     }
   ],
   "lastUpdated": "2026-11-13"
