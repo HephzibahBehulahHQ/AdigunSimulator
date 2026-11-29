@@ -13883,18 +13883,12 @@
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
-          "REVIEW_DATE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "REVIEW_DATE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
-          "LIFECYCLE_EVIDENCE",
-          "TRANSLATIONS",
-          "VERIFIED_EVIDENCE"
+          "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
