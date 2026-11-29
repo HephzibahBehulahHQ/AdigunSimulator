@@ -3,6 +3,7 @@ import { findNativeB3f, renderNativeB3f } from "./native-b3f.mjs";
 import { findNativeHvd308x, renderNativeHvd308x } from "./native-hvd308x.mjs";
 import { findNativeEeprom, renderNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, renderNativeSamtecHeader } from "./native-samtec-headers.mjs";
+import { findNativeStTriac, renderNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj, renderNativeSmbj } from "./native-smbj.mjs";
 import { findNativeMosfet, renderNativeMosfet } from "./native-mosfet-parts.mjs";
 import { findNativeBipolar, renderNativeBipolarSchematic } from "./bcp-native-parts.mjs";
@@ -20,6 +21,7 @@ export function renderSchematicSymbol(part, component) {
   if (rs485) return renderNativeHvd308x(rs485);
   const header = findNativeSamtecHeader(part.id);
   if (header) return renderNativeSamtecHeader(header);
+  if (findNativeStTriac(part.id)) return renderNativeStTriac();
   const smbj = findNativeSmbj(part.id);
   if (smbj) return renderNativeSmbj(smbj);
   const eeprom = findNativeEeprom(part.id);
