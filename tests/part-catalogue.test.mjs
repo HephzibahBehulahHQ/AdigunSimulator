@@ -68,7 +68,7 @@ test("SN74HC02N queued educational footprint preserves the pin map", () => {
 
 test("2N3904BU educational footprint follows onsemi lead numbering", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "onsemi.2n3904bu");
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   assert.equal(record.footprintAsset.designStatus, "educational-candidate");
   assert.deepEqual(record.symbolPinMap, { "1": "Emitter", "2": "Base", "3": "Collector" });
   assert.deepEqual(record.footprintPadMap, { "1": "1", "2": "2", "3": "3" });
@@ -125,14 +125,15 @@ test("SN74HC04N queued record retains the datasheet checksum", () => {
   assert.equal(getManufacturerPartEvidenceSummary(record).readyForHumanReview, true);
 });
 
-test("2N3904 datasheet checksum is recorded without promoting the candidate", () => {
+test("2N3904BU retains the checksum and exact lifecycle evidence while queued", () => {
   const record = MANUFACTURER_PART_RECORDS.find((part) => part.id === "onsemi.2n3904bu");
   assert.equal(record.datasheet.sha256, "e2b2147b6e9608cc592e7178204f50ca65aaf5fe0dbcb5f30ed2d737ab7a4214");
   assert.equal(record.datasheet.sha256Bytes, 324812);
-  assert.equal(record.verificationStatus, "candidate");
+  assert.equal(record.verificationStatus, "in-review");
   const summary = getManufacturerPartEvidenceSummary(record);
-  assert.equal(summary.readyForHumanReview, false);
-  assert.ok(summary.evidenceBlockerCodes.length > 0);
+  assert.equal(summary.readyForHumanReview, true);
+  assert.deepEqual(summary.evidenceBlockerCodes, []);
+  assert.equal(record.lifecycle, "active");
   assert.ok(!summary.evidenceBlockerCodes.includes("DATASHEET_CHECKSUM"));
 });
 

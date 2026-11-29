@@ -6,7 +6,7 @@
     "taxonomyCategories": 15,
     "manufacturerRecords": 12268,
     "verifiedManufacturerRecords": 0,
-    "manufacturerRecordsReadyForHumanReview": 13,
+    "manufacturerRecordsReadyForHumanReview": 14,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
     "manufacturerRecordsWithSupportedRuntimeModels": 116,
@@ -17,8 +17,8 @@
       "manufacturer-record": 12268
     },
     "manufacturerByStatus": {
-      "in-review": 13,
-      "candidate": 12255
+      "in-review": 14,
+      "candidate": 12254
     }
   },
   "records": [
@@ -12230,7 +12230,7 @@
       "id": "onsemi.2n3904bu",
       "manufacturer": "onsemi",
       "partNumber": "2N3904BU",
-      "package": "TO-92-3 LF",
+      "package": "TO-92-3",
       "category": "Transistors",
       "function": "general-purpose NPN BJT",
       "pinMap": [
@@ -12282,19 +12282,17 @@
         "reason": "No licensed or validated transistor model is attached to this record; current simulator results must not claim BJT gain, switching time, or safe operating area for this part."
       },
       "sources": [
-        "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf"
+        "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
+        "https://www.onsemi.com/products/discrete-power-modules/general-purpose-and-low-vcesat-transistors/2n3904t"
       ],
       "readiness": {
-        "verification": "candidate",
-        "readyForHumanReview": false,
+        "verification": "in-review",
+        "readyForHumanReview": true,
         "missingEvidence": [
-          "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
-        "blockers": [
-          "LIFECYCLE_EVIDENCE"
-        ],
+        "blockers": [],
         "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }

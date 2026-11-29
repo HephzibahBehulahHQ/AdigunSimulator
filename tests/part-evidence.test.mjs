@@ -98,7 +98,9 @@ test("sourced candidate pin maps stay explicit and do not imply verified models 
   assert.match(byId.get("microchip.mcp6002-i-p").datasheet.sha256, /^[a-f0-9]{64}$/);
   assert.equal(regulator.verificationStatus, "in-review");
   assert.equal(getPartVerificationReadiness(regulator).verified, false);
-  for (const record of [bjt, diode]) {
+  assert.equal(bjt.verificationStatus, "in-review");
+  assert.equal(getPartVerificationReadiness(bjt).verified, false);
+  for (const record of [diode]) {
     assert.equal(record.verificationStatus, "candidate");
     assert.equal(getPartVerificationReadiness(record).verified, false);
   }

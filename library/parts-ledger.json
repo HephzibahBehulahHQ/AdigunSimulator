@@ -657,8 +657,8 @@
       "category": "Transistors",
       "type": "general-purpose NPN BJT",
       "typeCode": "D01",
-      "lifecycle": "manufacturer lifecycle not determined",
-      "verificationStatus": "candidate",
+      "lifecycle": "active",
+      "verificationStatus": "in-review",
       "datasheet": {
         "title": "2N3904 NPN General-Purpose Amplifier datasheet",
         "url": "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
@@ -671,6 +671,10 @@
         {
           "url": "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
           "kind": "manufacturer-datasheet"
+        },
+        {
+          "url": "https://www.onsemi.com/products/discrete-power-modules/general-purpose-and-low-vcesat-transistors/2n3904t",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "packageEvidence": {
@@ -735,7 +739,7 @@
         "2": "2",
         "3": "3"
       },
-      "package": "TO-92-3 LF",
+      "package": "TO-92-3",
       "modelStatus": "not-modelled",
       "warnings": [
         "40 V collector-emitter voltage and 200 mA continuous collector current are absolute maximum ratings. Check dissipation and safe operating area for the intended circuit."
@@ -765,6 +769,10 @@
           "name": "2N3904BU NPN transistor",
           "description": "NPN transistor for general use. E get TO-92 legs wey dey pass through hole."
         }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.onsemi.com/products/discrete-power-modules/general-purpose-and-low-vcesat-transistors/2n3904t",
+        "checkedAt": "2026-11-29"
       }
     },
     {

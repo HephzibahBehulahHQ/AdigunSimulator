@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12255,
-      "in-review": 13,
+      "candidate": 12254,
+      "in-review": 14,
       "verified": 0,
       "rejected": 0
     }
@@ -235,16 +235,13 @@
     },
     {
       "partId": "onsemi.2n3904bu",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "LIFECYCLE_EVIDENCE",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "LIFECYCLE_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "ti.sn74hc00n",
