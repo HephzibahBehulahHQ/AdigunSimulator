@@ -39,6 +39,7 @@ export function validatePcbFabrication(project) {
   errors.push(...boardGeometryErrors(pcb));
   const components = new Map((project.components ?? []).map((component) => [component.instanceId,component]));
   const knownNets = new Map((project.nets ?? []).map((net) => [net.id,new Set(net.endpoints ?? [])]));
+  const endpointNets = new Map((project.nets ?? []).flatMap(net => (net.endpoints ?? []).map(endpoint => [endpoint, net.id])));
   const partIds = new Set();
   for (const part of parts) {
     if (!components.has(part.instanceId)) errors.push(`PCB part ${part.reference ?? part.instanceId} has no matching project component.`);
@@ -51,6 +52,13 @@ export function validatePcbFabrication(project) {
     const nativePart = findNativeCataloguePart(component.libraryId);
     if (nativePart && !partIds.has(component.instanceId)) {
       errors.push(`${component.reference} (${nativePart.defaultValue}) has no PCB footprint placement. ${nativePart.mappingDiagnostics?.pcb ?? "Place the source-backed footprint before export."}`);
+    }
+    for (const [a, b] of nativePart?.fixedContactPairs ?? []) {
+      const first = endpointNets.get(`${component.instanceId}:${a}`);
+      const second = endpointNets.get(`${component.instanceId}:${b}`);
+      if (first && second && first !== second) {
+        errors.push(`${component.reference} pins ${a} and ${b} are permanently connected. Assign both to the same net before exporting.`);
+      }
     }
   }
   const padKeys = new Set();
