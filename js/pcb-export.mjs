@@ -73,7 +73,7 @@ export function validatePcbFabrication(project) {
   }
   for (const component of components.values()) {
     const nativePart = findNativeCataloguePart(component.libraryId);
-    if (nativePart && !partIds.has(component.instanceId)) {
+    if (nativePart && (!nativePart.views.pcb || !partIds.has(component.instanceId))) {
       errors.push(`${component.reference} (${nativePart.defaultValue}) has no PCB footprint placement. ${nativePart.mappingDiagnostics?.pcb ?? "Place the source-backed footprint before export."}`);
     }
     for (const [a, b] of nativePart?.fixedContactPairs ?? []) {
@@ -103,7 +103,7 @@ export function validatePcbFabrication(project) {
     const triac = findNativeStTriac(component.libraryId);
     const regulator = findNativeStAdjustableRegulator(component.libraryId);
     const sourcePart = triac ?? regulator;
-    if (isPhysical && sourcePart) {
+    if (isPhysical && sourcePart?.footprint) {
       const part = parts.find(item => item.instanceId === component.instanceId);
       const rotation = part.rotationDeg ?? 0;
       const lands = pcb.pads.filter(pad => pad.instanceId === component.instanceId);

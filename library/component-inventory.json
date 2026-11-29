@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1781,
     "manufacturerRecordsWithFootprintAssets": 1740,
-    "manufacturerRecordsWithSupportedRuntimeModels": 36,
+    "manufacturerRecordsWithSupportedRuntimeModels": 42,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -850690,12 +850690,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -850731,7 +850733,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -850771,12 +850774,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -850812,7 +850817,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -850852,12 +850858,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -850893,7 +850901,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -850933,12 +850942,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -850974,7 +850985,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -851014,12 +851026,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -851055,7 +851069,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -851263,12 +851278,14 @@
       "footprintAsset": null,
       "viewSupport": {
         "breadboard": null,
-        "schematic": null,
-        "pcb": null
+        "schematic": true,
+        "pcb": false
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The exact regulator model and native terminal mappings require qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217/LM317 resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -851304,7 +851321,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "not-recorded",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {

@@ -905,7 +905,9 @@ test("ST regulators run the bounded DS0433 DC divider fixture", async () => {
   const fixtures = [
     ["st.lm217d2t-tr", "2"], ["st.lm317d2t-tr", "2"],
     ["st.lm317s-tr", "2"], ["st.lm317s-tr", "4"],
-    ["st.lm317bs-tr", "2"], ["st.lm317bs-tr", "4"]
+    ["st.lm317bs-tr", "2"], ["st.lm317bs-tr", "4"],
+    ...["st.lm217t", "st.lm217t-dg", "st.lm317t", "st.lm317t-dg", "st.lm317bt", "st.lm317p"]
+      .map(id => [id, "2"])
   ];
   for (const [id, outputPin] of fixtures) {
     let project = createEmptyProject();
@@ -940,6 +942,32 @@ test("ST regulators run the bounded DS0433 DC divider fixture", async () => {
     }
     project.components.find(item => item.instanceId===source.instanceId).value = "6 V";
     assert.equal(runProjectAnalysis(project).errors[0].code,"REGULATOR_FIXTURE_RANGE");
+  }
+});
+
+test("ST through-hole regulators expose a schematic and diagnose missing physical mappings", async () => {
+  const { addComponent, createEmptyProject, findLibraryPart } = await import("../js/core.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { validatePcbFabrication } = await import("../js/pcb-export.mjs");
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/lm317.pdf") && row.package.startsWith("TO-220"));
+  assert.equal(rows.length, 6);
+  for (const row of rows) {
+    const project = addComponent(createEmptyProject(), row.id);
+    const [instance] = project.components;
+    assert.deepEqual(findLibraryPart(row.id).pins, ["1", "2", "3"]);
+    assert.equal(projectComponentsForView(project, "schematic").components[0].instanceId, instance.instanceId);
+    for (const [view, reason] of [["breadboard", /lead fit/], ["pcb", /drill and copper land/]]) {
+      const [issue] = projectComponentsForView(project, view).reconciliationItems;
+      assert.equal(issue.instanceId, instance.instanceId);
+      assert.match(issue.reason, reason);
+    }
+    assert.equal(project.pcbFabrication?.parts?.length ?? 0, 0);
+    project.pcbFabrication = {
+      board: { widthMm: 40, heightMm: 24, copperLayers: ["F.Cu"], minimumClearanceMm: 0.2 },
+      parts: [{ instanceId: instance.instanceId, footprint: row.package, technology: "through-hole" }],
+      pads: [], routes: []
+    };
+    assert.match(validatePcbFabrication(project).errors.join("\n"), /Qualify drill and copper land/);
   }
 });
 
