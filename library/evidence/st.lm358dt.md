@@ -27,10 +27,11 @@ DocID2163 Rev. 15 Table 2 gives a 3–30 V supply range and 0–70 °C operating
 
 A solderless breadboard requires a compatible SO-8 breakout with all eight pins mapped. No alternate has been qualified. The ledger links the candidate symbol and PCB footprint assets and their checksums.
 
+The ledger records the SHA-256 and byte count for the [distributor-hosted copy of ST DocID2163 Rev. 15](https://www.ic-components.it/files/8c/LM358DT.pdf).
+
 ## Verification still required
 
-- Retrieve canonical datasheet bytes and record their SHA-256. The latest attempt timed out.
 - Independently inspect pad numbering, geometry, and metadata before sign-off.
 - ST lists a PSpice model. Retrieval, license review, and simulation qualification remain pending.
 
-The record remains a candidate and is excluded from the verified-part count.
+The record is queued for independent review and is excluded from the verified-part count.

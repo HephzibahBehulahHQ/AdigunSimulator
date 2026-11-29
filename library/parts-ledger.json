@@ -158,11 +158,14 @@
       "category": "Active components",
       "type": "dual operational amplifier",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "title": "Low-power dual operational amplifiers datasheet (DocID2163 Rev. 15)",
         "url": "https://www.st.com/resource/en/datasheet/lm358.pdf",
-        "accessedAt": "2026-11-02"
+        "accessedAt": "2026-11-02",
+        "checksumSourceUrl": "https://www.ic-components.it/files/8c/LM358DT.pdf",
+        "sha256": "40a2550bed90848decd14afdf8413c4dbcf52c94dd4f268581a1bb1cf3e85568",
+        "sha256Bytes": 1098000
       },
       "manufacturerSources": [
         {
@@ -172,6 +175,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm358.pdf",
           "kind": "manufacturer-datasheet"
+        },
+        {
+          "url": "https://www.ic-components.it/files/8c/LM358DT.pdf",
+          "kind": "distributor-hosted-manufacturer-datasheet"
         }
       ],
       "packageEvidence": {
@@ -218,7 +225,7 @@
         "checkedAt": "2026-11-02"
       },
       "evidenceNote": "library/evidence/st.lm358dt.md",
-      "notes": "ST lists LM358DT as active in SO-8. Source-backed pin functions, symbol and footprint assets, and operating conditions are recorded. A datasheet checksum, independent review, and a validated exact-device model remain pending.",
+      "notes": "ST lists LM358DT as active in SO-8. Source-backed pin functions, symbol and footprint assets, and operating conditions are recorded. The distributor-hosted datasheet is checksummed. Independent review and a validated exact-device model remain pending.",
       "typeCode": "E01",
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.lm358dt/symbol.svg",
