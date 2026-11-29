@@ -1,3 +1,4 @@
+import { findNativeHvd308x, hvd308xPinPoint } from "./native-hvd308x.mjs";
 import { eepromPinPoint, findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, samtecHeaderPinPoint } from "./native-samtec-headers.mjs";
 import { findNativeSmbj, smbjPinPoint } from "./native-smbj.mjs";
@@ -61,6 +62,8 @@ const customPinSides = {
 // Visual anchors for the editor's named electrical terminals.
 // Pin order here defines schematic placement only; it does not assert physical package pin numbers.
 export function schematicSymbolSize(libraryId) {
+  const rs485 = findNativeHvd308x(libraryId);
+  if (rs485) return rs485.symbolSize;
   const header = findNativeSamtecHeader(libraryId);
   if (header) return header.symbolSize;
   const smbj = findNativeSmbj(libraryId);
@@ -101,6 +104,11 @@ function basePinPoint(component, pins, pin) {
   const smbj = findNativeSmbj(component.libraryId);
   if (smbj) {
     const point = smbjPinPoint(smbj, pin);
+    return { x: x + point.x, y: y + point.y, side: point.side };
+  }
+  const rs485 = findNativeHvd308x(component.libraryId);
+  if (rs485) {
+    const point = hvd308xPinPoint(rs485, pin);
     return { x: x + point.x, y: y + point.y, side: point.side };
   }
   if (findNativeSamtecHeader(component.libraryId)) {

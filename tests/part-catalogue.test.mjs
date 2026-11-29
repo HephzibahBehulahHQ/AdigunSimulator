@@ -614,3 +614,40 @@ test("SMBJ catalogue parts preserve polarity, source-backed pads and unsupported
     assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "TVS_MODEL_UNAVAILABLE"));
   }
 });
+
+test("TI HVD308x places sourced pads and preserves the NS mapping gap", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { addComponent, connectPins, createEmptyProject, parseProject, serializeProject, validateProject } = await import("../js/core.mjs");
+  const { findNativeHvd308x } = await import("../js/native-hvd308x.mjs");
+  const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
+  const { projectComponentsForView } = await import("../js/view-projection.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => row.evidenceNote === "library/evidence/ti.hvd308x-rs485.md");
+  assert.equal(rows.length, 11);
+  for (const row of rows) {
+    const part = findNativeHvd308x(row.id);
+    const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
+    const [instance] = project.components;
+    const symbol = renderSchematicSymbol(part);
+    assert.deepEqual([...symbol.matchAll(/data-symbol-pin="(\d+)"/g)].map(match => match[1]), Object.keys(row.symbolPinMap));
+    assert.equal(projectComponentsForView(project, "schematic").components[0].instanceId, instance.instanceId);
+    assert.equal(projectComponentsForView(project, "breadboard").reconciliationItems[0].instanceId, instance.instanceId);
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "RS485_MODEL_UNAVAILABLE"));
+    if (row.footprintAsset) {
+      const asset = JSON.parse(await readFile(new URL("../" + row.footprintEvidence.assetPath, import.meta.url)));
+      const { parts, pads } = project.pcbFabrication;
+      assert.equal(parts[0].designStatus, "educational-candidate");
+      assert.deepEqual(pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
+      for (const [index, pad] of pads.entries()) {
+        assert.equal(pad.xMm, 5 + asset.pads[index].xMm);
+        assert.equal(pad.yMm, 5 + asset.pads[index].yMm);
+      }
+      assert.equal(projectComponentsForView(project, "pcb").components[0].instanceId, instance.instanceId);
+    } else {
+      assert.equal(project.pcbFabrication?.parts?.length ?? 0, 0);
+      assert.match(projectComponentsForView(project, "pcb").reconciliationItems[0].reason, /TI NS 14-pin/);
+      const wired = connectPins(project, instance.instanceId + ":11", instance.instanceId + ":2");
+      assert.ok(validateProject(wired).errors.some(error => error.rule === "RS485_NC_CONNECTED"));
+    }
+  }
+});
