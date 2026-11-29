@@ -899,10 +899,15 @@ test("ST D²PAK regulators preserve native terminal and output tab identities", 
   }
 });
 
-test("ST D²PAK regulators run the bounded DS0433 DC divider fixture", async () => {
+test("ST regulators run the bounded DS0433 DC divider fixture", async () => {
   const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
-  for (const id of ["st.lm217d2t-tr", "st.lm317d2t-tr"]) {
+  const fixtures = [
+    ["st.lm217d2t-tr", "2"], ["st.lm317d2t-tr", "2"],
+    ["st.lm317s-tr", "2"], ["st.lm317s-tr", "4"],
+    ["st.lm317bs-tr", "2"], ["st.lm317bs-tr", "4"]
+  ];
+  for (const [id, outputPin] of fixtures) {
     let project = createEmptyProject();
     for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor", "passive.resistor"]) {
       project = addComponent(project, part);
@@ -914,7 +919,7 @@ test("ST D²PAK regulators run the bounded DS0433 DC divider fixture", async () 
     const pin = (component, name) => component.instanceId + ":" + name;
     for (const [a,b] of [
       [pin(source,"+"),pin(regulator,"3")], [pin(source,"-"),pin(ground,"0")],
-      [pin(regulator,"2"),pin(upper,"1")], [pin(upper,"2"),pin(regulator,"1")],
+      [pin(regulator,outputPin),pin(upper,"1")], [pin(upper,"2"),pin(regulator,"1")],
       [pin(regulator,"1"),pin(lower,"1")], [pin(lower,"2"),pin(ground,"0")]
     ]) project = connectPins(project,a,b);
     const analysis = runProjectAnalysis(project);
@@ -924,6 +929,15 @@ test("ST D²PAK regulators run the bounded DS0433 DC divider fixture", async () 
     assert.equal(analysis.result.outputCurrentA,.0125);
     const {nodes,preferredNet} = analysis.scopeDcRecording;
     assert.equal(nodes[preferredNet],analysis.result.outputVoltageV);
+    if (id.includes("s-tr")) {
+      const otherOutputPin = outputPin === "2" ? "4" : "2";
+      const tied = connectPins(project, pin(regulator, outputPin), pin(regulator, otherOutputPin));
+      assert.equal(runProjectAnalysis(tied).result.outputVoltageV, analysis.result.outputVoltageV);
+      const split = connectPins(project, pin(regulator, otherOutputPin), pin(ground, "0"));
+      const blocked = runProjectAnalysis(split);
+      assert.ok(blocked.errors.some(error => error.code === "REGULATOR_OUTPUT_TAB_NET"));
+      assert.equal(blocked.scopeDcRecording, undefined);
+    }
     project.components.find(item => item.instanceId===source.instanceId).value = "6 V";
     assert.equal(runProjectAnalysis(project).errors[0].code,"REGULATOR_FIXTURE_RANGE");
   }
@@ -947,7 +961,7 @@ test("ST SOT-223 regulators map their output lead and tab and reject split nets"
       assert.equal(projectComponentsForView(project, view).components[0].instanceId, instance.instanceId);
     }
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /SOT-223 breakout/);
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_MODEL_UNAVAILABLE"));
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "REGULATOR_FIXTURE_WIRING"));
     const first = connectPins(project, instance.instanceId + ":2", instance.instanceId + ":1");
     const split = connectPins(first, instance.instanceId + ":4", instance.instanceId + ":3");
     assert.ok(validateProject(split).errors.some(error => error.rule === "REGULATOR_OUTPUT_TAB_NET"));
