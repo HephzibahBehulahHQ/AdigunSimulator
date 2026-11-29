@@ -10,7 +10,7 @@ Continue in source-backed batches. Attach exact pin and package evidence, retain
 
 ## Sourcing coverage after the STMicroelectronics 16 A triac batch
 
-The ledger contains 12,194 manufacturer records. It has 12,192 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,781 with symbol assets, 1,740 with footprint assets, and 42 with supported runtime models across the ideal single-byte EEPROM, settled B3F DC, nominal Kingbright segment, and nominal ST adjustable-regulator fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
+The ledger contains 12,200 manufacturer records. It has 12,198 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,781 with symbol assets, 1,740 with footprint assets, and 42 with supported runtime models across the ideal single-byte EEPROM, settled B3F DC, nominal Kingbright segment, and nominal ST adjustable-regulator fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
 
 | Directive family | Target | Ledger records |
 | --- | ---: | ---: |
@@ -23,7 +23,7 @@ The ledger contains 12,194 manufacturer records. It has 12,192 candidates, two i
 | Field-effect transistors | 800 | 4 |
 | Other power switching devices | 300 | 24 |
 | Analog and timing ICs | 800 | 3 |
-| Power-management ICs | 700 | 11 |
+| Power-management ICs | 700 | 17 |
 | Digital logic ICs | 800 | 9 |
 | Memory | 400 | 4 |
 | Microcontrollers and programmable devices | 500 | 2 |
@@ -34,7 +34,7 @@ The ledger contains 12,194 manufacturer records. It has 12,192 candidates, two i
 | Connectors and interconnects | 500 | 8 |
 | Switches and electromechanical devices | 400 | 20 |
 | Protection and related devices | 350 | 102 |
-| Total | 11,400 | 12,194 |
+| Total | 11,400 | 12,200 |
 
 The D²PAK PCB regression places two ST triacs through Studio's native project API and joins their A2 tabs. It checks the preview net, the front copper Gerber apertures, and DRC rejection of missing copper and a route across the gate land. This fixture covers one routed net. Hardware qualification, simulation, and breakout mapping remain pending.
 
@@ -44,4 +44,4 @@ The [SamacSys T1635-600G-TR listing](https://componentsearchengine.com/part-view
 
 The 24 ST triac records include qualification limits from DS2114 Tables 2–4 for on-state voltage, gate triggering by quadrant, and holding current. These are maximum ratings under the recorded test conditions. The [T1635 product page](https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html) links to ST's [version 7.0 PSpice ZIP](https://www.st.com/resource/en/spice_model/standard_snubberless_triacs_pspice.zip). Direct download attempts against ST's primary and regional hosts timed out. Archive contents and redistribution terms remain unverified. Before enabling runtime support, verify the license, exact subcircuit and terminal order, and results against the applicable checkpoints.
 
-The family targets cover 4,089 current records when each family is capped at its target. The other families need 7,311 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
+The family targets cover 4,095 current records when each family is capped at its target. The other families need 7,305 additional records to meet their individual targets. Continue sourcing underrepresented families and validating native mappings. Prioritize official selection tables that identify exact order codes and include land patterns and electrical limits.
