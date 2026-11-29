@@ -358734,6 +358734,2250 @@
         "sourceUrl": "https://www.st.com/en/power-management/lm317l.html",
         "checkedAt": "2026-11-29"
       }
+    },
+    {
+      "id": "st.l7805cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805cdt-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805CDT-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "DPAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805cp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805CP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805abp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ABP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805acd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ACD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7805acp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7805ACP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7806acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7806ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7808acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7808ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809cp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809CP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7809acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7809ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812cp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812CP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7812acd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7812ACD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815cp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815CP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815abd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ABD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7815acd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7815ACD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7818cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7818CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 18,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7818cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7818CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 18,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824cv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824CV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824cd2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824CD2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824cp",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824CP",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824abv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824ABV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824abv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824ABV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824acv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824ACV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7824acv-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7824ACV-DG",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (dual gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
+    },
+    {
+      "id": "st.l7885cv",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "L7885CV",
+      "category": "Power-management ICs",
+      "type": "Positive fixed linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+        "title": "STMicroelectronics DS0422, L78 positive voltage regulator ICs",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8.5,
+          "unit": "V"
+        }
+      ],
+      "evidenceNote": "DS0422 Rev 38 Table 27 lists this exact order code, package and nominal output voltage.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Native pin and package mappings and the fixed-regulator model require qualification."
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
