@@ -344112,7 +344112,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ5.0A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ5.0A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ5.0A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 5 V."
+        },
+        "pcm": {
+          "name": "SMBJ5.0A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj5.0ca",
@@ -344214,7 +344239,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ5.0CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ5.0CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ5.0CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 5 V."
+        },
+        "pcm": {
+          "name": "SMBJ5.0CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj6.0a",
@@ -344296,7 +344346,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ6.0A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 6 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ6.0A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 6 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ6.0A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 6 V."
+        },
+        "pcm": {
+          "name": "SMBJ6.0A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 6 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj6.0ca",
@@ -344378,7 +344453,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ6.0CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 6 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ6.0CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 6 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ6.0CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 6 V."
+        },
+        "pcm": {
+          "name": "SMBJ6.0CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 6 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj6.5a",
@@ -344460,7 +344560,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ6.5A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 6.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ6.5A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 6.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ6.5A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 6.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ6.5A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 6.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj6.5ca",
@@ -344542,7 +344667,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ6.5CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 6.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ6.5CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 6.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ6.5CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 6.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ6.5CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 6.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj7.0a",
@@ -344624,7 +344774,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ7.0A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 7 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ7.0A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 7 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ7.0A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 7 V."
+        },
+        "pcm": {
+          "name": "SMBJ7.0A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 7 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj7.0ca",
@@ -344706,7 +344881,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ7.0CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 7 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ7.0CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 7 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ7.0CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 7 V."
+        },
+        "pcm": {
+          "name": "SMBJ7.0CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 7 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj7.5a",
@@ -344788,7 +344988,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ7.5A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 7.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ7.5A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 7.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ7.5A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 7.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ7.5A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 7.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj7.5ca",
@@ -344870,7 +345095,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ7.5CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 7.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ7.5CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 7.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ7.5CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 7.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ7.5CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 7.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj8.0a",
@@ -344952,7 +345202,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ8.0A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 8 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ8.0A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 8 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ8.0A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 8 V."
+        },
+        "pcm": {
+          "name": "SMBJ8.0A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 8 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj8.0ca",
@@ -345034,7 +345309,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ8.0CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 8 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ8.0CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 8 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ8.0CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 8 V."
+        },
+        "pcm": {
+          "name": "SMBJ8.0CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 8 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj8.5a",
@@ -345116,7 +345416,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ8.5A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 8.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ8.5A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 8.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ8.5A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 8.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ8.5A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 8.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj8.5ca",
@@ -345198,7 +345523,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ8.5CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 8.5 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ8.5CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 8.5 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ8.5CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 8.5 V."
+        },
+        "pcm": {
+          "name": "SMBJ8.5CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 8.5 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj9.0a",
@@ -345280,7 +345630,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ9.0A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 9 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ9.0A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 9 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ9.0A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 9 V."
+        },
+        "pcm": {
+          "name": "SMBJ9.0A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 9 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj9.0ca",
@@ -345362,7 +345737,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ9.0CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 9 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ9.0CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 9 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ9.0CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 9 V."
+        },
+        "pcm": {
+          "name": "SMBJ9.0CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 9 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj10a",
@@ -345444,7 +345844,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ10A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 10 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ10A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 10 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ10A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 10 V."
+        },
+        "pcm": {
+          "name": "SMBJ10A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 10 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj10ca",
@@ -345526,7 +345951,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ10CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 10 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ10CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 10 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ10CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 10 V."
+        },
+        "pcm": {
+          "name": "SMBJ10CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 10 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj11a",
@@ -345608,7 +346058,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ11A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 11 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ11A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 11 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ11A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 11 V."
+        },
+        "pcm": {
+          "name": "SMBJ11A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 11 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj11ca",
@@ -345690,7 +346165,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ11CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 11 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ11CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 11 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ11CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 11 V."
+        },
+        "pcm": {
+          "name": "SMBJ11CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 11 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj12a",
@@ -345772,7 +346272,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ12A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 12 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ12A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 12 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ12A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 12 V."
+        },
+        "pcm": {
+          "name": "SMBJ12A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 12 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj12ca",
@@ -345854,7 +346379,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ12CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 12 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ12CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 12 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ12CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 12 V."
+        },
+        "pcm": {
+          "name": "SMBJ12CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 12 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj13a",
@@ -345936,7 +346486,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ13A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 13 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ13A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 13 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ13A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 13 V."
+        },
+        "pcm": {
+          "name": "SMBJ13A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 13 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj13ca",
@@ -346018,7 +346593,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ13CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 13 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ13CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 13 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ13CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 13 V."
+        },
+        "pcm": {
+          "name": "SMBJ13CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 13 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj14a",
@@ -346100,7 +346700,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ14A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 14 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ14A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 14 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ14A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 14 V."
+        },
+        "pcm": {
+          "name": "SMBJ14A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 14 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj14ca",
@@ -346182,7 +346807,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ14CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 14 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ14CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 14 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ14CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 14 V."
+        },
+        "pcm": {
+          "name": "SMBJ14CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 14 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj15a",
@@ -346264,7 +346914,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ15A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 15 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ15A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 15 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ15A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 15 V."
+        },
+        "pcm": {
+          "name": "SMBJ15A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 15 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj15ca",
@@ -346346,7 +347021,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ15CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 15 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ15CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 15 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ15CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 15 V."
+        },
+        "pcm": {
+          "name": "SMBJ15CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 15 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj16a",
@@ -346428,7 +347128,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ16A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 16 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ16A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 16 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ16A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 16 V."
+        },
+        "pcm": {
+          "name": "SMBJ16A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 16 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj16ca",
@@ -346510,7 +347235,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ16CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 16 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ16CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 16 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ16CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 16 V."
+        },
+        "pcm": {
+          "name": "SMBJ16CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 16 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj17a",
@@ -346592,7 +347342,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ17A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 17 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ17A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 17 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ17A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 17 V."
+        },
+        "pcm": {
+          "name": "SMBJ17A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 17 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj17ca",
@@ -346674,7 +347449,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ17CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 17 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ17CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 17 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ17CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 17 V."
+        },
+        "pcm": {
+          "name": "SMBJ17CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 17 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj18a",
@@ -346756,7 +347556,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ18A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 18 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ18A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 18 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ18A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 18 V."
+        },
+        "pcm": {
+          "name": "SMBJ18A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 18 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj18ca",
@@ -346838,7 +347663,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ18CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 18 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ18CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 18 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ18CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 18 V."
+        },
+        "pcm": {
+          "name": "SMBJ18CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 18 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj20a",
@@ -346920,7 +347770,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ20A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 20 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ20A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 20 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ20A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 20 V."
+        },
+        "pcm": {
+          "name": "SMBJ20A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 20 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj20ca",
@@ -347002,7 +347877,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ20CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 20 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ20CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 20 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ20CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 20 V."
+        },
+        "pcm": {
+          "name": "SMBJ20CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 20 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj22a",
@@ -347084,7 +347984,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ22A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 22 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ22A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 22 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ22A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 22 V."
+        },
+        "pcm": {
+          "name": "SMBJ22A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 22 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj22ca",
@@ -347166,7 +348091,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ22CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 22 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ22CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 22 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ22CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 22 V."
+        },
+        "pcm": {
+          "name": "SMBJ22CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 22 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj24a",
@@ -347248,7 +348198,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ24A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 24 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ24A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 24 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ24A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 24 V."
+        },
+        "pcm": {
+          "name": "SMBJ24A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 24 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj24ca",
@@ -347330,7 +348305,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ24CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 24 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ24CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 24 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ24CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 24 V."
+        },
+        "pcm": {
+          "name": "SMBJ24CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 24 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj26a",
@@ -347412,7 +348412,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ26A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 26 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ26A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 26 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ26A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 26 V."
+        },
+        "pcm": {
+          "name": "SMBJ26A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 26 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj26ca",
@@ -347494,7 +348519,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ26CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 26 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ26CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 26 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ26CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 26 V."
+        },
+        "pcm": {
+          "name": "SMBJ26CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 26 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj28a",
@@ -347576,7 +348626,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ28A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 28 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ28A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 28 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ28A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 28 V."
+        },
+        "pcm": {
+          "name": "SMBJ28A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 28 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj28ca",
@@ -347658,7 +348733,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ28CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 28 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ28CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 28 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ28CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 28 V."
+        },
+        "pcm": {
+          "name": "SMBJ28CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 28 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj30a",
@@ -347740,7 +348840,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ30A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 30 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ30A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 30 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ30A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 30 V."
+        },
+        "pcm": {
+          "name": "SMBJ30A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 30 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj30ca",
@@ -347822,7 +348947,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ30CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 30 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ30CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 30 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ30CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 30 V."
+        },
+        "pcm": {
+          "name": "SMBJ30CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 30 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj33a",
@@ -347904,7 +349054,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ33A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 33 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ33A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 33 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ33A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 33 V."
+        },
+        "pcm": {
+          "name": "SMBJ33A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 33 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj33ca",
@@ -347986,7 +349161,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ33CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 33 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ33CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 33 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ33CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 33 V."
+        },
+        "pcm": {
+          "name": "SMBJ33CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 33 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj36a",
@@ -348068,7 +349268,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ36A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 36 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ36A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 36 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ36A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 36 V."
+        },
+        "pcm": {
+          "name": "SMBJ36A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 36 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj36ca",
@@ -348150,7 +349375,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ36CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 36 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ36CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 36 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ36CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 36 V."
+        },
+        "pcm": {
+          "name": "SMBJ36CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 36 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj40a",
@@ -348232,7 +349482,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ40A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 40 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ40A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 40 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ40A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 40 V."
+        },
+        "pcm": {
+          "name": "SMBJ40A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 40 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj40ca",
@@ -348314,7 +349589,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ40CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 40 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ40CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 40 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ40CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 40 V."
+        },
+        "pcm": {
+          "name": "SMBJ40CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 40 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj43a",
@@ -348396,7 +349696,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ43A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 43 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ43A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 43 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ43A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 43 V."
+        },
+        "pcm": {
+          "name": "SMBJ43A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 43 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj43ca",
@@ -348478,7 +349803,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ43CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 43 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ43CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 43 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ43CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 43 V."
+        },
+        "pcm": {
+          "name": "SMBJ43CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 43 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj45a",
@@ -348560,7 +349910,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ45A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 45 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ45A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 45 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ45A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 45 V."
+        },
+        "pcm": {
+          "name": "SMBJ45A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 45 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj45ca",
@@ -348642,7 +350017,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ45CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 45 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ45CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 45 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ45CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 45 V."
+        },
+        "pcm": {
+          "name": "SMBJ45CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 45 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj48a",
@@ -348724,7 +350124,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ48A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 48 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ48A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 48 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ48A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 48 V."
+        },
+        "pcm": {
+          "name": "SMBJ48A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 48 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj48ca",
@@ -348806,7 +350231,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ48CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 48 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ48CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 48 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ48CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 48 V."
+        },
+        "pcm": {
+          "name": "SMBJ48CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 48 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj51a",
@@ -348888,7 +350338,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ51A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 51 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ51A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 51 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ51A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 51 V."
+        },
+        "pcm": {
+          "name": "SMBJ51A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 51 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj51ca",
@@ -348970,7 +350445,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ51CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 51 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ51CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 51 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ51CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 51 V."
+        },
+        "pcm": {
+          "name": "SMBJ51CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 51 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj54a",
@@ -349052,7 +350552,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ54A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 54 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ54A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 54 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ54A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 54 V."
+        },
+        "pcm": {
+          "name": "SMBJ54A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 54 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj54ca",
@@ -349134,7 +350659,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ54CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 54 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ54CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 54 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ54CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 54 V."
+        },
+        "pcm": {
+          "name": "SMBJ54CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 54 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj58a",
@@ -349216,7 +350766,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ58A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 58 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ58A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 58 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ58A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 58 V."
+        },
+        "pcm": {
+          "name": "SMBJ58A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 58 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj58ca",
@@ -349298,7 +350873,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ58CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 58 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ58CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 58 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ58CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 58 V."
+        },
+        "pcm": {
+          "name": "SMBJ58CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 58 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj60a",
@@ -349380,7 +350980,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ60A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 60 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ60A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 60 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ60A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 60 V."
+        },
+        "pcm": {
+          "name": "SMBJ60A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 60 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj60ca",
@@ -349462,7 +351087,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ60CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 60 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ60CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 60 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ60CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 60 V."
+        },
+        "pcm": {
+          "name": "SMBJ60CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 60 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj64a",
@@ -349544,7 +351194,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ64A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 64 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ64A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 64 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ64A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 64 V."
+        },
+        "pcm": {
+          "name": "SMBJ64A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 64 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj64ca",
@@ -349626,7 +351301,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ64CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 64 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ64CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 64 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ64CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 64 V."
+        },
+        "pcm": {
+          "name": "SMBJ64CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 64 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj70a",
@@ -349708,7 +351408,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ70A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 70 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ70A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 70 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ70A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 70 V."
+        },
+        "pcm": {
+          "name": "SMBJ70A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 70 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj70ca",
@@ -349790,7 +351515,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ70CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 70 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ70CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 70 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ70CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 70 V."
+        },
+        "pcm": {
+          "name": "SMBJ70CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 70 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj75a",
@@ -349872,7 +351622,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ75A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 75 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ75A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 75 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ75A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 75 V."
+        },
+        "pcm": {
+          "name": "SMBJ75A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 75 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj75ca",
@@ -349954,7 +351729,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ75CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 75 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ75CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 75 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ75CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 75 V."
+        },
+        "pcm": {
+          "name": "SMBJ75CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 75 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj78a",
@@ -350036,7 +351836,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ78A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 78 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ78A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 78 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ78A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 78 V."
+        },
+        "pcm": {
+          "name": "SMBJ78A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 78 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj78ca",
@@ -350118,7 +351943,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ78CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 78 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ78CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 78 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ78CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 78 V."
+        },
+        "pcm": {
+          "name": "SMBJ78CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 78 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj85a",
@@ -350200,7 +352050,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ85A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 85 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ85A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 85 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ85A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 85 V."
+        },
+        "pcm": {
+          "name": "SMBJ85A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 85 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj85ca",
@@ -350282,7 +352157,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ85CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 85 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ85CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 85 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ85CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 85 V."
+        },
+        "pcm": {
+          "name": "SMBJ85CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 85 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj90a",
@@ -350364,7 +352264,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ90A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 90 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ90A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 90 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ90A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 90 V."
+        },
+        "pcm": {
+          "name": "SMBJ90A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 90 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj90ca",
@@ -350446,7 +352371,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ90CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 90 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ90CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 90 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ90CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 90 V."
+        },
+        "pcm": {
+          "name": "SMBJ90CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 90 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj100a",
@@ -350528,7 +352478,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ100A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 100 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ100A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 100 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ100A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 100 V."
+        },
+        "pcm": {
+          "name": "SMBJ100A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 100 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj100ca",
@@ -350610,7 +352585,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ100CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 100 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ100CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 100 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ100CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 100 V."
+        },
+        "pcm": {
+          "name": "SMBJ100CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 100 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj110a",
@@ -350692,7 +352692,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ110A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 110 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ110A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 110 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ110A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 110 V."
+        },
+        "pcm": {
+          "name": "SMBJ110A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 110 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj110ca",
@@ -350774,7 +352799,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ110CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 110 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ110CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 110 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ110CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 110 V."
+        },
+        "pcm": {
+          "name": "SMBJ110CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 110 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj120a",
@@ -350856,7 +352906,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ120A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 120 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ120A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 120 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ120A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 120 V."
+        },
+        "pcm": {
+          "name": "SMBJ120A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 120 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj120ca",
@@ -350938,7 +353013,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ120CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 120 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ120CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 120 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ120CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 120 V."
+        },
+        "pcm": {
+          "name": "SMBJ120CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 120 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj130a",
@@ -351020,7 +353120,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ130A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 130 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ130A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 130 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ130A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 130 V."
+        },
+        "pcm": {
+          "name": "SMBJ130A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 130 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj130ca",
@@ -351102,7 +353227,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ130CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 130 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ130CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 130 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ130CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 130 V."
+        },
+        "pcm": {
+          "name": "SMBJ130CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 130 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj150a",
@@ -351184,7 +353334,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ150A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 150 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ150A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 150 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ150A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 150 V."
+        },
+        "pcm": {
+          "name": "SMBJ150A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 150 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj150ca",
@@ -351266,7 +353441,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ150CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 150 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ150CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 150 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ150CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 150 V."
+        },
+        "pcm": {
+          "name": "SMBJ150CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 150 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj160a",
@@ -351348,7 +353548,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ160A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 160 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ160A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 160 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ160A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 160 V."
+        },
+        "pcm": {
+          "name": "SMBJ160A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 160 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj160ca",
@@ -351430,7 +353655,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ160CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 160 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ160CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 160 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ160CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 160 V."
+        },
+        "pcm": {
+          "name": "SMBJ160CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 160 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj170a",
@@ -351512,7 +353762,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ170A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 170 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ170A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 170 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ170A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 170 V."
+        },
+        "pcm": {
+          "name": "SMBJ170A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 170 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj170ca",
@@ -351594,7 +353869,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ170CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 170 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ170CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 170 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ170CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 170 V."
+        },
+        "pcm": {
+          "name": "SMBJ170CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 170 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj180a",
@@ -351676,7 +353976,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ180A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 180 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ180A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 180 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ180A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 180 V."
+        },
+        "pcm": {
+          "name": "SMBJ180A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 180 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj180ca",
@@ -351758,7 +354083,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ180CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 180 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ180CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 180 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ180CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 180 V."
+        },
+        "pcm": {
+          "name": "SMBJ180CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 180 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj188a",
@@ -351840,7 +354190,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ188A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 188 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ188A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 188 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ188A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 188 V."
+        },
+        "pcm": {
+          "name": "SMBJ188A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 188 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj188ca",
@@ -351922,7 +354297,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ188CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 188 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ188CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 188 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ188CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 188 V."
+        },
+        "pcm": {
+          "name": "SMBJ188CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 188 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj200a",
@@ -352004,7 +354404,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ200A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 200 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ200A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 200 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ200A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 200 V."
+        },
+        "pcm": {
+          "name": "SMBJ200A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 200 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj200ca",
@@ -352086,7 +354511,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ200CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 200 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ200CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 200 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ200CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 200 V."
+        },
+        "pcm": {
+          "name": "SMBJ200CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 200 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj220a",
@@ -352168,7 +354618,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ220A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 220 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ220A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 220 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ220A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 220 V."
+        },
+        "pcm": {
+          "name": "SMBJ220A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 220 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj220ca",
@@ -352250,7 +354725,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ220CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 220 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ220CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 220 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ220CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 220 V."
+        },
+        "pcm": {
+          "name": "SMBJ220CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 220 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj250a",
@@ -352332,7 +354832,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ250A TVS diode",
+          "description": "Unidirectional surface-mount transient suppressor with 250 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ250A TVS-Diode",
+          "description": "Unidirektionale SMD-Schutzdiode mit 250 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ250A dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà kan, pẹ̀lú foliteji iṣẹ́ 250 V."
+        },
+        "pcm": {
+          "name": "SMBJ250A TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for one direction, with 250 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "littelfuse.smbj250ca",
@@ -352414,7 +354939,32 @@
       "warnings": [
         "Use the exact order code ratings and the specified surge waveform and thermal derating. Stand-off voltage and clamping voltage describe different conditions."
       ],
-      "alternates": []
+      "alternates": [],
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Use a DO-214AA breakout with verified pad-to-header mapping and confirm breadboard fit.",
+        "operatingLimits": [
+          "Use the rated stand-off voltage for normal operation. Keep surge testing off solderless breadboards."
+        ]
+      },
+      "translations": {
+        "en": {
+          "name": "SMBJ250CA TVS diode",
+          "description": "Bidirectional surface-mount transient suppressor with 250 V stand-off voltage."
+        },
+        "de": {
+          "name": "SMBJ250CA TVS-Diode",
+          "description": "Bidirektionale SMD-Schutzdiode mit 250 V maximaler Dauerspannung."
+        },
+        "yo": {
+          "name": "SMBJ250CA dáyóòdù TVS",
+          "description": "Dáyóòdù SMD tó dín ìgòkè foliteji kù ní ọ̀nà méjèèjì, pẹ̀lú foliteji iṣẹ́ 250 V."
+        },
+        "pcm": {
+          "name": "SMBJ250CA TVS diode",
+          "description": "Surface-mount diode wey dey limit voltage spikes for both directions, with 250 V stand-off voltage."
+        }
+      }
     },
     {
       "id": "ti.sn65hvd3082edgkr",
