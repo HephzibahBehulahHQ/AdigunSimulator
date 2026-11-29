@@ -842,9 +842,13 @@ test("ST D²PAK triacs preserve the same instance and tab mapping across Studio 
   const { projectComponentsForView } = await import("../js/view-projection.mjs");
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { schematicPinPoint } = await import("../js/schematic-pin-layout.mjs");
+  const { schematicObstacle, schematicObstaclesOverlap } = await import("../js/schematic-routing.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const rows = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/btb16.pdf") && row.package === "D²PAK");
   assert.equal(rows.length, 6);
+  const pair = addComponent(addComponent(createEmptyProject(), rows[0].id), rows[1].id);
+  const [first, second] = pair.components.map(schematicObstacle);
+  assert.equal(schematicObstaclesOverlap(first, second, 16), false);
   for (const row of rows) {
     const part = findNativeStTriac(row.id);
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));

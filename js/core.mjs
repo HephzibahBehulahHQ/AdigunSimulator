@@ -1,4 +1,5 @@
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
+import { schematicObstacle, schematicObstaclesOverlap } from "./schematic-routing.mjs";
 import { findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { placeNativeCatalogueFootprint, syncNativeCataloguePadNets } from "./bcp-pcb-placement.mjs";
 import { findBcpPart } from "./bcp-native-parts.mjs";
@@ -465,7 +466,7 @@ export function nextReference(project, libraryId) {
 export function addComponent(project, libraryId) {
   const part = findLibraryPart(libraryId);
   if (!part) throw new Error(`Unknown library component: ${libraryId}`);
-  const positions = Object.fromEntries(DESIGN_VIEWS.map((view) => [view, nextFreePosition(project, view)]));
+  const positions = Object.fromEntries(DESIGN_VIEWS.map((view) => [view, nextFreePosition(project, view, part)]));
   const item = {
     instanceId: cryptoSafeId(),
     libraryId,
@@ -478,10 +479,20 @@ export function addComponent(project, libraryId) {
   return findBcpPart(libraryId) ? placeBcpBreadboardAdapter(withBoard, item) : placeEepromOnBreadboard(withBoard, item);
 }
 
-function nextFreePosition(project, view) {
+function nextFreePosition(project, view, part) {
   const existing = (project.components ?? []).map((item) => item.position?.[view]).filter((position) => Array.isArray(position) && position.length === 2);
   const candidates = [];
   for (let y = 60; y <= 228; y += 48) for (let x = 48; x <= 600; x += 72) candidates.push([x, y]);
+  if (view === "schematic" && part.views?.schematic) {
+    const occupied = project.components.filter(item => findLibraryPart(item.libraryId)?.views?.schematic
+      && item.position?.schematic?.length === 2).map(schematicObstacle);
+    const position = candidates.find(point => {
+      const box = schematicObstacle({ libraryId: part.id, position: { schematic: point } });
+      return box.right + 8 <= 680 && box.bottom + 8 <= 300
+        && occupied.every(other => !schematicObstaclesOverlap(box, other, 16));
+    });
+    if (position) return position;
+  }
   return candidates.find(([x, y]) => existing.every(([otherX, otherY]) => Math.hypot(x - otherX, y - otherY) >= CANVAS_LIMITS.overlapDistance)) ?? [48, 228];
 }
 
