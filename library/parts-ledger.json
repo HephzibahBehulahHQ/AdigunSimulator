@@ -354482,6 +354482,206 @@
           "unit": "ms"
         }
       ]
+    },
+    {
+      "id": "kingbright.sa56-11ewa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SA56-11EWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-anode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sa56-11srwa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SA56-11SRWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-anode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sa56-11ywa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SA56-11YWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-anode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sa56-11gwa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SA56-11GWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-anode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sc56-11ewa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SC56-11EWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-cathode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sc56-11srwa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SC56-11SRWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-cathode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sc56-11ywa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SC56-11YWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-cathode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+    },
+    {
+      "id": "kingbright.sc56-11gwa",
+      "manufacturer": "Kingbright",
+      "manufacturerPartNumber": "SC56-11GWA",
+      "category": "Displays and user-output devices",
+      "type": "Common-cathode single-digit seven-segment LED display",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
+          "kind": "manufacturer-order-code-selection-table"
+        }
+      ],
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "Exact segment electrical behavior has not been qualified."
+      },
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
     }
   ],
   "lastUpdated": "2026-11-13"
