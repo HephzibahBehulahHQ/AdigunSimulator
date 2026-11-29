@@ -354492,21 +354492,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
+        "title": "Kingbright SA56-11EWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
+        "drawing": "Kingbright SA56-11EWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common anode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common anode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sa56-11ewa/footprint.json",
+        "drawing": "Kingbright SA56-11EWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ewa/footprint.json",
+        "sha256": "da7446b37a59d6d1b5946bd77d2ee430b7e7454e68cf2f1b1cba71309f167be5",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sa56-11srwa",
@@ -354517,21 +354577,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
+        "title": "Kingbright SA56-11SRWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
+        "drawing": "Kingbright SA56-11SRWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common anode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common anode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sa56-11srwa/footprint.json",
+        "drawing": "Kingbright SA56-11SRWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11srwa/footprint.json",
+        "sha256": "254612cca0db3af41039edcc83fb74a6bc0ff40612d73a3819cde09bc0cf7be7",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sa56-11ywa",
@@ -354542,21 +354662,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
+        "title": "Kingbright SA56-11YWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
+        "drawing": "Kingbright SA56-11YWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common anode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common anode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sa56-11ywa/footprint.json",
+        "drawing": "Kingbright SA56-11YWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ywa/footprint.json",
+        "sha256": "f847585ce11f9f214bd5e8c9b59298ee21751b42a266fab44f82e24ba03fd82c",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sa56-11gwa",
@@ -354567,21 +354747,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
+        "title": "Kingbright SA56-11GWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
+        "drawing": "Kingbright SA56-11GWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common anode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common anode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sa56-11gwa/footprint.json",
+        "drawing": "Kingbright SA56-11GWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11gwa/footprint.json",
+        "sha256": "5043b986ff6f2ea586ab2077c944951a5144c243a48bc1119fedb55da2c6ceac",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sc56-11ewa",
@@ -354592,21 +354832,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
+        "title": "Kingbright SC56-11EWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
+        "drawing": "Kingbright SC56-11EWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common cathode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common cathode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sc56-11ewa/footprint.json",
+        "drawing": "Kingbright SC56-11EWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ewa/footprint.json",
+        "sha256": "2c7e863c9473da21f2367a46436b748a558fe86256d181c1e0fe04752692356a",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sc56-11srwa",
@@ -354617,21 +354917,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
+        "title": "Kingbright SC56-11SRWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
+        "drawing": "Kingbright SC56-11SRWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common cathode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common cathode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sc56-11srwa/footprint.json",
+        "drawing": "Kingbright SC56-11SRWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11srwa/footprint.json",
+        "sha256": "1a360bfef82e9b283bbb1de8f0e65ec101ff62403491512952612fc3cb7f2d69",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sc56-11ywa",
@@ -354642,21 +355002,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
+        "title": "Kingbright SC56-11YWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
+        "drawing": "Kingbright SC56-11YWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common cathode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common cathode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sc56-11ywa/footprint.json",
+        "drawing": "Kingbright SC56-11YWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ywa/footprint.json",
+        "sha256": "2cc595693c0bad34363e913b53808666cc925e8c9746fbbef83de5019089dd59",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     },
     {
       "id": "kingbright.sc56-11gwa",
@@ -354667,21 +355087,81 @@
       "lifecycle": "not-verified",
       "verificationStatus": "candidate",
       "datasheet": {
-        "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
-        "title": "Kingbright through-hole display catalogue, single-digit seven-segment selection table",
+        "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
+        "title": "Kingbright SC56-11GWA datasheet",
         "accessedAt": "2026-11-29"
       },
       "manufacturerSources": [
         {
           "url": "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf",
           "kind": "manufacturer-order-code-selection-table"
+        },
+        {
+          "url": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
+          "kind": "exact-manufacturer-circuit-and-package-drawing"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
         "reason": "Exact segment electrical behavior has not been qualified."
       },
-      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md"
+      "evidenceNote": "library/evidence/kingbright.sa-sc56-11.md",
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+      "packageEvidence": {
+        "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+        "pinCount": 10,
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
+        "drawing": "Kingbright SC56-11GWA page 1, circuit and recommended PCB layout."
+      },
+      "symbolPinMap": {
+        "1": "E",
+        "2": "D",
+        "3": "Common cathode",
+        "4": "C",
+        "5": "DP",
+        "6": "B",
+        "7": "A",
+        "8": "Common cathode",
+        "9": "F",
+        "10": "G"
+      },
+      "pinElectricalTypes": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive",
+        "9": "passive",
+        "10": "passive"
+      },
+      "footprintPadMap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      },
+      "footprintEvidence": {
+        "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
+        "assetPath": "library/assets/footprints/kingbright.sc56-11gwa/footprint.json",
+        "drawing": "Kingbright SC56-11GWA page 1, circuit and recommended PCB layout.",
+        "designNote": "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+      },
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11gwa/footprint.json",
+        "sha256": "68e96177cb10601e3e651e364397d212e39ad0b0ff849783af9ca14f834a10b3",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      }
     }
   ],
   "lastUpdated": "2026-11-13"

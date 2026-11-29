@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-through-hole-footprint",
+  "partId": "kingbright.sc56-11srwa",
+  "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
+    "drawing": "Kingbright SC56-11SRWA page 1, circuit and recommended PCB layout."
+  },
+  "padPattern": {
+    "shape": "circle",
+    "diameterMm": 1.8,
+    "drillMm": 1,
+    "drillSourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf"
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -5.08,
+      "yMm": 7.62
+    },
+    {
+      "number": "2",
+      "xMm": -2.54,
+      "yMm": 7.62
+    },
+    {
+      "number": "3",
+      "xMm": 0,
+      "yMm": 7.62
+    },
+    {
+      "number": "4",
+      "xMm": 2.54,
+      "yMm": 7.62
+    },
+    {
+      "number": "5",
+      "xMm": 5.08,
+      "yMm": 7.62
+    },
+    {
+      "number": "6",
+      "xMm": 5.08,
+      "yMm": -7.62
+    },
+    {
+      "number": "7",
+      "xMm": 2.54,
+      "yMm": -7.62
+    },
+    {
+      "number": "8",
+      "xMm": 0,
+      "yMm": -7.62
+    },
+    {
+      "number": "9",
+      "xMm": -2.54,
+      "yMm": -7.62
+    },
+    {
+      "number": "10",
+      "xMm": -5.08,
+      "yMm": -7.62
+    }
+  ],
+  "limitations": [
+    "Kingbright supplies the 2.54 mm pitch, 15.24 mm row distance and 1.0 mm nominal hole diameter. The 1.8 mm copper lands are educational and require fabrication review."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

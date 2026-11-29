@@ -8,7 +8,7 @@
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1739,
-    "manufacturerRecordsWithFootprintAssets": 1722,
+    "manufacturerRecordsWithFootprintAssets": 1730,
     "manufacturerRecordsWithSupportedRuntimeModels": 24,
     "byKind": {
       "generic-or-virtual-definition": 289,
@@ -847746,12 +847746,79 @@
       "id": "kingbright.sa56-11ewa",
       "manufacturer": "Kingbright",
       "partNumber": "SA56-11EWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-anode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ewa/footprint.json",
+        "sha256": "da7446b37a59d6d1b5946bd77d2ee430b7e7454e68cf2f1b1cba71309f167be5",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -847762,6 +847829,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11EWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -847770,18 +847838,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847789,21 +847851,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -847812,12 +847868,79 @@
       "id": "kingbright.sa56-11srwa",
       "manufacturer": "Kingbright",
       "partNumber": "SA56-11SRWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-anode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11srwa/footprint.json",
+        "sha256": "254612cca0db3af41039edcc83fb74a6bc0ff40612d73a3819cde09bc0cf7be7",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -847828,6 +847951,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -847836,18 +847960,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847855,21 +847973,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -847878,12 +847990,79 @@
       "id": "kingbright.sa56-11ywa",
       "manufacturer": "Kingbright",
       "partNumber": "SA56-11YWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-anode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11ywa/footprint.json",
+        "sha256": "f847585ce11f9f214bd5e8c9b59298ee21751b42a266fab44f82e24ba03fd82c",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -847894,6 +848073,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -847902,18 +848082,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847921,21 +848095,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -847944,12 +848112,79 @@
       "id": "kingbright.sa56-11gwa",
       "manufacturer": "Kingbright",
       "partNumber": "SA56-11GWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-anode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common anode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sa56-11gwa/footprint.json",
+        "sha256": "5043b986ff6f2ea586ab2077c944951a5144c243a48bc1119fedb55da2c6ceac",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -847960,6 +848195,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11GWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -847968,18 +848204,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -847987,21 +848217,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -848010,12 +848234,79 @@
       "id": "kingbright.sc56-11ewa",
       "manufacturer": "Kingbright",
       "partNumber": "SC56-11EWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-cathode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ewa/footprint.json",
+        "sha256": "2c7e863c9473da21f2367a46436b748a558fe86256d181c1e0fe04752692356a",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -848026,6 +848317,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -848034,18 +848326,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848053,21 +848339,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -848076,12 +848356,79 @@
       "id": "kingbright.sc56-11srwa",
       "manufacturer": "Kingbright",
       "partNumber": "SC56-11SRWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-cathode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11srwa/footprint.json",
+        "sha256": "1a360bfef82e9b283bbb1de8f0e65ec101ff62403491512952612fc3cb7f2d69",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -848092,6 +848439,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -848100,18 +848448,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848119,21 +848461,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -848142,12 +848478,79 @@
       "id": "kingbright.sc56-11ywa",
       "manufacturer": "Kingbright",
       "partNumber": "SC56-11YWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-cathode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11ywa/footprint.json",
+        "sha256": "2cc595693c0bad34363e913b53808666cc925e8c9746fbbef83de5019089dd59",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -848158,6 +848561,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11YWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -848166,18 +848570,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848185,21 +848583,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -848208,12 +848600,79 @@
       "id": "kingbright.sc56-11gwa",
       "manufacturer": "Kingbright",
       "partNumber": "SC56-11GWA",
-      "package": null,
+      "package": "10-terminal through-hole single-digit display, 15.24 mm row spacing",
       "category": "Displays and user-output devices",
       "function": "Common-cathode single-digit seven-segment LED display",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "E",
+          "electricalType": "passive",
+          "pad": "1"
+        },
+        {
+          "pin": "2",
+          "name": "D",
+          "electricalType": "passive",
+          "pad": "2"
+        },
+        {
+          "pin": "3",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "3"
+        },
+        {
+          "pin": "4",
+          "name": "C",
+          "electricalType": "passive",
+          "pad": "4"
+        },
+        {
+          "pin": "5",
+          "name": "DP",
+          "electricalType": "passive",
+          "pad": "5"
+        },
+        {
+          "pin": "6",
+          "name": "B",
+          "electricalType": "passive",
+          "pad": "6"
+        },
+        {
+          "pin": "7",
+          "name": "A",
+          "electricalType": "passive",
+          "pad": "7"
+        },
+        {
+          "pin": "8",
+          "name": "Common cathode",
+          "electricalType": "passive",
+          "pad": "8"
+        },
+        {
+          "pin": "9",
+          "name": "F",
+          "electricalType": "passive",
+          "pad": "9"
+        },
+        {
+          "pin": "10",
+          "name": "G",
+          "electricalType": "passive",
+          "pad": "10"
+        }
+      ],
       "symbolAsset": null,
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/kingbright.sc56-11gwa/footprint.json",
+        "sha256": "68e96177cb10601e3e651e364397d212e39ad0b0ff849783af9ca14f834a10b3",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -848224,6 +848683,7 @@
         "reason": "Exact segment electrical behavior has not been qualified."
       },
       "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
         "https://www.kingbrightusa.com/webimages/catalog/Through-HoleDisplay-P31-48.pdf"
       ],
       "readiness": {
@@ -848232,18 +848692,12 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -848251,21 +848705,15 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
-          "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     }
