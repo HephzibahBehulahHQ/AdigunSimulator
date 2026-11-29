@@ -90,7 +90,18 @@ export function printProjectView({document,window,project,view,viewLabel}){
   if(scale<1)clone.style.transform=`scale(${scale})`;
   clone.style.transformOrigin='top left';
   drawing.style.width=`${extent.width*scale}px`;drawing.style.height=`${extent.height*scale}px`;
-  drawing.append(clone);sheet.append(heading,caption,drawing);document.body.append(sheet);
+  drawing.append(clone);sheet.append(heading,caption,drawing);
+  const reconciliation=document.querySelector('#view-reconciliation');
+  if(reconciliation&&!reconciliation.hidden){
+    const title=reconciliation.querySelector('#view-reconciliation-summary');
+    const items=reconciliation.querySelector('#view-reconciliation-items');
+    if(title&&items){
+      const label=document.createElement('h2');label.textContent=title.textContent;
+      const list=items.cloneNode(true);list.removeAttribute('id');
+      sheet.append(label,list);
+    }
+  }
+  document.body.append(sheet);
   const cleanup=()=>sheet.remove();window.addEventListener('afterprint',cleanup,{once:true});
   try{window.print();}catch(error){window.removeEventListener('afterprint',cleanup);cleanup();throw error;}
 }
