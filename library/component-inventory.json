@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1739,
     "manufacturerRecordsWithFootprintAssets": 1722,
-    "manufacturerRecordsWithSupportedRuntimeModels": 4,
+    "manufacturerRecordsWithSupportedRuntimeModels": 24,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -845954,8 +845954,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -845969,7 +845973,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -845981,13 +845984,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846043,8 +846046,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846058,7 +846065,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846070,13 +846076,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846132,8 +846138,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.0001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846147,7 +846157,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846159,13 +846168,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846221,8 +846230,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846236,7 +846249,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846248,13 +846260,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846310,8 +846322,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846325,7 +846341,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846337,13 +846352,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846399,8 +846414,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846414,7 +846433,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846426,13 +846444,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846488,8 +846506,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846503,7 +846525,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846515,13 +846536,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846577,8 +846598,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.0001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846592,7 +846617,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846604,13 +846628,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846666,8 +846690,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846681,7 +846709,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846693,13 +846720,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846755,8 +846782,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846770,7 +846801,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846782,13 +846812,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846844,8 +846874,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846859,7 +846893,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846871,13 +846904,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -846933,8 +846966,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -846948,7 +846985,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -846960,13 +846996,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847022,8 +847058,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.0001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847037,7 +847077,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847049,13 +847088,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847111,8 +847150,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847126,7 +847169,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847138,13 +847180,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847200,8 +847242,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847215,7 +847261,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847227,13 +847272,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847289,8 +847334,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847304,7 +847353,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847316,13 +847364,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847378,8 +847426,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847393,7 +847445,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847405,13 +847456,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847467,8 +847518,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.0001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847482,7 +847537,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847494,13 +847548,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847556,8 +847610,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847571,7 +847629,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847583,13 +847640,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -847645,8 +847702,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "id": "b3f-settled-dc",
+        "status": "supported",
+        "scope": "Single DC series-resistor fixture, settled states only",
+        "minRatedCurrentA": 0.001,
+        "maxRatedCurrentA": 0.05,
+        "pressedResistanceOhm": 0.1
       },
       "sources": [
         "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
@@ -847660,7 +847721,6 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -847672,13 +847732,13 @@
           "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "RATINGS_UNITS",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     }
   ]

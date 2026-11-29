@@ -1175,6 +1175,10 @@ function renderResultDashboard(analysis) {
   if(result.kind==='ladder-scan'){
     metrics.push(['Instructions',String(result.instructionCount)],['Scan',result.scanMs+' ms'],['Recorded scans',String(result.samples.length)]);
     waveform='<div class="ladder-results"><p>Logical scan · output tags update together; contact feedback takes one scan. No physical current or motor model.</p><table><thead><tr><th>Output / tag</th><th>Final bit</th></tr></thead><tbody>'+Object.entries(result.samples.at(-1).bits).map(([tag,value])=>`<tr><td>${escape(tag)}</td><td>${value}</td></tr>`).join('')+'</tbody></table></div>';
+  } else if (result.kind === "b3f-settled-dc") {
+    metrics.push(["Released current", result.releasedCurrentA + " A"],
+      ["Pressed current", Number((result.pressedCurrentA * 1000).toPrecision(6)) + " mA"],
+      ["Pressed contact drop", Number((result.pressedContactDropV * 1000).toPrecision(6)) + " mV"]);
   } else if (result.kind === "linear-ac-sweep") {
     metrics.push([t("acPoints"), String(result.samples.length)], [t("acOutputNet"), result.outputNet ?? t("notRecorded")], [t("acStartHz"), `${result.startHz}–${result.stopHz} Hz`]);
     const rows = result.samples.map((sample) => `<tr><td>${Number(sample.frequencyHz.toPrecision(6))}</td><td>${sample.output ? Number(sample.output.magnitudeV.toPrecision(6)) : "—"}</td><td>${sample.output ? `${Number(sample.output.phaseDegrees.toPrecision(6))}°` : "—"}</td></tr>`).join("");

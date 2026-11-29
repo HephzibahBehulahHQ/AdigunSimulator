@@ -685,7 +685,7 @@ test("B3F native placement preserves candidate pads and catches split contact ne
     assert.deepEqual(pads.map(pad => [pad.number, pad.xMm, pad.yMm, pad.drillMm]), asset.pads.map(pad => [pad.number, 5 + pad.xMm, 5 + pad.yMm, 1]));
     assert.deepEqual([...renderSchematicSymbol(findNativeB3f(row.id)).matchAll(/data-symbol-pin="(\d)"/g)].map(match => match[1]), ["1", "2", "3", "4"]);
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /B3F adapter/);
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "SWITCH_MODEL_UNAVAILABLE"));
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "B3F_FIXTURE_WIRING"));
     const pin = number => part.instanceId + ":" + number;
     const wired = connectPins(connectPins(project, pin(1), pin(2)), pin(3), pin(4));
     assert.equal(validateProject(wired).errors.some(error => error.rule === "SWITCH_FIXED_CONTACT_NET"), false);
@@ -716,4 +716,32 @@ test("B3F PCB export rejects routed nets split across permanent contacts", async
   assert.equal(split.status, "blocked");
   assert.deepEqual(split.files, {});
   assert.equal(split.drc.errors.filter(error => error.includes("permanently connected")).length, 2);
+});
+
+test("B3F settled DC fixture computes both states and rejects unsupported loads", async () => {
+  const { addComponent, connectPins, createEmptyProject, updateComponent } = await import("../js/core.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const [code, minimum] of [["1002", 0.001], ["1002-g", 0.0001]]) {
+    let project = createEmptyProject();
+    for (const id of ["power.dc-source", "passive.resistor", "omron.b3f-" + code, "ground.signal"]) {
+      project = addComponent(project, id);
+    }
+    const [source, load, tactile, ground] = project.components.map(part => part.instanceId);
+    project = updateComponent(project, source, { value: "3 V" });
+    project = updateComponent(project, load, { value: (3 / minimum - 0.1) + " Ω" });
+    for (const [a, b] of [[source + ":+", tactile + ":2"], [tactile + ":4", load + ":1"],
+      [load + ":2", source + ":-"], [source + ":-", ground + ":0"]]) {
+      project = connectPins(project, a, b);
+    }
+    const result = runProjectAnalysis(project);
+    assert.equal(result.state, "complete", result.message);
+    assert.equal(result.result.releasedCurrentA, 0);
+    assert.ok(Math.abs(result.result.pressedCurrentA - minimum) < 1e-12);
+    assert.ok(Math.abs(result.result.pressedContactDropV - minimum * 0.1) < 1e-12);
+    assert.equal(result.scopeRecording, undefined);
+    for (const value of ["10 Ω", "1 MΩ", "invalid"]) {
+      const invalid = runProjectAnalysis(updateComponent(project, load, { value }));
+      assert.equal(invalid.errors[0].code, "B3F_FIXTURE_LOAD_LIMIT");
+    }
+  }
 });
