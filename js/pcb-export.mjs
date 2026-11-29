@@ -7,7 +7,7 @@ import { boardOutlinePoints } from "./pcb-outline.mjs";
 import { findNativeCataloguePart } from "./native-catalogue-parts.mjs";
 import { nativePcbBodyErrors } from "./bcp-pcb-placement.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
-import { findNativeStAdjustableRegulator } from "./native-st-adjustable-regulator.mjs";
+import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
 const round = (value) => Number(Number(value).toFixed(6)).toString();
 const gerberCoord = (value) => String(Math.round(value * 1_000_000)).padStart(10,"0");
 const pointEqual = (a,b) => Array.isArray(b) && b.length === 2 && b.every(Number.isFinite) && Math.hypot(a.xMm-b[0],a.yMm-b[1]) <= 0.001;
@@ -76,6 +76,10 @@ export function validatePcbFabrication(project) {
     if (nativePart && (!nativePart.views.pcb || !partIds.has(component.instanceId))) {
       errors.push(`${component.reference} (${nativePart.defaultValue}) has no PCB footprint placement. ${nativePart.mappingDiagnostics?.pcb ?? "Place the source-backed footprint before export."}`);
     }
+    const lowCurrent = findNativeStLowCurrentRegulator(component.libraryId);
+    for (const pin of lowCurrent?.noConnectPins ?? []) {
+      if (endpointNets.has(`${component.instanceId}:${pin}`)) errors.push(`${component.reference} pin ${pin} is no-connect. Disconnect it before exporting.`);
+    }
     for (const [a, b] of nativePart?.fixedContactPairs ?? []) {
       const first = endpointNets.get(`${component.instanceId}:${a}`);
       const second = endpointNets.get(`${component.instanceId}:${b}`);
@@ -102,7 +106,7 @@ export function validatePcbFabrication(project) {
     const isPhysical = partIds.has(component.instanceId);
     const triac = findNativeStTriac(component.libraryId);
     const regulator = findNativeStAdjustableRegulator(component.libraryId);
-    const sourcePart = triac ?? regulator;
+    const sourcePart = triac ?? regulator ?? findNativeStLowCurrentRegulator(component.libraryId);
     if (isPhysical && sourcePart?.footprint) {
       const part = parts.find(item => item.instanceId === component.instanceId);
       const rotation = part.rotationDeg ?? 0;
@@ -111,7 +115,9 @@ export function validatePcbFabrication(project) {
           (Number.isInteger(rotation) && rotation >= 0 && rotation < 360 && rotation % 90 === 0 &&
           !matchesSourceLands(lands, sourcePart.footprint.pads, rotation))) {
         const tab = triac ? "A2" : "OUT";
-        errors.push(`PCB footprint for ${component.reference} differs from the source-backed ${sourcePart.package} land pattern. Restore the numbered lands, including ${tab} on the tab.`);
+        const hint = sourcePart.package === "SO-8" ? "Restore all eight numbered lands and their original geometry."
+          : `Restore the numbered lands, including ${tab} on the tab.`;
+        errors.push(`PCB footprint for ${component.reference} differs from the source-backed ${sourcePart.package} land pattern. ${hint}`);
       }
     }
     if (isPhysical) for (const pin of (project.nets ?? []).flatMap((net) => net.endpoints ?? []).filter((endpoint) => endpoint.startsWith(component.instanceId + ":")).map((endpoint) => endpoint.split(":")[1])) {

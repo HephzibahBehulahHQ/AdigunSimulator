@@ -3,6 +3,8 @@ import lm217 from "../library/assets/footprints/st.lm217d2t-tr/footprint.json" w
 import lm317 from "../library/assets/footprints/st.lm317d2t-tr/footprint.json" with { type: "json" };
 import lm317s from "../library/assets/footprints/st.lm317s-tr/footprint.json" with { type: "json" };
 import lm317bs from "../library/assets/footprints/st.lm317bs-tr/footprint.json" with { type: "json" };
+import lm217l from "../library/assets/footprints/st.lm217ld13tr/footprint.json" with { type: "json" };
+import lm317l from "../library/assets/footprints/st.lm317ld13tr/footprint.json" with { type: "json" };
 
 const pins = Object.freeze(["1", "2", "3"]);
 const symbolSize = Object.freeze({ width: 180, height: 132 });
@@ -38,6 +40,43 @@ const parts = new Map(ledger.records.filter(record => record.manufacturer === "S
   })]));
 
 export const findNativeStAdjustableRegulator = id => parts.get(id) ?? null;
+
+const so8Pins = Object.freeze(["1", "2", "3", "4", "5", "6", "7", "8"]);
+const so8Points = Object.freeze(Object.fromEntries(so8Pins.map(pin => {
+  const number = Number(pin);
+  const left = number <= 4;
+  return [pin, { x: left ? 12 : 188, y: 42 + 22 * (left ? number - 1 : 8 - number), side: left ? "left" : "right" }];
+})));
+const lowCurrentParts = new Map([lm217l, lm317l].map(footprint => {
+  const record = ledger.records.find(row => row.id === footprint.partId);
+  return [record.id, Object.freeze({
+    id: record.id, type: record.type, defaultValue: record.manufacturerPartNumber,
+    manufacturer: record.manufacturer, prefix: "U", category: record.category,
+    pins: so8Pins, pinPoints: so8Points, symbolSize: { width: 200, height: 138 },
+    pinLabels: record.symbolPinLabels,
+    noConnectPins: ["5", "8"], noConnectRule: "REGULATOR_NC_CONNECTED",
+    fixedContactPairs: [["2", "3"], ["2", "6"], ["2", "7"], ["3", "6"], ["3", "7"], ["6", "7"]],
+    fixedContactRule: "REGULATOR_OUTPUT_NET",
+    technology: "smd", package: record.package, footprint,
+    designStatus: record.footprintAsset.designStatus,
+    views: { schematic: true, pcb: true, breadboard: false },
+    mappingDiagnostics: {
+      breadboard: "Verify a SO-8 breakout's eight pad-to-header mappings and breadboard fit.",
+      pcb: "Clear space for the eight-land SO-8 footprint and add the regulator again."
+    }
+  })];
+}));
+
+export const findNativeStLowCurrentRegulator = id => lowCurrentParts.get(id) ?? null;
+
+export function renderNativeStLowCurrentRegulator(part) {
+  const terminals = part.pins.map(pin => {
+    const { x, y, side } = part.pinPoints[pin];
+    const left = side === "left";
+    return `<path class="symbol-stroke" data-symbol-pin="${pin}" d="M${x} ${y}H${left ? 52 : 148}"/><text class="symbol-text" x="${left ? 60 : 140}" y="${y + 3}" text-anchor="${left ? "start" : "end"}">${part.pinLabels[pin]}</text>`;
+  }).join("");
+  return `<svg class="schematic-symbol" viewBox="0 0 200 138" preserveAspectRatio="none" role="img" aria-label="Low-current adjustable voltage regulator"><path class="symbol-stroke" d="M52 22H148V128H52Z"/>${terminals}</svg>`;
+}
 
 export function renderNativeStAdjustableRegulator(part) {
   const tab = part.package === "SOT-223"
