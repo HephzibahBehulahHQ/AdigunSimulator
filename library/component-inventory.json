@@ -11716,6 +11716,20 @@
           "pad": "8"
         }
       ],
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 4.5,
+          "maximum": 16,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/lm555.pdf",
         "sha256": "0bb44c3df8e5254bd887333faf4303a86722e1e1c4c7c2f038200ff8f540d99d",
@@ -11822,6 +11836,20 @@
           "name": "VCC+",
           "electricalType": "power-in",
           "pad": "8"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Operating supply voltage",
+          "minimum": 3,
+          "maximum": 30,
+          "unit": "V"
+        },
+        {
+          "name": "Operating free-air temperature",
+          "minimum": 0,
+          "maximum": 70,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -12114,6 +12142,20 @@
           "pad": "28"
         }
       ],
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 2.7,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://ww1.microchip.com/downloads/en/devicedoc/atmel-7810-automotive-microcontrollers-atmega328p_datasheet.pdf",
         "sha256": "fb84858d0b12c695a12b13f0c74b962d81210247d440c7a24c0ed23dfabfdfaf",
@@ -12269,6 +12311,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "collector-emitter voltage",
+          "maximum": 40,
+          "unit": "V"
+        },
+        {
+          "name": "continuous collector current",
+          "maximum": 0.2,
+          "unit": "A"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
         "sha256": "e2b2147b6e9608cc592e7178204f50ca65aaf5fe0dbcb5f30ed2d737ab7a4214",
@@ -12412,6 +12466,20 @@
           "pad": "14"
         }
       ],
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf",
         "sha256": "3d3bdace13c7ebeb542e516ae670fc9d7b0b551f9d5222579294e330af38c111",
@@ -12488,6 +12556,35 @@
           "name": "OUTPUT",
           "electricalType": "power-out",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "fixed output voltage",
+          "value": 5,
+          "unit": "V"
+        },
+        {
+          "name": "recommended input voltage for 5 V output",
+          "minimum": 7.5,
+          "maximum": 20,
+          "unit": "V"
+        },
+        {
+          "name": "maximum input voltage",
+          "value": 35,
+          "unit": "V"
+        },
+        {
+          "name": "maximum output current",
+          "value": 1.5,
+          "unit": "A"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": 0,
+          "maximum": 125,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -12567,6 +12664,32 @@
           "name": "Drain",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "drain-source voltage",
+          "maximum": 60,
+          "unit": "V"
+        },
+        {
+          "name": "gate-source voltage",
+          "minimum": -20,
+          "maximum": 20,
+          "unit": "V"
+        },
+        {
+          "name": "continuous drain current",
+          "maximum": 0.36,
+          "unit": "A",
+          "conditions": "VGS = 10 V; ambient 25 °C; PCB mounting conditions apply"
+        },
+        {
+          "name": "drain-source on-state resistance",
+          "typical": 1,
+          "maximum": 1.6,
+          "unit": "Ω",
+          "conditions": "VGS = 10 V; ID = 350 mA; junction 25 °C"
         }
       ],
       "datasheetChecksum": {
@@ -12677,6 +12800,25 @@
           "name": "VDD",
           "electricalType": "power-in",
           "pad": "8"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "operating supply voltage",
+          "minimum": 1.8,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "gain bandwidth product",
+          "value": 1,
+          "unit": "MHz"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -12823,6 +12965,20 @@
           "pad": "14"
         }
       ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc74.pdf",
         "sha256": "a4043d37d693a2997900a0542dd226b9b61285794f3c1a541adb99cc7dcb1ae2",
@@ -12965,6 +13121,20 @@
           "name": "VCC",
           "electricalType": "power-in",
           "pad": "14"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -13112,6 +13282,20 @@
           "pad": "14"
         }
       ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc08.pdf",
         "sha256": "0d125beb415972726a34eb93fbb7ce093909319f4252593fab37a7e77541e363",
@@ -13256,6 +13440,20 @@
           "pad": "14"
         }
       ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc32.pdf",
         "sha256": "18adcf7e59d693f9857a32200c28faf72bc84ac64f619411001bececd4fa96f0",
@@ -13398,6 +13596,20 @@
           "name": "VCC",
           "electricalType": "power-in",
           "pad": "14"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -13556,6 +13768,20 @@
           "pad": "16"
         }
       ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc138.pdf",
         "sha256": "795ac76468c240b976a632b6107738765800f7f672ad5b58925fbfb5f5064938",
@@ -13698,6 +13924,20 @@
           "name": "VCC",
           "electricalType": "power-in",
           "pad": "14"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
         }
       ],
       "datasheetChecksum": {
@@ -13846,6 +14086,20 @@
           "pad": "14"
         }
       ],
+      "ratings": [
+        {
+          "name": "recommended supply voltage",
+          "minimum": 2,
+          "maximum": 6,
+          "unit": "V"
+        },
+        {
+          "name": "operating temperature",
+          "minimum": -40,
+          "maximum": 85,
+          "unit": "°C"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.ti.com/lit/ds/symlink/sn74hc02.pdf",
         "sha256": "f64ad49f1186e95c8acfd054d85689416cce3077e8ba8d245997bb677022f3ef",
@@ -13926,6 +14180,21 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Supply voltage",
+          "minimum": 2,
+          "maximum": 5.5,
+          "unit": "V",
+          "conditions": "Specified operating range"
+        },
+        {
+          "name": "Carrier center frequency",
+          "typical": 38,
+          "unit": "kHz",
+          "conditions": "TSOP38438 variant"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.vishay.com/docs/82491/tsop382.pdf",
         "sha256": "5f81c36aa02e9901e51c749d03aee75a23a29b8195b30bf1cba95f536c865074",
@@ -14004,6 +14273,25 @@
           "name": "GND",
           "electricalType": "power-in",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Operating supply",
+          "minimum": 4,
+          "maximum": 30,
+          "unit": "V"
+        },
+        {
+          "name": "Nominal gain",
+          "typical": 10,
+          "unit": "mV/°C"
+        },
+        {
+          "name": "Nominal output at 0 °C",
+          "typical": 0,
+          "unit": "mV",
+          "conditions": "Nominal transfer function. Observe the manufacturer output limits and circuit requirements."
         }
       ],
       "datasheetChecksum": {
@@ -14087,6 +14375,25 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Operating supply",
+          "minimum": 2.3,
+          "maximum": 5.5,
+          "unit": "V"
+        },
+        {
+          "name": "Nominal gain",
+          "typical": 10,
+          "unit": "mV/°C"
+        },
+        {
+          "name": "Nominal output at 0 °C",
+          "typical": 500,
+          "unit": "mV",
+          "conditions": "Nominal transfer function. Observe the manufacturer output limits and circuit requirements."
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP970X-Family-Data-Sheet-DS20001942.pdf",
         "sha256": "5b0e0efe173d5fdaf72c31e697591b0b1cacbd440ec6ba95d742fd587c7aff33",
@@ -14163,6 +14470,18 @@
           "name": "Pin 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Mating post length",
+          "value": 0.23,
+          "unit": "in"
         }
       ],
       "datasheetChecksum": {
@@ -14244,6 +14563,18 @@
           "name": "Pin 3",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Mating post length",
+          "value": 0.23,
+          "unit": "in"
         }
       ],
       "datasheetChecksum": {
@@ -14331,6 +14662,18 @@
           "name": "Pin 4",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Mating post length",
+          "value": 0.23,
+          "unit": "in"
         }
       ],
       "datasheetChecksum": {
@@ -840824,6 +841167,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcx51-115/symbol.svg",
         "sha256": "ac004667534e0df0b636c8ba1e9dc583a2a96167681ff1b53d5a474bcb9f906b",
@@ -840898,6 +841253,18 @@
           "name": "Base",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
         }
       ],
       "symbolAsset": {
@@ -840976,6 +841343,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcx51-16-115/symbol.svg",
         "sha256": "ecd947ea6aa33d1e3ec7b5b1f52e1acb2b9cfdd9e052dc85fe7db2bbd560af24",
@@ -841050,6 +841429,18 @@
           "name": "Base",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
         }
       ],
       "symbolAsset": {
@@ -841128,6 +841519,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcx53-10-115/symbol.svg",
         "sha256": "a75ac649fadd895dd8e0775aa7b4beb28188f3db9143dfe4945cda39c995726f",
@@ -841204,6 +841607,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcx53-16-115/symbol.svg",
         "sha256": "0f0882debf8c88e7a79321daf772f44366bfc19507e066cab73955bc2cfec8d9",
@@ -841278,6 +841693,18 @@
           "name": "Base",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
         }
       ],
       "datasheetChecksum": {
@@ -841358,6 +841785,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/nexperia/77/3D/BCX56-Q_SER.pdf",
         "sha256": "a4071482d14ef8efab4e8e0fedb4835ab5372970614249083e5f62b15a622d14",
@@ -841434,6 +841873,18 @@
           "name": "Base",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 80,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
         }
       ],
       "datasheetChecksum": {
@@ -841514,6 +841965,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/nexperia/67/BD/BCX51-Q_SER.pdf",
         "sha256": "e4fd01687369aec4abbd26e8a077aa981a8d1a5a86b75b1bb079d63e7dc369dd",
@@ -841592,6 +842055,18 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/nexperia/67/BD/BCX51-Q_SER.pdf",
         "sha256": "e4fd01687369aec4abbd26e8a077aa981a8d1a5a86b75b1bb079d63e7dc369dd",
@@ -841668,6 +842143,18 @@
           "name": "Base",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Collector-emitter voltage magnitude limit",
+          "maximum": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Collector current magnitude limit",
+          "maximum": 1,
+          "unit": "A"
         }
       ],
       "datasheetChecksum": {
@@ -841752,6 +842239,29 @@
           "name": "Collector tab",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = −500 mA, IB = −50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
         }
       ],
       "symbolAsset": {
@@ -841847,6 +842357,29 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 160,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = −500 mA, IB = −50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcp51-10-135/symbol.svg",
         "sha256": "20625f6f7374c6bc18f25ad22b040cbbb7f77196bcd6b910de55641e89efedab",
@@ -841938,6 +842471,29 @@
           "name": "Collector tab",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 100,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = −500 mA, IB = −50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = −2 V, IC = −500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
         }
       ],
       "symbolAsset": {
@@ -842033,6 +842589,29 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcp55-115/symbol.svg",
         "sha256": "ccd150d4af39a905ee93eb90b59f60b71309b75898287a7741f36a0e0e3509a0",
@@ -842124,6 +842703,29 @@
           "name": "Collector tab",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 160,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
         }
       ],
       "symbolAsset": {
@@ -842219,6 +842821,29 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 100,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcp55-16-115/symbol.svg",
         "sha256": "99d76caa334aedb70228566a23804b9cf8bea3918d174c2f71efc7ced8158622",
@@ -842310,6 +842935,29 @@
           "name": "Collector tab",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
         }
       ],
       "symbolAsset": {
@@ -842405,6 +843053,29 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 63,
+          "maximum": 160,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcp56-10-115/symbol.svg",
         "sha256": "cff1e4c543c0ad2f462777bed59c173d6682c4e8dcfc9ce80440645d38b865ed",
@@ -842498,6 +843169,29 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 150 mA, 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 100,
+          "maximum": 250,
+          "unit": "A/A"
+        },
+        {
+          "name": "DC current gain hFE at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "minimum": 40,
+          "unit": "A/A"
+        },
+        {
+          "name": "Collector-emitter saturation voltage magnitude at IC = 500 mA, IB = 50 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 0.5,
+          "unit": "V"
+        },
+        {
+          "name": "Base-emitter voltage magnitude at VCE = 2 V, IC = 500 mA at 25 °C (pulse ≤ 300 µs, duty ≤ 2%)",
+          "maximum": 1,
+          "unit": "V"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/nexperia.bcp56-16-115/symbol.svg",
         "sha256": "8556afcc363ed44497b60d668a662694a368dced0f4b28b8b5203850a05e9d3d",
@@ -842583,6 +843277,25 @@
           "name": "Drain",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 500 mA, Tj = 25 °C",
+          "typical": 2.8,
+          "maximum": 5,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 500 mA, Tj = 150 °C",
+          "maximum": 9.25,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 4.5 V, ID = 75 mA, Tj = 25 °C",
+          "typical": 3.8,
+          "maximum": 5.3,
+          "unit": "Ω"
         }
       ],
       "symbolAsset": {
@@ -842671,6 +843384,32 @@
           "name": "Drain",
           "electricalType": "passive",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 320 mA, Tj = 25 °C",
+          "typical": 1,
+          "maximum": 1.6,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 320 mA, Tj = 150 °C",
+          "typical": 2,
+          "maximum": 3.2,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 4.5 V, ID = 200 mA, Tj = 25 °C",
+          "typical": 1.1,
+          "maximum": 2.2,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 2.5 V, ID = 10 mA, Tj = 25 °C",
+          "typical": 1.4,
+          "maximum": 6.5,
+          "unit": "Ω"
         }
       ],
       "symbolAsset": {
@@ -842777,6 +843516,32 @@
           "name": "Drain1",
           "electricalType": "passive",
           "pad": "6"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 320 mA, Tj = 25 °C per channel",
+          "typical": 1,
+          "maximum": 1.6,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 10 V, ID = 320 mA, Tj = 150 °C per channel",
+          "typical": 2,
+          "maximum": 3.2,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 4.5 V, ID = 200 mA, Tj = 25 °C per channel",
+          "typical": 1.1,
+          "maximum": 2.2,
+          "unit": "Ω"
+        },
+        {
+          "name": "RDS(on) at VGS = 2.5 V, ID = 10 mA, Tj = 25 °C per channel",
+          "typical": 1.4,
+          "maximum": 6.5,
+          "unit": "Ω"
         }
       ],
       "symbolAsset": {
@@ -843359,6 +844124,18 @@
           "pad": "5"
         }
       ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-105-07-t-s/footprint.json",
@@ -843457,6 +844234,18 @@
           "name": "Pin 6",
           "electricalType": "passive",
           "pad": "6"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
         }
       ],
       "symbolAsset": null,
@@ -843569,6 +844358,18 @@
           "name": "Pin 8",
           "electricalType": "passive",
           "pad": "8"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
         }
       ],
       "symbolAsset": null,
@@ -843695,6 +844496,18 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Pin pitch",
+          "value": 2.54,
+          "unit": "mm"
+        },
+        {
+          "name": "Recommended nominal PCB hole diameter",
+          "value": 1.02,
+          "unit": "mm"
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/samtec.tsw-110-07-t-s/footprint.json",
@@ -843771,6 +844584,33 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 5,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage minimum at 10 mA and 25 °C",
+          "value": 6.4,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage maximum at 10 mA and 25 °C",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Clamping voltage maximum at 65.3 A, 10/1000 µs, initial 25 °C",
+          "value": 9.2,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 5 V and 25 °C",
+          "value": 800,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -843843,6 +844683,33 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 5,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage minimum at 10 mA and 25 °C",
+          "value": 6.4,
+          "unit": "V"
+        },
+        {
+          "name": "Breakdown voltage maximum at 10 mA and 25 °C",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Clamping voltage maximum at 65.3 A, 10/1000 µs, initial 25 °C",
+          "value": 9.2,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 5 V and 25 °C",
+          "value": 1600,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -843919,6 +844786,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 6 V and 25 °C",
+          "value": 800,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -843991,6 +844870,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 6 V and 25 °C",
+          "value": 1600,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844067,6 +844958,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 6.5 V and 25 °C",
+          "value": 500,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844139,6 +845042,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 6.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 6.5 V and 25 °C",
+          "value": 1000,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844215,6 +845130,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 7 V and 25 °C",
+          "value": 200,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844287,6 +845214,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 7 V and 25 °C",
+          "value": 400,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844363,6 +845302,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 7.5 V and 25 °C",
+          "value": 100,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844435,6 +845386,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 7.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 7.5 V and 25 °C",
+          "value": 200,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844511,6 +845474,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 8 V and 25 °C",
+          "value": 50,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844583,6 +845558,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 8 V and 25 °C",
+          "value": 100,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844659,6 +845646,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 8.5 V and 25 °C",
+          "value": 20,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844731,6 +845730,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 8.5,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 8.5 V and 25 °C",
+          "value": 40,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844807,6 +845818,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 9,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 9 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -844879,6 +845902,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 9,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 9 V and 25 °C",
+          "value": 20,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -844955,6 +845990,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 10,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 10 V and 25 °C",
+          "value": 5,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845027,6 +846074,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 10,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 10 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845103,6 +846162,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 11,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 11 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845175,6 +846246,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 11,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 11 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845251,6 +846334,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 12,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 12 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845323,6 +846418,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 12,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 12 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845399,6 +846506,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 13,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 13 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845471,6 +846590,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 13,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 13 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845547,6 +846678,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 14,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 14 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845619,6 +846762,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 14,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 14 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845695,6 +846850,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 15,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 15 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845767,6 +846934,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 15,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 15 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845843,6 +847022,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 16,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 16 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -845915,6 +847106,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 16,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 16 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -845991,6 +847194,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 17,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 17 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846063,6 +847278,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 17,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 17 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846139,6 +847366,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 18,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 18 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846211,6 +847450,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 18,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 18 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846287,6 +847538,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 20,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 20 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846359,6 +847622,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 20,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 20 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846435,6 +847710,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 22,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 22 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846507,6 +847794,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 22,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 22 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846583,6 +847882,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 24 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846655,6 +847966,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 24 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846731,6 +848054,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 26,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 26 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846803,6 +848138,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 26,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 26 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -846879,6 +848226,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 28,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 28 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -846951,6 +848310,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 28,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 28 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847027,6 +848398,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 30,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 30 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847099,6 +848482,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 30,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 30 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847175,6 +848570,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 33,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 33 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847247,6 +848654,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 33,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 33 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847323,6 +848742,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 36,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 36 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847395,6 +848826,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 36,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 36 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847471,6 +848914,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 40,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 40 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847543,6 +848998,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 40,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 40 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847619,6 +849086,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 43,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 43 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847691,6 +849170,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 43,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 43 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847767,6 +849258,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 45 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847839,6 +849342,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 45,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 45 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -847915,6 +849430,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 48,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 48 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -847987,6 +849514,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 48,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 48 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848063,6 +849602,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 51,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 51 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848135,6 +849686,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 51,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 51 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848211,6 +849774,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 54,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 54 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848283,6 +849858,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 54,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 54 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848359,6 +849946,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 58,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 58 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848431,6 +850030,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 58,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 58 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848507,6 +850118,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 60,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 60 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848579,6 +850202,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 60,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 60 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848655,6 +850290,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 64,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 64 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848727,6 +850374,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 64,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 64 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848803,6 +850462,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 70,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 70 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -848875,6 +850546,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 70,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 70 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -848951,6 +850634,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 75,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 75 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849023,6 +850718,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 75,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 75 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849099,6 +850806,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 78,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 78 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849171,6 +850890,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 78,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 78 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849247,6 +850978,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 85,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 85 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849319,6 +851062,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 85,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 85 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849395,6 +851150,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 90,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 90 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849467,6 +851234,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 90,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 90 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849543,6 +851322,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 100,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 100 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849615,6 +851406,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 100,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 100 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849691,6 +851494,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 110,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 110 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849763,6 +851578,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 110,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 110 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849839,6 +851666,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 120,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 120 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -849911,6 +851750,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 120,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 120 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -849987,6 +851838,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 130,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 130 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850059,6 +851922,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 130,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 130 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850135,6 +852010,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 150,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 150 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850207,6 +852094,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 150,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 150 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850283,6 +852182,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 160,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 160 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850355,6 +852266,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 160,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 160 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850431,6 +852354,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 170,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 170 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850503,6 +852438,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 170,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 170 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850579,6 +852526,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 180,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 180 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850651,6 +852610,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 180,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 180 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850727,6 +852698,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 188,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 188 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850799,6 +852782,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 188,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 188 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -850875,6 +852870,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 200,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 200 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -850947,6 +852954,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 200,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 200 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -851023,6 +853042,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 220,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 220 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -851095,6 +853126,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 220,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 220 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -851171,6 +853214,18 @@
           "pad": "2"
         }
       ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 250,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 250 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250918/1F4D01A109F9E96436584D6D9E812816.pdf",
         "sha256": "d7df155be4b1f612085401e8c946f065e284d65a0e7de22b9225a7b73946e51b",
@@ -851243,6 +853298,18 @@
           "name": "Terminal 2",
           "electricalType": "passive",
           "pad": "2"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Reverse stand-off voltage",
+          "value": 250,
+          "unit": "V"
+        },
+        {
+          "name": "Reverse leakage maximum at 250 V and 25 °C",
+          "value": 1,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -852630,6 +854697,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -852716,6 +854820,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -852806,6 +854947,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 0.1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -852892,6 +855070,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -852982,6 +855197,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853068,6 +855320,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -853158,6 +855447,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853244,6 +855570,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 0.1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -853334,6 +855697,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853420,6 +855820,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -853510,6 +855947,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853596,6 +856070,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -853686,6 +856197,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 0.1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853772,6 +856320,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -853862,6 +856447,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -853948,6 +856570,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -854038,6 +856697,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -854124,6 +856820,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 0.1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -854214,6 +856947,43 @@
           "pad": "4"
         }
       ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://4donline.ihs.com/images/VipMasterIC/IC/OMRN/OMRN-S-A0016975765/OMRN-S-A0017501488-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0",
         "sha256": "66c8b9bf3519dc22cd0a905f0315443cf690cf581da65894afbaf1e94a9390ab",
@@ -854300,6 +857070,43 @@
           "name": "Contact B",
           "electricalType": "passive",
           "pad": "4"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Resistive load rated minimum current",
+          "value": 1,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated maximum current",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Resistive load rated minimum DC voltage",
+          "value": 3,
+          "unit": "V"
+        },
+        {
+          "name": "Resistive load rated maximum DC voltage",
+          "value": 24,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum initial contact resistance",
+          "value": 0.1,
+          "unit": "ohm"
+        },
+        {
+          "name": "Minimum insulation resistance at 250 VDC",
+          "value": 100,
+          "unit": "Mohm"
+        },
+        {
+          "name": "Maximum contact bounce time",
+          "value": 5,
+          "unit": "ms"
         }
       ],
       "datasheetChecksum": {
@@ -854424,6 +857231,23 @@
           "name": "G",
           "electricalType": "passive",
           "pad": "10"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.9,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.3,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -854553,6 +857377,23 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.8,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.3,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SRWA.pdf",
         "sha256": "e74acd865879b5ad88da0e334c0b2931ef5d2edd19b71933411c6b09a1679db1",
@@ -854679,6 +857520,23 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.95,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.4,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11YWA.pdf",
         "sha256": "7741a8d1b0612bc478528d71fbb53b9d9e7070347fc458b806d3005dff25f4e0",
@@ -854803,6 +857661,23 @@
           "name": "G",
           "electricalType": "passive",
           "pad": "10"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 2,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.4,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -854932,6 +857807,23 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.9,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.3,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11EWA.pdf",
         "sha256": "53086ff4ddd26f56395d46d16a1453422567dc59203ea20fe4d1c363c8b31748",
@@ -855059,6 +857951,23 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.8,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.3,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11SRWA.pdf",
         "sha256": "011fb45ad7d2c1227979d40a44d7351f9a2655ef465a87d1b6ba70ec6a8ab2c4",
@@ -855183,6 +858092,23 @@
           "name": "G",
           "electricalType": "passive",
           "pad": "10"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 1.95,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.4,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
         }
       ],
       "datasheetChecksum": {
@@ -855312,6 +858238,23 @@
           "pad": "10"
         }
       ],
+      "ratings": [
+        {
+          "name": "Typical forward voltage at 10 mA and 25 °C",
+          "value": 2,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum forward voltage at 10 mA and 25 °C",
+          "value": 2.4,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum reverse current at 5 V and 25 °C",
+          "value": 10,
+          "unit": "µA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.kingbrightusa.com/images/catalog/SPEC/SC56-11GWA.pdf",
         "sha256": "4e31f746dbeb13d027943c751cf6a471867f69e38564df992c5efffb347db389",
@@ -855397,6 +858340,33 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 100,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.bta16-600brg/symbol.svg",
         "sha256": "b18b4c1128557537ea63a98bd1a1c0780114f40b101a0abc3a4f48f1d3e5f1dc",
@@ -855474,6 +858444,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -855555,6 +858547,33 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 25,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 25,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.bta16-600crg/symbol.svg",
         "sha256": "22df19daa166b9d32d3ee27612e6c7053d077eaedfcb92996a8eec56f8ac8d0a",
@@ -855632,6 +858651,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -855713,6 +858754,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.bta16-600swrg/symbol.svg",
         "sha256": "686507564d1f9719831de8c17579f5c0b51076e7295c161a4ab0e73942e55a02",
@@ -855790,6 +858853,33 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 100,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -855871,6 +858961,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.bta16-800bwrg/symbol.svg",
         "sha256": "476ee26e5eff72bc92138a5e54d99bf31a8351faec3240c25f2536f96879a3aa",
@@ -855948,6 +859060,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856029,6 +859163,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.bta16-800swrg/symbol.svg",
         "sha256": "b235159a83892016d77a58f3a17724cd0a7dc5a3681eba343257e224c39393b0",
@@ -856106,6 +859262,33 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 100,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856187,6 +859370,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.btb16-600bwrg/symbol.svg",
         "sha256": "94932c193ceec6db0cb9fb033f15f32f084afe29538a0bf816c8531eb8bb3327",
@@ -856264,6 +859469,33 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 25,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 25,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856345,6 +859577,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.btb16-600cwrg/symbol.svg",
         "sha256": "9149dfab4885cbbd88d23116d3b2b889a91c9f520a4d03f6fa7d9bdcf25e7ef0",
@@ -856422,6 +859676,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856503,6 +859779,33 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 33 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrant IV at 12 V, 33 Ω and 25 °C",
+          "value": 100,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.btb16-800brg/symbol.svg",
         "sha256": "bfa94e186eafb33981de69b87f98094abc0043324b840a9570b39950a1f43b67",
@@ -856580,6 +859883,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856661,6 +859986,28 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        }
+      ],
       "symbolAsset": {
         "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/parts/st.btb16-800cwrg/symbol.svg",
         "sha256": "37b3b073f859c57a14a9266e867569409b202bef5c0c8c27616c6258a0821d25",
@@ -856738,6 +860085,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
         }
       ],
       "symbolAsset": {
@@ -856819,6 +860188,28 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf",
         "sha256": "95a784896477d323893d35b6f627f4f18ad97c522bc14e8ee6aea93bb83f1c19",
@@ -856895,6 +860286,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 10,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 15,
+          "unit": "mA"
         }
       ],
       "datasheetChecksum": {
@@ -856975,6 +860388,28 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf",
         "sha256": "95a784896477d323893d35b6f627f4f18ad97c522bc14e8ee6aea93bb83f1c19",
@@ -857051,6 +860486,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 800,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
         }
       ],
       "datasheetChecksum": {
@@ -857131,6 +860588,28 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 50,
+          "unit": "mA"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/02/C5288550.pdf",
         "sha256": "95a784896477d323893d35b6f627f4f18ad97c522bc14e8ee6aea93bb83f1c19",
@@ -857207,6 +860686,28 @@
           "name": "G",
           "electricalType": "input",
           "pad": "3"
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Repetitive peak off-state voltage",
+          "value": 600,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum on-state voltage at 22.5 A, 380 µs pulse and 25 °C",
+          "value": 1.55,
+          "unit": "V"
+        },
+        {
+          "name": "Maximum gate trigger current in quadrants I–III at 12 V, 30 Ω and 25 °C",
+          "value": 35,
+          "unit": "mA"
+        },
+        {
+          "name": "Maximum holding current at 500 mA and 25 °C",
+          "value": 35,
+          "unit": "mA"
         }
       ],
       "datasheetChecksum": {
@@ -858753,6 +862254,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -858838,6 +862346,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -858926,6 +862441,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859006,6 +862528,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859084,6 +862613,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -859172,6 +862708,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859256,6 +862799,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -859344,6 +862894,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859422,6 +862979,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -859510,6 +863074,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859594,6 +863165,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -859682,6 +863260,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859760,6 +863345,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -859849,6 +863441,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -859934,6 +863533,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -860023,6 +863629,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860101,6 +863714,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -860190,6 +863810,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860277,6 +863904,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860355,6 +863989,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -860444,6 +864085,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 6,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860529,6 +864177,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -860618,6 +864273,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860705,6 +864367,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860783,6 +864452,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -860872,6 +864548,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -860959,6 +864642,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861037,6 +864727,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -861126,6 +864823,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861211,6 +864915,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -861300,6 +865011,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861387,6 +865105,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861465,6 +865190,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -861554,6 +865286,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861639,6 +865378,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -861728,6 +865474,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861806,6 +865559,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 9,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -861895,6 +865655,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -861979,6 +865746,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -862067,6 +865841,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862145,6 +865926,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -862233,6 +866021,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862317,6 +866112,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -862405,6 +866207,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862483,6 +866292,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -862571,6 +866387,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862657,6 +866480,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 12,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862735,6 +866565,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -862823,6 +866660,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862909,6 +866753,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -862987,6 +866838,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -863075,6 +866933,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863159,6 +867024,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -863247,6 +867119,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863325,6 +867204,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -863413,6 +867299,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863499,6 +867392,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 15,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863577,6 +867477,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 18,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -863666,6 +867573,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 18,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863751,6 +867665,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -863839,6 +867760,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -863925,6 +867853,13 @@
           "pad": "3"
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -864003,6 +867938,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -864091,6 +868033,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -864177,6 +868126,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -864261,6 +868217,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
@@ -864350,6 +868313,13 @@
           "pad": null
         }
       ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 24,
+          "unit": "V"
+        }
+      ],
       "datasheetChecksum": {
         "sourceUrl": "https://www.electrokit.com/upload/quick/61/80/615e_40358812-tds.pdf",
         "sha256": "ccba643d1b7ced872f7048c58d32edf23cc165febedc984a8592254c47b0ca1a",
@@ -864435,6 +868405,13 @@
           "name": "Output",
           "electricalType": "power-out",
           "pad": null
+        }
+      ],
+      "ratings": [
+        {
+          "name": "Nominal output voltage",
+          "value": 8.5,
+          "unit": "V"
         }
       ],
       "datasheetChecksum": {
