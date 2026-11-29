@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12206,
-      "in-review": 62,
+      "candidate": 12203,
+      "in-review": 65,
       "verified": 0,
       "rejected": 0
     }
@@ -469819,42 +469819,33 @@
     },
     {
       "partId": "nexperia.bcx51-10-qx",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "nexperia.bcx51-16-qx",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "nexperia.bcx51-qx",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "DATASHEET_CHECKSUM",
         "REVIEWER_IDENTITY",
         "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "DATASHEET_CHECKSUM"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "nexperia.bcp51-115",
