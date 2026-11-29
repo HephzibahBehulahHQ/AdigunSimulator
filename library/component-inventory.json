@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 65,
     "manufacturerRecordsWithSymbolAssets": 1855,
     "manufacturerRecordsWithFootprintAssets": 1759,
-    "manufacturerRecordsWithSupportedRuntimeModels": 130,
+    "manufacturerRecordsWithSupportedRuntimeModels": 148,
     "manufacturerRecordsWithSchematicSupport": 300,
     "manufacturerRecordsWithPcbSupport": 238,
     "manufacturerRecordsWithBreadboardFitDiagnostic": 1819,
@@ -717670,8 +717670,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-450-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–1000 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 1000000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -717706,7 +717710,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -717754,8 +717759,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-131-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–400 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 400000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -717790,7 +717799,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -717922,8 +717932,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-301-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -717958,7 +717972,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718006,8 +718021,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-401-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718042,7 +718061,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718090,8 +718110,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-471-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718126,7 +718150,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718174,8 +718199,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-621-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718210,7 +718239,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718258,8 +718288,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-761-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718294,7 +718328,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718342,8 +718377,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-102-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718378,7 +718417,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718426,8 +718466,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-122-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–200 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 200000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718462,7 +718506,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718510,8 +718555,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-152-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–150 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 150000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718546,7 +718595,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718594,8 +718644,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-222-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–150 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 150000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718630,7 +718684,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718678,8 +718733,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-332-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–150 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 150000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718714,7 +718773,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718762,8 +718822,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-472-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718798,7 +718862,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718846,8 +718911,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-562-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–100 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 100000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718882,7 +718951,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -718930,8 +719000,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-682-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–75 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 75000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -718966,7 +719040,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -719014,8 +719089,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-822-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–75 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 75000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -719050,7 +719129,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -719098,8 +719178,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-103-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -719134,7 +719218,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -719182,8 +719267,12 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "Native model mapping has not been validated for this order code."
+        "id": "coilcraft-xgl4030-123-ac-v1",
+        "status": "supported",
+        "scope": "Small-signal AC only, 100 kHz–50 MHz",
+        "sourceUrl": "https://www.coilcraft.com/getmedia/f781ec7c-521b-48c6-b53f-5d64dfcde69c/spice_xgl4030.pdf",
+        "minimumHz": 100000,
+        "maximumHz": 50000000
       },
       "sources": [
         "https://www.coilcraft.com/getmedia/032d9c73-4222-482f-b6bc-7808590e27c9/xgl4030.pdf",
@@ -719218,7 +719307,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "manufacturer-recommended",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {

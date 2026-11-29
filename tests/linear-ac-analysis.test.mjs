@@ -86,6 +86,35 @@ test("XGL4020 variants enforce their individual Document 267 frequency limits", 
   assert.ok(unsupported.errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
 });
 
+test("XGL4030 AC models use their own bounds and port impedance", () => {
+  const ranges = [
+    ["450", 1000], ["131", 400], ["301", 200], ["401", 200], ["471", 200], ["621", 200],
+    ["761", 200], ["102", 200], ["122", 200], ["152", 150], ["222", 150], ["332", 150],
+    ["472", 100], ["562", 100], ["682", 75], ["822", 75], ["103", 50], ["123", 50]
+  ];
+  for (const [code, upperMhz] of ranges) {
+    const project = makeRlLowPass(`coilcraft.xgl4030-${code}mec`);
+    const run = (startHz, stopHz) => runProjectAnalysis({
+      ...project, linearAcSweep: { ...project.linearAcSweep, startHz, stopHz }
+    });
+    const upperHz = upperMhz * 1e6;
+    const analysis = run(100_000, upperHz);
+    assert.equal(analysis.state, "complete", analysis.message);
+    assert.ok(analysis.modelIds.includes(`coilcraft-xgl4030-${code}-ac-v1`));
+    assert.equal(analysis.result.samples.at(-1).frequencyHz, upperHz);
+    assert.ok(analysis.result.samples.every(sample => Number.isFinite(sample.output.magnitudeV)));
+    assert.match(run(100_000, upperHz + 1).message, new RegExp(`XGL4030-${code}MEC.*${upperMhz} MHz`));
+    if (code === "102") {
+      const { output } = run(1e6, 1e6).result.samples[0];
+      assert.ok(Math.abs(output.magnitudeV - 100 / Math.hypot(100.232915, 6.276656)) < 1e-8);
+      assert.ok(Math.abs(output.phaseDegrees + Math.atan2(6.276656, 100.232915) * 180 / Math.PI) < 1e-6);
+    }
+  }
+  const pending = runProjectAnalysis(makeRlLowPass("coilcraft.xgl4030-271mec"));
+  assert.equal(pending.state, "blocked");
+  assert.ok(pending.errors.some(error => error.code === "INDUCTOR_MODEL_UNAVAILABLE"));
+});
+
 test("linear AC sweep matches the analytical RC cutoff magnitude and phase", () => {
   const result = runProjectAnalysis(makeRcLowPass());
   assert.equal(result.state, "complete");

@@ -1,5 +1,5 @@
 import { findLibraryPart, validateProject } from "./core.mjs";
-import { getXgl4020AcModel } from "./native-xgl4020.mjs";
+import { getCoilcraftXglAcModel } from "./native-xgl4020.mjs";
 
 const MAX_COMPONENTS = 64;
 const MAX_NODES = 48;
@@ -36,8 +36,8 @@ function divide(aRe, aIm, bRe, bIm) {
   return [(aRe * ratio + aIm) / denominator, (aIm * ratio - aRe) / denominator];
 }
 
-// Coilcraft Document 267, XGL4020-102 row. Three parallel branches follow R2.
-function xgl4020Admittance({ r1, r2, capacitanceF, k1, k2, k3, k4, k5 }, frequencyHz, omega) {
+// Coilcraft Document 267. Three parallel branches follow R2.
+function coilcraftXglAdmittance({ r1, r2, capacitanceF, k1, k2, k3, k4, k5 }, frequencyHz, omega) {
   const sqrtHz = Math.sqrt(frequencyHz);
   const inductance = 1e-6 * (k3 - k4 * Math.log(k5 * frequencyHz));
   const [windingRe, windingIm] = divide(1, 0, k1 * sqrtHz, omega * inductance);
@@ -150,7 +150,7 @@ export function runLinearAcSweep(project) {
   if (!config || typeof config !== "object" || Array.isArray(config)) return { state: "blocked", engine: "Linear small-signal AC MNA", message: "An AC sweep configuration is required.", validation };
   const components = project.components;
   if (!components.length || components.length > MAX_COMPONENTS) return { state: "blocked", engine: "Linear small-signal AC MNA", message: `The bounded AC solver accepts 1 to ${MAX_COMPONENTS} components.`, validation };
-  const unsupported = components.find((part) => !ALLOWED_PARTS.has(part.libraryId) && !getXgl4020AcModel(part.libraryId));
+  const unsupported = components.find((part) => !ALLOWED_PARTS.has(part.libraryId) && !getCoilcraftXglAcModel(part.libraryId));
   if (unsupported) return { state: "unsupported", engine: "Linear small-signal AC MNA", message: `${unsupported.reference} (${findLibraryPart(unsupported.libraryId)?.type ?? unsupported.libraryId}) has no linear AC model in this solver.`, validation };
   const sources = components.filter((part) => part.libraryId === "power.ac-source");
   const grounds = components.filter((part) => part.libraryId === "ground.signal");
@@ -186,7 +186,7 @@ export function runLinearAcSweep(project) {
   for (const part of components.filter((item) => item.libraryId !== "power.ac-source" && item.libraryId !== "ground.signal")) {
     const nodeA = pinToNet.get(`${part.instanceId}:1`);
     const nodeB = pinToNet.get(`${part.instanceId}:2`);
-    const xglModel = getXgl4020AcModel(part.libraryId);
+    const xglModel = getCoilcraftXglAcModel(part.libraryId);
     if (xglModel) {
       const { id, minimumHz, maximumHz } = xglModel.metadata;
       if (startHz < minimumHz || stopHz > maximumHz) {
@@ -227,7 +227,7 @@ export function runLinearAcSweep(project) {
       let conductanceIm = 0;
       if (branch.libraryId === "passive.resistor") conductanceRe = 1 / branch.value;
       else if (branch.libraryId === "passive.capacitor") conductanceIm = omega * branch.value;
-      else if (branch.xglModel) [conductanceRe, conductanceIm] = xgl4020Admittance(branch.xglModel, frequencyHz, omega);
+      else if (branch.xglModel) [conductanceRe, conductanceIm] = coilcraftXglAdmittance(branch.xglModel, frequencyHz, omega);
       else conductanceIm = -1 / (omega * branch.value);
       if (![conductanceRe, conductanceIm].every(Number.isFinite)) return { state: "blocked", engine: "Linear small-signal AC MNA", message: `${branch.reference} produces a non-finite admittance at ${frequencyHz} Hz.`, validation };
       addAdmittance(matrix, dimension, matrixIndex, branch.nodeA, branch.nodeB, conductanceRe, conductanceIm);
@@ -260,7 +260,7 @@ export function runLinearAcSweep(project) {
     engineId: "adigun-linear-ac-mna",
     engineVersion: "1.0.0",
     message: xglModels.size
-      ? "Solved a bounded AC sweep with Coilcraft’s XGL4020 small-signal model. Voltages are peak phasors. DC bias, saturation, temperature rise, and transient behavior are outside this model."
+      ? "Solved a bounded AC sweep with Coilcraft’s XGL small-signal models. Voltages are peak phasors. DC bias, saturation, temperature rise, and transient behavior are outside this model."
       : "Solved a bounded linear RLC network in the frequency domain. AC source and node magnitudes are peak phasors. Resistors, ideal capacitors, ideal inductors, and ideal AC voltage sources are supported. Semiconductor models, parasitics, noise, nonlinear operating-point linearization, RMS conversion, power analysis, and general SPICE are not included.",
     validation,
     convergenceState: "converged",
