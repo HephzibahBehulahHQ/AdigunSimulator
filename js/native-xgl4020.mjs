@@ -7,6 +7,13 @@ const pads = land.pads.map(pad => ({
   widthMm: land.padPattern.widthMm, heightMm: land.padPattern.heightMm
 }));
 const bodyExtent = land.packageOutline.widthMm + land.packageOutline.planarToleranceMm;
+export const xgl4020AcModel = Object.freeze({
+  id: "coilcraft-xgl4020-102-ac-v1", status: "supported",
+  scope: "Small-signal AC only, 100 kHz–80 MHz",
+  sourceUrl: "https://www.coilcraft.com/getmedia/61baa897-f477-45c9-af0b-1ac31af89e52/spice_xgl4020.pdf",
+  minimumHz: 100_000, maximumHz: 80_000_000
+});
+export const hasXgl4020AcModel = id => id === "coilcraft.xgl4020-102mec";
 const parts = new Map(ledger.records
   .filter(record => record.evidenceNote === "library/evidence/coilcraft.xgl4020.md" &&
     record.footprintAsset && record.symbolAsset)
@@ -15,6 +22,7 @@ const parts = new Map(ledger.records
     manufacturer: record.manufacturer, prefix: "L", category: "Passive", pins,
     pinNames: record.symbolPinMap, package: record.package, technology: "smd",
     designStatus: record.footprintAsset.designStatus,
+    ...(hasXgl4020AcModel(record.id) ? { runtimeModel: xgl4020AcModel } : {}),
     footprint: { ...land, partId: record.id, pads },
     pcbBodySize: { widthMm: bodyExtent, heightMm: bodyExtent },
     views: { breadboard: false, schematic: true, pcb: true },

@@ -77,12 +77,14 @@ import { runBotCircuitProposal } from "./bot-circuit-proposal.mjs";
 import { runFourLanguageUiSweep } from "./locale-ui-sweep.mjs";
 import { runOfflineRecoveryScenario } from "./offline-recovery-scenario.mjs";
 import { runLinearAcSweep } from "./linear-ac-analysis.mjs";
+import { hasXgl4020AcModel } from "./native-xgl4020.mjs";
 import { runDigitalEventSimulation } from "./digital-event-analysis.mjs";
 import { runLinearRlcTransient } from "./linear-rlc-transient.mjs";
 import { runNonlinearDcOperatingPoint } from "./nonlinear-dc-analysis.mjs";
 
 export function runProjectAnalysis(project) {
   const nativeParts = (project?.components ?? []).filter(component => findNativeCataloguePart(component?.libraryId));
+  if (project?.linearAcSweep && nativeParts.some(component => hasXgl4020AcModel(component.libraryId))) return runLinearAcSweep(project);
   if (nativeParts.some(component => findNativeB3f(component.libraryId))) return runB3fSettledAnalysis(project);
   if (nativeParts.some(component => findNativeKingbrightDisplay(component.libraryId))) return runKingbrightSegmentAnalysis(project);
   if (nativeParts.some(component => findNativeStAdjustableRegulator(component.libraryId) || findNativeStLowCurrentRegulator(component.libraryId))) return runStAdjustableRegulatorAnalysis(project);
@@ -93,8 +95,10 @@ export function runProjectAnalysis(project) {
     const wiringErrors = validation.errors.map(({ rule, message, fix }) => ({ code: rule, message, fix }));
     const modelErrors = unmodelled.map(component => ({
       code: findNativeXgl4020(component.libraryId) ? "INDUCTOR_MODEL_UNAVAILABLE" : findNativeStL78(component.libraryId) ? "L78_MODEL_UNAVAILABLE" : findNativeStTriac(component.libraryId) ? "TRIAC_MODEL_UNAVAILABLE" : findNativeHvd308x(component.libraryId) ? "RS485_MODEL_UNAVAILABLE" : findNativeSmbj(component.libraryId) ? "TVS_MODEL_UNAVAILABLE" : findNativeSamtecHeader(component.libraryId) ? "CONNECTOR_MODEL_UNAVAILABLE" : findNativeEeprom(component.libraryId) ? "EEPROM_MODEL_UNAVAILABLE" : findNativeMosfet(component.libraryId) ? "MOSFET_MODEL_UNAVAILABLE" : findNativeBipolar(component.libraryId).package === "SOT89" ? "BCX_MODEL_UNAVAILABLE" : "BCP_MODEL_UNAVAILABLE",
-      message: `${component.reference} (${findNativeCataloguePart(component.libraryId).defaultValue}) has no validated device model.`,
-      fix: "Use a supported device and circuit topology in a separate simulation project, or qualify a model for this exact order code."
+      message: `${component.reference} (${findNativeCataloguePart(component.libraryId).defaultValue}) has no validated device model for this analysis.`,
+      fix: hasXgl4020AcModel(component.libraryId)
+        ? "Select Linear AC sweep, use an AC voltage source, and keep the sweep between 100 kHz and 80 MHz."
+        : "Use a supported device and circuit topology in a separate simulation project, or qualify a model for this exact order code."
     }));
     return {
       state: "blocked",
