@@ -4,6 +4,7 @@ import { findNativeHvd308x, hvd308xPinPoint } from "./native-hvd308x.mjs";
 import { eepromPinPoint, findNativeEeprom } from "./native-eeprom-parts.mjs";
 import { findNativeSamtecHeader, samtecHeaderPinPoint } from "./native-samtec-headers.mjs";
 import { findNativeStAdjustableRegulator, findNativeStLowCurrentRegulator } from "./native-st-adjustable-regulator.mjs";
+import { findNativeStL78 } from "./native-st-l78.mjs";
 import { findNativeStTriac } from "./native-st-triac.mjs";
 import { findNativeSmbj, smbjPinPoint } from "./native-smbj.mjs";
 import { findNativeMosfet } from "./native-mosfet-parts.mjs";
@@ -74,7 +75,7 @@ export function schematicSymbolSize(libraryId) {
   if (rs485) return rs485.symbolSize;
   const header = findNativeSamtecHeader(libraryId);
   if (header) return header.symbolSize;
-  const stPart = findNativeStTriac(libraryId) ?? findNativeStAdjustableRegulator(libraryId) ?? findNativeStLowCurrentRegulator(libraryId);
+  const stPart = findNativeStTriac(libraryId) ?? findNativeStAdjustableRegulator(libraryId) ?? findNativeStLowCurrentRegulator(libraryId) ?? findNativeStL78(libraryId);
   if (stPart) return stPart.symbolSize;
   const smbj = findNativeSmbj(libraryId);
   if (smbj) return smbj.symbolSize;
@@ -116,7 +117,7 @@ function basePinPoint(component, pins, pin) {
     const point = smbjPinPoint(smbj, pin);
     return { x: x + point.x, y: y + point.y, side: point.side };
   }
-  const nativePoint = (findNativeB3f(component.libraryId) ?? findNativeKingbrightDisplay(component.libraryId) ?? findNativeStTriac(component.libraryId) ?? findNativeStAdjustableRegulator(component.libraryId) ?? findNativeStLowCurrentRegulator(component.libraryId))?.pinPoints[pin];
+  const nativePoint = (findNativeB3f(component.libraryId) ?? findNativeKingbrightDisplay(component.libraryId) ?? findNativeStTriac(component.libraryId) ?? findNativeStAdjustableRegulator(component.libraryId) ?? findNativeStLowCurrentRegulator(component.libraryId) ?? findNativeStL78(component.libraryId))?.pinPoints[pin];
   if (nativePoint) return { ...nativePoint, x: x + nativePoint.x, y: y + nativePoint.y };
   const rs485 = findNativeHvd308x(component.libraryId);
   if (rs485) {
