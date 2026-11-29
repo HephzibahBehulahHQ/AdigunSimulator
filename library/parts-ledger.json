@@ -2932,18 +2932,24 @@
       "manufacturerPartNumber": "LM35DZ/NOPB",
       "category": "Sensors and measurement transducers",
       "type": "Analog linear temperature sensor",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "package": "TO-92 LP",
       "datasheet": {
         "url": "https://www.ti.com/lit/ds/symlink/lm35.pdf",
-        "title": "LM35 Precision Centigrade Temperature Sensors",
-        "accessedAt": "2026-11-23"
+        "title": "LM35 Precision Centigrade Temperature Sensors (Rev. H)",
+        "accessedAt": "2026-11-29",
+        "sha256": "e40433d5dd84046998c84adbc0591691f7505d2bd6683e34e3dadaf63f007ff2",
+        "sha256Bytes": 1416820
       },
       "manufacturerSources": [
         {
           "url": "https://www.ti.com/lit/ds/symlink/lm35.pdf",
           "kind": "manufacturer-datasheet-and-package-drawing"
+        },
+        {
+          "url": "https://www.ti.com/product/LM35/part-details/LM35DZ/NOPB",
+          "kind": "manufacturer-ordering-page"
         }
       ],
       "packageEvidence": {
@@ -3029,6 +3035,29 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.ti.com/product/LM35/part-details/LM35DZ/NOPB",
+        "checkedAt": "2026-11-29"
+      },
+      "modelStatus": "not-modelled",
+      "translations": {
+        "en": {
+          "name": "LM35DZ/NOPB analog temperature sensor",
+          "description": "Leaded Celsius sensor with an analog voltage output."
+        },
+        "de": {
+          "name": "LM35DZ/NOPB analoger Temperatursensor",
+          "description": "Bedrahteter Celsius-Temperatursensor mit analogem Spannungsausgang."
+        },
+        "yo": {
+          "name": "LM35DZ/NOPB olùmọ̀ ìwọ̀n ooru",
+          "description": "Ẹ̀rọ ìwọ̀n ooru Celsius tó ń fi foliteji aláyípadà hàn."
+        },
+        "pcm": {
+          "name": "LM35DZ/NOPB analog temperature sensor",
+          "description": "E dey measure temperature for Celsius and give analog voltage."
+        }
       }
     },
     {
