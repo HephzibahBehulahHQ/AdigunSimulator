@@ -8,7 +8,7 @@
     "verifiedManufacturerRecords": 0,
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1771,
-    "manufacturerRecordsWithFootprintAssets": 1730,
+    "manufacturerRecordsWithFootprintAssets": 1736,
     "manufacturerRecordsWithSupportedRuntimeModels": 32,
     "byKind": {
       "generic-or-virtual-definition": 289,
@@ -850210,19 +850210,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850231,7 +850231,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1610-600g-tr/footprint.json",
+        "sha256": "8f07394c1c0a88667073af4a179bcbd24602433318dd87898af1d3826cbeb21d",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850250,11 +850256,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850264,16 +850267,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -850290,19 +850290,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850311,7 +850311,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1610-800g-tr/footprint.json",
+        "sha256": "50563f9cf7686c027cd49eb3b94c598459143c8cf38e3f82a8caef19aad02f12",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850330,11 +850336,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850344,16 +850347,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -850370,19 +850370,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850391,7 +850391,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1635-600g-tr/footprint.json",
+        "sha256": "ad52b9334b2716614b8f18816b1db43c8a6f3dba90ffaa8db511428997d9bdc8",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850410,11 +850416,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850424,16 +850427,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -850450,19 +850450,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850471,7 +850471,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1635-800g-tr/footprint.json",
+        "sha256": "8f9e49444777c361905c2117963cd72570e46cdc3d0b594242b57c6f0a7da7f6",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850490,11 +850496,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850504,16 +850507,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -850530,19 +850530,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850551,7 +850551,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1650-600g-tr/footprint.json",
+        "sha256": "0b9430cd8f3dbf9e3999953e2e30faae71f2d0b08d25c39b82139662dbe4cebe",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850570,11 +850576,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850584,16 +850587,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     },
@@ -850610,19 +850610,19 @@
           "pin": "1",
           "name": "A1",
           "electricalType": "passive",
-          "pad": null
+          "pad": "1"
         },
         {
           "pin": "2",
           "name": "A2",
           "electricalType": "passive",
-          "pad": null
+          "pad": "2"
         },
         {
           "pin": "3",
           "name": "G",
           "electricalType": "input",
-          "pad": null
+          "pad": "3"
         }
       ],
       "symbolAsset": {
@@ -850631,7 +850631,13 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "footprintAsset": null,
+      "footprintAsset": {
+        "sourceUrl": "https://raw.githubusercontent.com/HephzibahBehulahHQ/AdigunSimulator/main/library/assets/footprints/st.t1635-600g/footprint.json",
+        "sha256": "55940bac2bf1bbfa46fea3af91467963b19d3a3b04841a48e1734e30ecf13be6",
+        "licenseId": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "designStatus": "educational-candidate"
+      },
       "viewSupport": {
         "breadboard": null,
         "schematic": null,
@@ -850650,11 +850656,8 @@
         "missingEvidence": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "TRANSLATIONS",
@@ -850664,16 +850667,13 @@
         "blockers": [
           "BREADBOARD_COMPATIBILITY",
           "DATASHEET_CHECKSUM",
-          "FOOTPRINT_ASSET_EVIDENCE",
-          "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PIN_MAP_ALIGNMENT",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
         ],
-        "footprintEvidence": "not-recorded",
+        "footprintEvidence": "educational-candidate",
         "simulation": "not-modelled"
       }
     }
