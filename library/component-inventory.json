@@ -851515,7 +851515,56 @@
       "package": "SO-8",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "4",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "5",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": null
+        },
+        {
+          "pin": "6",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "7",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "8",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851540,14 +851589,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851559,12 +851605,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851581,7 +851624,26 @@
       "package": "TO-92",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851606,14 +851668,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851625,12 +851684,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851647,7 +851703,56 @@
       "package": "SO-8",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "4",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "5",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": null
+        },
+        {
+          "pin": "6",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "7",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        },
+        {
+          "pin": "8",
+          "name": "NC",
+          "electricalType": "no-connect",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851672,14 +851777,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851691,12 +851793,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851713,7 +851812,26 @@
       "package": "TO-92",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851738,14 +851856,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851757,12 +851872,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851779,7 +851891,26 @@
       "package": "TO-92",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851804,14 +851935,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851823,12 +851951,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851845,7 +851970,26 @@
       "package": "TO-92",
       "category": "Power-management ICs",
       "function": "Low-current positive adjustable linear voltage regulator",
-      "pinMap": [],
+      "pinMap": [
+        {
+          "pin": "1",
+          "name": "Adjust",
+          "electricalType": "analog",
+          "pad": null
+        },
+        {
+          "pin": "2",
+          "name": "Input",
+          "electricalType": "power-in",
+          "pad": null
+        },
+        {
+          "pin": "3",
+          "name": "Output",
+          "electricalType": "power-out",
+          "pad": null
+        }
+      ],
       "symbolAsset": null,
       "footprintAsset": null,
       "viewSupport": {
@@ -851870,14 +852014,11 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
@@ -851889,12 +852030,9 @@
           "FOOTPRINT_PAD_MAP",
           "LIFECYCLE_EVIDENCE",
           "LIMITS_AND_ALTERNATES",
-          "PACKAGE_EVIDENCE",
-          "PIN_ELECTRICAL_TYPES",
           "PIN_MAP_ALIGNMENT",
           "RATINGS_UNITS",
           "SYMBOL_ASSET_EVIDENCE",
-          "SYMBOL_PIN_MAP",
           "TRANSLATIONS",
           "TYPE_CODE",
           "VERIFIED_EVIDENCE"
