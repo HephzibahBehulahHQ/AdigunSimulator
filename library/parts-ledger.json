@@ -358311,7 +358311,34 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Output",
+        "3": "Output",
+        "4": "Adjust",
+        "5": "NC",
+        "6": "Output",
+        "7": "Output",
+        "8": "NC"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-out",
+        "3": "power-out",
+        "4": "analog",
+        "5": "no-connect",
+        "6": "power-out",
+        "7": "power-out",
+        "8": "no-connect"
+      },
+      "packageEvidence": {
+        "package": "SO-8",
+        "pinCount": 8,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 15, SO-8 package outline."
+      },
+      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect."
     },
     {
       "id": "st.lm217lz-tr",
@@ -358337,7 +358364,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Input",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-92",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 14, TO-92 tape and reel outline."
+      },
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
     },
     {
       "id": "st.lm317ld13tr",
@@ -358363,7 +358407,34 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Input",
+        "2": "Output",
+        "3": "Output",
+        "4": "Adjust",
+        "5": "NC",
+        "6": "Output",
+        "7": "Output",
+        "8": "NC"
+      },
+      "pinElectricalTypes": {
+        "1": "power-in",
+        "2": "power-out",
+        "3": "power-out",
+        "4": "analog",
+        "5": "no-connect",
+        "6": "power-out",
+        "7": "power-out",
+        "8": "no-connect"
+      },
+      "packageEvidence": {
+        "package": "SO-8",
+        "pinCount": 8,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 15, SO-8 package outline."
+      },
+      "notes": "Figure 2 is a top view. Pins 2, 3, 6 and 7 are output terminals. Pins 5 and 8 are no-connect."
     },
     {
       "id": "st.lm317lz",
@@ -358389,7 +358460,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Input",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-92",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 12, TO-92 bag package outline."
+      },
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
     },
     {
       "id": "st.lm317lz-ap",
@@ -358415,7 +358503,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Input",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-92",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 13, TO-92 Ammopack package outline."
+      },
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
     },
     {
       "id": "st.lm317lz-tr",
@@ -358441,7 +358546,24 @@
       "simulationModel": {
         "status": "not-modelled",
         "reason": "The low-current variant's pin mapping and operating range need separate qualification."
-      }
+      },
+      "symbolPinMap": {
+        "1": "Adjust",
+        "2": "Input",
+        "3": "Output"
+      },
+      "pinElectricalTypes": {
+        "1": "analog",
+        "2": "power-in",
+        "3": "power-out"
+      },
+      "packageEvidence": {
+        "package": "TO-92",
+        "pinCount": 3,
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "drawing": "DocID2168 Rev 7 Figure 2 pin connections and Figure 14, TO-92 tape and reel outline."
+      },
+      "notes": "Figure 2 is a bottom view and shows lead order 1, 3, 2. Verify the corresponding lead-form drawing before choosing a hole pattern."
     }
   ],
   "lastUpdated": "2026-11-13"
