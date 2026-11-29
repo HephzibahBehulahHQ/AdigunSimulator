@@ -14118,19 +14118,18 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
+        "https://suddendocs.samtec.com/catalog_english/htsw_th.pdf",
         "https://www.samtec.com/products/tsw-102-07-t-s"
       ],
       "readiness": {
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
@@ -14195,19 +14194,18 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
+        "https://suddendocs.samtec.com/catalog_english/htsw_th.pdf",
         "https://www.samtec.com/products/tsw-103-07-t-s"
       ],
       "readiness": {
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
@@ -14278,19 +14276,18 @@
         "reason": "No contact resistance or parasitic model attached."
       },
       "sources": [
+        "https://suddendocs.samtec.com/catalog_english/htsw_th.pdf",
         "https://www.samtec.com/products/tsw-104-07-t-s"
       ],
       "readiness": {
         "verification": "candidate",
         "readyForHumanReview": false,
         "missingEvidence": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE",
           "REVIEWER_IDENTITY",
           "REVIEW_DATE"
         ],
         "blockers": [
-          "DATASHEET_CHECKSUM",
           "LIFECYCLE_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
