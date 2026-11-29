@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "st.t1610-600g-tr",
+  "package": "D²PAK",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.st.com/resource/en/datasheet/btb16.pdf",
+    "drawing": "ST DS2114 Rev 11 page 1 terminal illustration and Figure 15 recommended footprint."
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": 10.6,
+      "yMm": 2.54,
+      "widthMm": 3.7,
+      "heightMm": 1.3,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": 0,
+      "yMm": 0,
+      "widthMm": 8.9,
+      "heightMm": 10.3,
+      "shape": "rectangle"
+    },
+    {
+      "number": "3",
+      "xMm": 10.6,
+      "yMm": -2.54,
+      "widthMm": 3.7,
+      "heightMm": 1.3,
+      "shape": "rectangle"
+    }
+  ],
+  "orientation": "Top view with the A2 tab at left, the A1 lead at lower right and the gate at upper right.",
+  "limitations": [
+    "Figure 15 lists the solder lands. Review thermal copper, working-voltage clearances, and assembly rules for the actual design."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

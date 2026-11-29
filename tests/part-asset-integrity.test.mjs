@@ -290,6 +290,24 @@ test("BZX38450 and BZX884 preserve package-specific copper shapes", async () => 
   }
 });
 
+test("ST D²PAK triacs map A2 to the tab land in the recommended footprint", async () => {
+  const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
+  const ledger = await load("../library/parts-ledger.json");
+  const records = ledger.records.filter((row) =>
+    row.datasheet?.url.endsWith("/btb16.pdf") && row.package === "D²PAK");
+  assert.equal(records.length, 6);
+  for (const record of records) {
+    const footprint = await load(`../${record.footprintEvidence.assetPath}`);
+    assert.deepEqual(record.symbolPinMap, { 1: "A1", 2: "A2", 3: "G" });
+    assert.deepEqual(record.footprintPadMap, { 1: "1", 2: "2", 3: "3" });
+    assert.deepEqual(footprint.pads, [
+      { number: "1", xMm: 10.6, yMm: 2.54, widthMm: 3.7, heightMm: 1.3, shape: "rectangle" },
+      { number: "2", xMm: 0, yMm: 0, widthMm: 8.9, heightMm: 10.3, shape: "rectangle" },
+      { number: "3", xMm: 10.6, yMm: -2.54, widthMm: 3.7, heightMm: 1.3, shape: "rectangle" }
+    ]);
+  }
+});
+
 test("BCP SOT223 copper assets preserve both routed collector pads in the native PCB format", async () => {
   const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
   const ledger = await load("../library/parts-ledger.json");
