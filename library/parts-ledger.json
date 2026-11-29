@@ -357598,7 +357598,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357609,6 +357609,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm217.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -357642,7 +357646,12 @@
         "sha256": "a34773956437cd7f060c83d1ce0410152586bb33005e5ae19a5bce2730c4a846",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm317t",
@@ -357651,7 +357660,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357662,6 +357671,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -357695,7 +357708,12 @@
         "sha256": "31932f12a18f7a93ceff51edb240f72d14ac9fe2577860abe17000cb95b38fc5",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm317bt",
@@ -357704,7 +357722,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220 (single gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357715,6 +357733,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -357748,7 +357770,12 @@
         "sha256": "f5219a4b2152a266d4d13cf439519c53c1597f84a83b7270068f6aa4315d58c7",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm217t-dg",
@@ -357757,7 +357784,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220 (double gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357768,6 +357795,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm217.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -357801,7 +357832,12 @@
         "sha256": "2cbd6fe31bd551494084d1bb36c416476ecca271d7cccad1485ce8c7e1dd2806",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm317t-dg",
@@ -357810,7 +357846,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220 (double gauge)",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357821,6 +357857,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The TO-220 metal tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -357854,7 +357894,12 @@
         "sha256": "3999a408bdfe443120d6d93a1701da6feeafc6801650452f874e19d5fc66a319",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm217d2t-tr",
@@ -357863,7 +357908,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357874,6 +357919,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm217.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The large D²PAK tab is output; Figure 1 also identifies the short center termination as output. Table 6 identifies the exact order code and package.",
@@ -357925,6 +357974,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm217.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -357934,7 +357987,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "D²PAK",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -357945,6 +357998,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The large D²PAK tab is output; Figure 1 also identifies the short center termination as output. Table 6 identifies the exact order code and package.",
@@ -357996,6 +358053,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358005,7 +358066,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "TO-220FP",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -358016,6 +358077,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. Figure 1 shows three electrical leads for the fully molded TO-220FP package. Table 6 identifies the exact order code and package.",
@@ -358049,7 +358114,12 @@
         "sha256": "21a35b94313b2042dbe2af10cc484868e22f65a8a6a653620b51be49669af348",
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
+      },
+      "notes": "DS0433 Figures 14–16 provide mechanical outlines for these package variants. Verify the exact package drill and copper lands before enabling PCB placement."
     },
     {
       "id": "st.lm317s-tr",
@@ -358058,7 +358128,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "SOT-223",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -358069,6 +358139,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The separate SOT-223 tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -358124,6 +358198,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
       }
     },
     {
@@ -358133,7 +358211,7 @@
       "category": "Power-management ICs",
       "type": "Positive adjustable linear voltage regulator",
       "package": "SOT-223",
-      "lifecycle": "not-verified",
+      "lifecycle": "active",
       "verificationStatus": "candidate",
       "datasheet": {
         "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
@@ -358144,6 +358222,10 @@
         {
           "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
           "kind": "manufacturer-order-code-table"
+        },
+        {
+          "url": "https://www.st.com/en/power-management/lm317.html",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "evidenceNote": "DS0433 Rev 22 Figure 1 identifies adjust, output and input in lead order. The separate SOT-223 tab is internally tied to pin 2 (output). Table 6 identifies the exact order code and package.",
@@ -358199,6 +358281,10 @@
         "licenseId": "CC0-1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "designStatus": "educational-candidate"
+      },
+      "lifecycleEvidence": {
+        "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
+        "checkedAt": "2026-11-29"
       }
     }
   ],
