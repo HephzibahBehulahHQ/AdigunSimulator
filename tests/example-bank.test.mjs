@@ -124,7 +124,10 @@ test('5 V pushbutton LED reconciles its breadboard, PCB, scope, and fabrication 
  const entry=index.entries.find(item=>item.file==='003-pushbutton-led.adigun.json');
  const project=JSON.parse(await readFile(new URL('../examples/003-pushbutton-led.adigun.json',import.meta.url),'utf8'));
  assert.equal(entry.pcbStatus,'stored');assert.equal(entry.pcbParts,5);assert.equal(entry.pcbPads,12);assert.deepEqual(entry.unmapped,[]);
- for(const view of ['breadboard','schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ for(const view of ['schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ const [switchFitIssue]=projectComponentsForView(project,'breadboard').reconciliationItems;
+ assert.equal(switchFitIssue.reference,'SW1');
+ assert.match(switchFitIssue.reason,/B3F adapter/);
  const getPartPins=id=>findLibraryPart(id)?.pins??[];
  assert.equal(validateBreadboardTopology(project,{getPartPins}).state,'complete');
  const assembly=validateBreadboardAssembly(project,{getPartPins});assert.equal(assembly.state,'complete');assert.equal(assembly.pigtailCount,4);
@@ -478,7 +481,10 @@ test('555 blinker maps all timer pins and its supply bypass to exported PCB pads
 test('555 one-shot maps both trigger contact pairs and produces a single triggered pulse',async()=>{
  const project=JSON.parse(await readFile(new URL('../examples/022-555-monostable.adigun.json',import.meta.url),'utf8'));
  const getPartPins=id=>findLibraryPart(id)?.pins??[];
- for(const view of ['breadboard','schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ for(const view of ['schematic','pcb'])assert.deepEqual(projectComponentsForView(project,view).reconciliationItems,[]);
+ const [switchFitIssue]=projectComponentsForView(project,'breadboard').reconciliationItems;
+ assert.equal(switchFitIssue.reference,'SW1');
+ assert.match(switchFitIssue.reason,/B3F adapter/);
  assert.equal(validateBreadboardTopology(project,{getPartPins}).state,'complete');
  assert.equal(validateBreadboardAssembly(project,{getPartPins}).state,'complete');
  const switchPads=project.pcbFabrication.pads.filter(pad=>pad.reference==='SW1');

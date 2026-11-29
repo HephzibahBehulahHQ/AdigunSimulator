@@ -9,8 +9,8 @@
     "verified": 0,
     "remaining": 1000,
     "byStatus": {
-      "candidate": 12229,
-      "in-review": 39,
+      "candidate": 12209,
+      "in-review": 59,
       "verified": 0,
       "rejected": 0
     }
@@ -85,7 +85,7 @@
       {
         "code": "I",
         "declaredTypes": 24,
-        "partRecords": 0,
+        "partRecords": 20,
         "verifiedRecords": 0,
         "coveredTypes": 0,
         "missingTypes": 24
@@ -472200,463 +472200,203 @@
     },
     {
       "partId": "omron.b3f-1000",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1002",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1002-g",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1005",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1006",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1020",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1022",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1022-g",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1025",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1026",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1050",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1052",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1052-g",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1055",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1056",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1060",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1062",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1062-g",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1070",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "omron.b3f-1072",
-      "currentStatus": "candidate",
-      "readyForHumanReview": false,
+      "currentStatus": "in-review",
+      "readyForHumanReview": true,
       "missingEvidenceCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
         "REVIEWER_IDENTITY",
-        "REVIEW_DATE",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
+        "REVIEW_DATE"
       ],
-      "evidenceBlockerCodes": [
-        "BREADBOARD_COMPATIBILITY",
-        "LIFECYCLE_EVIDENCE",
-        "LIMITS_AND_ALTERNATES",
-        "TRANSLATIONS",
-        "TYPE_CODE",
-        "VERIFIED_EVIDENCE"
-      ]
+      "evidenceBlockerCodes": []
     },
     {
       "partId": "kingbright.sa56-11ewa",

@@ -356899,7 +356899,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -356912,11 +356912,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357005,7 +357009,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1000 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1000 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1000 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1000 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1002",
@@ -357014,7 +357053,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357027,11 +357066,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357120,7 +357163,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1002 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1002 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1002 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1002 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1002-g",
@@ -357129,7 +357207,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357142,11 +357220,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357235,7 +357317,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1002-G tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1002-G Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1002-G bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1002-G pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1005",
@@ -357244,7 +357361,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357257,11 +357374,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357350,7 +357471,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1005 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1005 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1005 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1005 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1006",
@@ -357359,7 +357515,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357372,11 +357528,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357465,7 +357625,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1006 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1006 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1006 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1006 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1020",
@@ -357474,7 +357669,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357487,11 +357682,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357580,7 +357779,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1020 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1020 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1020 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1020 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1022",
@@ -357589,7 +357823,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357602,11 +357836,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357695,7 +357933,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1022 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1022 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1022 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1022 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1022-g",
@@ -357704,7 +357977,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357717,11 +357990,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357810,7 +358087,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1022-G tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1022-G Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1022-G bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1022-G pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1025",
@@ -357819,7 +358131,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357832,11 +358144,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -357925,7 +358241,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1025 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1025 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1025 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1025 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1026",
@@ -357934,7 +358285,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -357947,11 +358298,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -358040,7 +358395,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1026 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1026 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1026 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1026 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1050",
@@ -358049,7 +358439,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358062,11 +358452,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, projected plunger",
@@ -358155,7 +358549,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1050 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1050 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1050 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1050 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1052",
@@ -358164,7 +358593,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358177,11 +358606,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, projected plunger",
@@ -358270,7 +358703,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1052 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1052 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1052 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1052 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1052-g",
@@ -358279,7 +358747,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358292,11 +358760,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, projected plunger",
@@ -358385,7 +358857,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1052-G tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1052-G Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1052-G bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1052-G pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1055",
@@ -358394,7 +358901,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358407,11 +358914,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, projected plunger",
@@ -358500,7 +359011,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1055 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1055 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1055 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1055 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1056",
@@ -358509,7 +359055,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358522,11 +359068,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, projected plunger",
@@ -358615,7 +359165,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1056 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1056 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1056 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1056 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1060",
@@ -358624,7 +359209,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358637,11 +359222,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -358730,7 +359319,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1060 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1060 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1060 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1060 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1062",
@@ -358739,7 +359363,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358752,11 +359376,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -358845,7 +359473,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1062 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1062 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1062 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1062 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1062-g",
@@ -358854,7 +359517,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358867,11 +359530,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -358960,7 +359627,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1062-G tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1062-G Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1062-G bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1062-G pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1070",
@@ -358969,7 +359671,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -358982,11 +359684,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -359075,7 +359781,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1070 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1070 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1070 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1070 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "omron.b3f-1072",
@@ -359084,7 +359825,7 @@
       "category": "Switches and electromechanical devices",
       "type": "Tactile momentary switch",
       "lifecycle": "active",
-      "verificationStatus": "candidate",
+      "verificationStatus": "in-review",
       "datasheet": {
         "url": "https://components.omron.com/us-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf",
         "title": "Omron B3F tactile switch datasheet A070-E1",
@@ -359097,11 +359838,15 @@
         {
           "url": "https://components.omron.com/sg-en/products/switches/B3F",
           "kind": "manufacturer-model-list-and-production-status"
+        },
+        {
+          "url": "https://components.omron.com/sg-en/products/switches/B3F",
+          "kind": "manufacturer-order-code-lifecycle-table"
         }
       ],
       "simulationModel": {
         "status": "not-modelled",
-        "reason": "Exact contact and bounce behavior has not been qualified."
+        "reason": "Studio supports a settled DC series-resistor fixture. Contact bounce, transient switching, and lifetime are outside its scope."
       },
       "evidenceNote": "library/evidence/omron.b3f-switches.md",
       "package": "6 × 6 mm four-terminal through-hole switch, flat plunger",
@@ -359190,7 +359935,42 @@
           "value": 5,
           "unit": "ms"
         }
-      ]
+      ],
+      "lifecycleEvidence": {
+        "sourceUrl": "https://components.omron.com/sg-en/products/switches/B3F",
+        "checkedAt": "2026-11-29"
+      },
+      "typeCode": "I20",
+      "modelStatus": "not-modelled",
+      "breadboard": {
+        "compatible": false,
+        "adapter": "Verify a B3F adapter maps the 6.5 × 4.5 mm lead pattern to breadboard holes, then check contact continuity.",
+        "operatingLimits": [
+          "Observe the exact variant’s resistive load ratings."
+        ]
+      },
+      "warnings": [
+        "Check the two internally common terminal pairs and the specified resistive load range before assembly."
+      ],
+      "alternates": [],
+      "translations": {
+        "en": {
+          "name": "B3F-1072 tactile pushbutton",
+          "description": "Four-terminal through-hole momentary switch."
+        },
+        "de": {
+          "name": "B3F-1072 Kurzhubtaster",
+          "description": "Bedrahteter Momenttaster mit vier Anschlüssen."
+        },
+        "yo": {
+          "name": "B3F-1072 bọ́tìnì ìtẹ̀",
+          "description": "Yíyípadà oníẹsẹ̀ mẹ́rin tó ń ṣiṣẹ́ nígbà tí a bá tẹ̀ ẹ́."
+        },
+        "pcm": {
+          "name": "B3F-1072 pushbutton",
+          "description": "Four-pin through-hole switch wey close when you press am."
+        }
+      }
     },
     {
       "id": "kingbright.sa56-11ewa",
