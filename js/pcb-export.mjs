@@ -11,20 +11,23 @@ import { findNativeStAdjustableRegulator } from "./native-st-adjustable-regulato
 const round = (value) => Number(Number(value).toFixed(6)).toString();
 const gerberCoord = (value) => String(Math.round(value * 1_000_000)).padStart(10,"0");
 const pointEqual = (a,b) => Array.isArray(b) && b.length === 2 && b.every(Number.isFinite) && Math.hypot(a.xMm-b[0],a.yMm-b[1]) <= 0.001;
-function matchesD2pakFootprint(pads, lands, rotation) {
-  const tab = pads.find(pad => pad.pin === "2");
-  if (!tab || pads.length !== lands.length) return false;
+function matchesSourceLands(pads, lands, rotation) {
+  const origin = lands[0];
+  const anchor = pads.find(pad => pad.pin === origin.number);
+  if (!anchor || pads.length !== lands.length) return false;
   const quarterTurns = rotation / 90;
   return lands.every(land => {
     const pad = pads.find(item => item.pin === land.number && item.number === land.number);
     if (pad?.technology !== "smd" || pad.shape !== land.shape || pad.copperRects !== undefined) return false;
     let { xMm, yMm, widthMm, heightMm } = land;
+    xMm -= origin.xMm;
+    yMm -= origin.yMm;
     for (let turn = 0; turn < quarterTurns; turn++) {
       [xMm, yMm] = [-yMm, xMm];
       [widthMm, heightMm] = [heightMm, widthMm];
     }
     return pad.widthMm === widthMm && pad.heightMm === heightMm
-      && pointEqual(pad, [tab.xMm + xMm, tab.yMm + yMm]);
+      && pointEqual(pad, [anchor.xMm + xMm, anchor.yMm + yMm]);
   });
 }
 function segmentHitsRect(a,b,rect,padding=0){
@@ -99,16 +102,16 @@ export function validatePcbFabrication(project) {
     const isPhysical = partIds.has(component.instanceId);
     const triac = findNativeStTriac(component.libraryId);
     const regulator = findNativeStAdjustableRegulator(component.libraryId);
-    const d2pak = triac ?? (regulator?.package === "D²PAK" ? regulator : null);
-    if (isPhysical && d2pak) {
+    const sourcePart = triac ?? regulator;
+    if (isPhysical && sourcePart) {
       const part = parts.find(item => item.instanceId === component.instanceId);
       const rotation = part.rotationDeg ?? 0;
       const lands = pcb.pads.filter(pad => pad.instanceId === component.instanceId);
-      if (part.footprint !== d2pak.package || part.technology !== "smd" ||
+      if (part.footprint !== sourcePart.package || part.technology !== "smd" ||
           (Number.isInteger(rotation) && rotation >= 0 && rotation < 360 && rotation % 90 === 0 &&
-          !matchesD2pakFootprint(lands, d2pak.footprint.pads, rotation))) {
+          !matchesSourceLands(lands, sourcePart.footprint.pads, rotation))) {
         const tab = triac ? "A2" : "OUT";
-        errors.push(`PCB footprint for ${component.reference} differs from the source-backed D²PAK land pattern. Restore the three numbered lands, including ${tab} on the tab.`);
+        errors.push(`PCB footprint for ${component.reference} differs from the source-backed ${sourcePart.package} land pattern. Restore the numbered lands, including ${tab} on the tab.`);
       }
     }
     if (isPhysical) for (const pin of (project.nets ?? []).flatMap((net) => net.endpoints ?? []).filter((endpoint) => endpoint.startsWith(component.instanceId + ":")).map((endpoint) => endpoint.split(":")[1])) {

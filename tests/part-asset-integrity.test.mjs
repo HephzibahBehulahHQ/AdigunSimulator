@@ -396,6 +396,34 @@ test("ST D²PAK regulator test coupon exports the OUT tab geometry", async () =>
   assert.match(altered.drc.errors.join("\n"), /including OUT on the tab/);
 });
 
+test("ST SOT-223 regulator exports both output lands on one routed net", async () => {
+  const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
+  for (const id of ["st.lm317s-tr", "st.lm317bs-tr"]) {
+    let project = addComponent(createEmptyProject(), id);
+    const [{ instanceId }] = project.components;
+    project = connectPins(project, `${instanceId}:2`, `${instanceId}:4`);
+    const [{ id: netId }] = project.nets;
+    const outputPads = project.pcbFabrication.pads.filter(pad => pad.netId === netId);
+    assert.deepEqual(outputPads.map(pad => pad.number), ["2", "4"]);
+    project.pcbFabrication.routes.push({
+      netId, layer: "F.Cu", widthMm: 0.25,
+      pointsMm: outputPads.map(({ xMm, yMm }) => [xMm, yMm])
+    });
+    const preview = renderPcbPreviewSvg(project);
+    for (const pin of ["2", "4"]) {
+      assert.ok(preview.includes(`data-pcb-pad="${instanceId}:${pin}" data-pcb-net="${netId}"`));
+    }
+    const exported = exportPcbFabrication(project);
+    assert.equal(exported.status, "passed", exported.drc.errors.join("\n"));
+    assert.match(exported.files["board-F_Cu.gbr"], /R,3\.3X1\.5/);
+    assert.match(exported.files["board-F_Cu.gbr"], /R,1\.2X1\.5/);
+    project.pcbFabrication.pads.find(pad => pad.pin === "1").xMm -= 0.5;
+    const altered = exportPcbFabrication(project);
+    assert.equal(altered.status, "blocked");
+    assert.match(altered.drc.errors.join("\n"), /source-backed SOT-223 land pattern/);
+  }
+});
+
 test("BCP SOT223 copper assets preserve both routed collector pads in the native PCB format", async () => {
   const load = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
   const ledger = await load("../library/parts-ledger.json");
