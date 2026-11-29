@@ -1122,11 +1122,11 @@ test("ST L78 surface-mount variants preserve the sourced ground tab across nativ
   }
 });
 
-test("ST L78 surface-mount variants run the DS0422 nominal DC fixture", async () => {
+test("ST L78 variants run the DS0422 nominal DC fixture", async () => {
   const { addComponent, connectPins, createEmptyProject } = await import("../js/core.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
-  const variants = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/l78.pdf") && row.footprintAsset);
-  assert.equal(variants.length, 17);
+  const variants = MANUFACTURER_PART_RECORDS.filter(row => row.datasheet?.url.endsWith("/l78.pdf"));
+  assert.equal(variants.length, 68);
   for (const { id, ratings: [{ value: output }] } of variants) {
     let project = createEmptyProject();
     for (const part of [id, "power.dc-source", "ground.signal", "passive.resistor"]) {
