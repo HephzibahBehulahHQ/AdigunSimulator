@@ -26,4 +26,16 @@ These models are candidates for SOIC signal-integrity checks. Package parasitics
 
 All three IBIS files declare 0.8 V low and 2.0 V high for D, DE, and RE, matching the digital logic input boundaries in TI’s recommended operating conditions. Their driver waveforms use a single output loaded through 27 Ω to 2.55 V. The last typical high and low samples are respectively 3.586 V and 1.544 V for SLLC149, 3.545 V and 1.607 V for SLLC222, and 3.586 V and 1.515 V for SLLC221. These are single-ended fixture results. The 54 Ω differential limit in Figure 7-1 requires a two-output test.
 
-The bus I/O entries specify single-ended input limits. TI’s receiver thresholds use the differential voltage between A and B. The driver and receiver waveform tables describe pad transitions under their fixture loads. Enable-to-output timing requires a controlled DE or RE transition and the timing fixture in the datasheet. Differential output, receiver switching, and enable timing remain unqualified for Studio.
+The bus I/O entries specify single-ended input limits. TI’s receiver thresholds use the differential voltage between A and B. The driver and receiver waveform tables describe pad transitions under their fixture loads. Enable-to-output timing requires a controlled DE or RE transition and the timing fixture in the datasheet. Receiver switching and enable timing remain unqualified for Studio.
+
+## 54 Ω differential DC check
+
+The three vendor archives gave identical load-line results from their driver DC tables. The calculation placed a 54 Ω resistor between one asserted high output and one asserted low output. It interpolated the pull-up and pull-down voltage drops at the same trial current, then found the current where the supply minus both drops equaled the resistor drop. All roots were within the tabulated current range.
+
+| IBIS column | Supply | Calculated differential |
+| --- | ---: | ---: |
+| Typical | 5.0 V | 2.070536 V |
+| Minimum | 4.5 V | 1.692547 V |
+| Maximum | 5.5 V | 2.458165 V |
+
+All three calculated columns exceed the datasheet’s 1.5 V minimum for the 54 Ω load in Table 6.6 and Figure 7-1. This check uses the DC buffer tables and ideal interconnect. Package resistance, external common-mode tests, dynamic behavior, receiver operation, and Studio runtime qualification remain outside its scope.
