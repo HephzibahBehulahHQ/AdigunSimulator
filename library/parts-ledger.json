@@ -358286,6 +358286,162 @@
         "sourceUrl": "https://www.st.com/en/power-management/lm317.html",
         "checkedAt": "2026-11-29"
       }
+    },
+    {
+      "id": "st.lm217ld13tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM217LD13TR",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "SO-8",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in SO-8, supplied as tape and reel.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
+    },
+    {
+      "id": "st.lm217lz-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM217LZ-TR",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "TO-92",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as tape and reel.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
+    },
+    {
+      "id": "st.lm317ld13tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317LD13TR",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "SO-8",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in SO-8, supplied as tape and reel.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
+    },
+    {
+      "id": "st.lm317lz",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317LZ",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "TO-92",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as bag.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
+    },
+    {
+      "id": "st.lm317lz-ap",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317LZ-AP",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "TO-92",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as ammopack.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
+    },
+    {
+      "id": "st.lm317lz-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317LZ-TR",
+      "category": "Power-management ICs",
+      "type": "Low-current positive adjustable linear voltage regulator",
+      "package": "TO-92",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+        "title": "STMicroelectronics DocID2168, LM217L and LM317L",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317l.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DocID2168 Rev 7 Table 1 lists this exact order code in TO-92, supplied as tape and reel.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
