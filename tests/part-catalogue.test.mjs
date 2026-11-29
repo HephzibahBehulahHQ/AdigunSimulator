@@ -622,8 +622,8 @@ test("Native Coilcraft XGL order codes preserve pin identities and sourced coppe
   const { renderSchematicSymbol } = await import("../js/schematic-symbols.mjs");
   const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
   const { readFile } = await import("node:fs/promises");
-  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0|60[236]0|7015|7030|1060) surface mount$/.test(row.package));
-  assert.equal(rows.length, 168);
+  const rows = MANUFACTURER_PART_RECORDS.filter(row => /^XGL(?:40[23]0|50[35]0|60[236]0|7015|7030|1060|1010|1313) surface mount$/.test(row.package));
+  assert.equal(rows.length, 196);
   for (const row of rows) {
     const project = parseProject(serializeProject(addComponent(createEmptyProject(), row.id)));
     const [instance] = project.components;
@@ -631,7 +631,7 @@ test("Native Coilcraft XGL order codes preserve pin identities and sourced coppe
     assert.deepEqual(findLibraryPart(row.id).footprint.packageOutline, asset.packageOutline);
     assert.equal(project.pcbFabrication.parts[0].manufacturerPartNumber, row.manufacturerPartNumber);
     assert.deepEqual(project.pcbFabrication.pads.map(pad => [pad.pin, pad.number]), Object.entries(row.footprintPadMap));
-    const [originX, originY] = row.package === "XGL1060 surface mount" ? [10, 15] : [5, 5];
+    const [originX, originY] = asset.packageOutline.widthMm >= 10 ? [10, 15] : [5, 5];
     for (const [index, pad] of project.pcbFabrication.pads.entries()) {
       assert.deepEqual([pad.xMm, pad.yMm, pad.widthMm, pad.heightMm],
         [originX + asset.pads[index].xMm, originY + asset.pads[index].yMm, asset.padPattern.widthMm, asset.padPattern.heightMm]);

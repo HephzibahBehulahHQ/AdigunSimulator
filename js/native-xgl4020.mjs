@@ -11,6 +11,8 @@ import xgl6020Land from "../library/assets/footprints/coilcraft.xgl6020-550mec/f
 import xgl7015Land from "../library/assets/footprints/coilcraft.xgl7015-201mec/footprint.json" with { type: "json" };
 import xgl7030Land from "../library/assets/footprints/coilcraft.xgl7030-241mec/footprint.json" with { type: "json" };
 import xgl1060Land from "../library/assets/footprints/coilcraft.xgl1060-102mec/footprint.json" with { type: "json" };
+import xgl1010Land from "../library/assets/footprints/coilcraft.xgl1010-271med/footprint.json" with { type: "json" };
+import xgl1313Land from "../library/assets/footprints/coilcraft.xgl1313-152med/footprint.json" with { type: "json" };
 
 const pins = Object.freeze(["1", "2"]);
 const lands = new Map([
@@ -23,7 +25,9 @@ const lands = new Map([
   ["XGL6020 surface mount", xgl6020Land],
   ["XGL7015 surface mount", xgl7015Land],
   ["XGL7030 surface mount", xgl7030Land],
-  ["XGL1060 surface mount", xgl1060Land]
+  ["XGL1060 surface mount", xgl1060Land],
+  ["XGL1010 surface mount", xgl1010Land],
+  ["XGL1313 surface mount", xgl1313Land]
 ]);
 const xgl5030TallWindings = new Set(["550", "181", "351", "401", "521", "601", "651", "821"]);
 // Document 267-2. The 420 winding does not establish a model for the 400 winding.
