@@ -60,13 +60,24 @@ test('breadboard, schematic, and PCB print paths use a clean clone of the active
   const removed=[],nodes=[],events=new Map();let printed=0;
   const node=()=>({style:{},children:[],append(...xs){this.children.push(...xs);},remove(){removed.push(this);},querySelectorAll:()=>[{remove(){removed.push('ghost');}}]});
   const scene=node();scene.cloneNode=deep=>{assert.equal(deep,true);const n=node();nodes.push(n);return n;};
-  const document={querySelector:s=>s.includes('canvas-scene')?scene:null,createElement:()=>node(),body:node()};
+  const list={...node(),id:'view-reconciliation-items',textContent:'Q1: Use a D²PAK breakout',
+    cloneNode(){return {...this,removeAttribute(name){delete this[name];}};}};
+  const reconciliation={hidden:false,querySelector:s=>s.endsWith('-summary')?{textContent:'Reconciliation needed (1)'}:list};
+  const document={querySelector:s=>s.includes('canvas-scene')?scene:s==='#view-reconciliation'?reconciliation:null,createElement:()=>node(),body:node()};
   const window={addEventListener:(n,f)=>events.set(n,f),removeEventListener:n=>events.delete(n),print:()=>printed++};
   const project=createEmptyProject(),before=serializeProject(project);
   for(const view of ['breadboard','schematic','pcb']){
+    reconciliation.hidden=view!=='breadboard';
     printProjectView({document,window,project,view,viewLabel:view});
     assert.equal(nodes.at(-1).style.transform,'none');assert.equal(scene.style.transform,undefined);
     const sheet=document.body.children.at(-1);assert.equal(sheet.id,'project-print');assert.equal(sheet.children[2].className,`print-canvas ${view}`);
+    assert.equal(sheet.children.length,view==='breadboard'?5:3);
+    if(view==='breadboard'){
+      assert.equal(sheet.children[3].textContent,'Reconciliation needed (1)');
+      assert.equal(sheet.children[4].textContent,list.textContent);
+      assert.equal(sheet.children[4].id,undefined);
+      assert.equal(list.id,'view-reconciliation-items');
+    }
     assert.ok(sheet.children[1].textContent.includes('AdigunSimulator'));events.get('afterprint')();assert.ok(removed.includes(sheet));
   }
   assert.equal(printed,3);assert.equal(serializeProject(project),before);
