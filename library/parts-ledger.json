@@ -246656,7 +246656,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.04,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 0.66,
+          "maximum": 0.78,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-111mec",
@@ -246722,7 +246737,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.11,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 1.4,
+          "maximum": 1.7,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-251mec",
@@ -246788,7 +246818,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.25,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 2.5,
+          "maximum": 3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-331mec",
@@ -246854,7 +246899,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.33,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 3,
+          "maximum": 3.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-471mec",
@@ -246920,7 +246980,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.47,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 4.2,
+          "maximum": 5.1,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-601mec",
@@ -246986,7 +247061,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.6,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 5.1,
+          "maximum": 5.9,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-821mec",
@@ -247052,7 +247142,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 0.82,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 7.7,
+          "maximum": 8.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-102mec",
@@ -247118,7 +247223,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 1,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 8.2,
+          "maximum": 9,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-152mec",
@@ -247184,7 +247304,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 1.5,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 13,
+          "maximum": 14.3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-222mec",
@@ -247250,7 +247385,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 2.2,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 19.5,
+          "maximum": 21.5,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-332mec",
@@ -247316,7 +247466,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 3.3,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 30.8,
+          "maximum": 34,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-472mec",
@@ -247382,7 +247547,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 4.7,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 43,
+          "maximum": 47.3,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-562mec",
@@ -247448,7 +247628,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 5.6,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 48.7,
+          "maximum": 53.6,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-682mec",
@@ -247514,7 +247709,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 6.8,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 63.6,
+          "maximum": 70,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl4020-822mec",
@@ -247580,7 +247790,22 @@
       "breadboard": {
         "compatible": false,
         "adapter": "Use a documented breakout that maps both XGL4020 terminals to breadboard holes."
-      }
+      },
+      "ratings": [
+        {
+          "name": "Inductance",
+          "typical": 8.2,
+          "unit": "µH",
+          "conditions": "±20% tolerance at 1 MHz, 0.1 Vrms, and 0 A DC bias"
+        },
+        {
+          "name": "DC resistance",
+          "typical": 71,
+          "maximum": 78.1,
+          "unit": "mΩ",
+          "conditions": "Measured at 25 °C"
+        }
+      ]
     },
     {
       "id": "coilcraft.xgl5030-550mec",
