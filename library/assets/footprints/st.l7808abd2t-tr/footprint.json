@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "kind": "educational-smd-footprint",
+  "partId": "st.l7808abd2t-tr",
+  "package": "D²PAK",
+  "view": "top",
+  "units": "mm",
+  "packageOutline": {
+    "sourceUrl": "https://www.st.com/resource/en/datasheet/l78.pdf",
+    "drawing": "ST DS0422 Rev 38 Figures 2 and 46, Footprint_0079457."
+  },
+  "pads": [
+    {
+      "number": "1",
+      "xMm": -2.54,
+      "yMm": 10.275,
+      "widthMm": 1.6,
+      "heightMm": 3.5,
+      "shape": "rectangle"
+    },
+    {
+      "number": "2",
+      "xMm": 0,
+      "yMm": 0,
+      "widthMm": 12.2,
+      "heightMm": 9.75,
+      "shape": "rectangle"
+    },
+    {
+      "number": "3",
+      "xMm": 2.54,
+      "yMm": 10.275,
+      "widthMm": 1.6,
+      "heightMm": 3.5,
+      "shape": "rectangle"
+    }
+  ],
+  "orientation": "Top view with the ground tab above the input and output leads.",
+  "limitations": [
+    "Review thermal copper and package-body fit for the actual assembly."
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
