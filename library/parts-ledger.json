@@ -357590,6 +357590,266 @@
         "sourceUrl": "https://www.st.com/en/thyristors-scr-and-ac-switches/t1635.html",
         "checkedAt": "2026-11-29"
       }
+    },
+    {
+      "id": "st.lm217t",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM217T",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317t",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317T",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317bt",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317BT",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220 (single gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm217t-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM217T-DG",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220 (double gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317t-dg",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317T-DG",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220 (double gauge)",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm217d2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM217D2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317d2t-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317D2T-TR",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "D²PAK",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317p",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317P",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "TO-220FP",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317s-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317S-TR",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "SOT-223",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
+    },
+    {
+      "id": "st.lm317bs-tr",
+      "manufacturer": "STMicroelectronics",
+      "manufacturerPartNumber": "LM317BS-TR",
+      "category": "Power-management ICs",
+      "type": "Positive adjustable linear voltage regulator",
+      "package": "SOT-223",
+      "lifecycle": "not-verified",
+      "verificationStatus": "candidate",
+      "datasheet": {
+        "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+        "title": "STMicroelectronics DS0433, LM217 and LM317 adjustable voltage regulators",
+        "accessedAt": "2026-11-29"
+      },
+      "manufacturerSources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/lm317.pdf",
+          "kind": "manufacturer-order-code-table"
+        }
+      ],
+      "evidenceNote": "DS0433 Rev 22 Table 6 identifies this order code and package variant.",
+      "simulationModel": {
+        "status": "not-modelled",
+        "reason": "The exact regulator model and native terminal mappings require qualification."
+      }
     }
   ],
   "lastUpdated": "2026-11-13"
