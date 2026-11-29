@@ -9,7 +9,7 @@
     "manufacturerRecordsReadyForHumanReview": 13,
     "manufacturerRecordsWithSymbolAssets": 1787,
     "manufacturerRecordsWithFootprintAssets": 1742,
-    "manufacturerRecordsWithSupportedRuntimeModels": 42,
+    "manufacturerRecordsWithSupportedRuntimeModels": 44,
     "byKind": {
       "generic-or-virtual-definition": 289,
       "software-instruction": 25,
@@ -851584,8 +851584,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217L/LM317L resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317l.pdf"
@@ -851616,7 +851618,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
@@ -851778,8 +851781,10 @@
         "pcb": true
       },
       "simulationModel": {
-        "status": "not-modelled",
-        "reason": "The low-current variant's pin mapping and operating range need separate qualification."
+        "id": "st-adjustable-regulator-dc",
+        "status": "supported",
+        "scope": "Nominal ST LM217L/LM317L resistive-divider DC fixture at 25 °C",
+        "sourceUrl": "https://www.st.com/resource/en/datasheet/lm317l.pdf"
       },
       "sources": [
         "https://www.st.com/resource/en/datasheet/lm317l.pdf"
@@ -851810,7 +851815,8 @@
           "VERIFIED_EVIDENCE"
         ],
         "footprintEvidence": "educational-candidate",
-        "simulation": "not-modelled"
+        "simulation": "not-modelled",
+        "supportedRuntimeModel": true
       }
     },
     {
