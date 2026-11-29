@@ -359325,7 +359325,16 @@
               "diametralLeadClearanceMm": 0.146,
               "residualAnnularRingMm": 0.26,
               "nominalCopperGapMm": 0.39,
-              "assumptions": "Subtract 0.075 mm hole registration from the concentric ring at the maximum hole diameter. Copper etch tolerance, relative lead and hole position, and insertion fit are outside this screen."
+              "assumptions": "Subtract 0.075 mm hole registration from the concentric ring at the maximum hole diameter. Copper etch tolerance, relative lead and hole position, and insertion fit are outside this screen.",
+              "positionScreen": {
+                "status": "fails-conservative-straight-insertion-screen",
+                "perHolePositionToleranceMm": 0.075,
+                "maximumOuterHoleSpanMm": 5.23,
+                "minimumOuterLeadSpanMm": 4.95,
+                "requiredPerLeadOffsetMm": 0.14,
+                "availablePerLeadOffsetMm": 0.09,
+                "scope": "Aligned rigid leads in circular holes. The outer-pin pair alone exceeds the allowed offset under the combined dimensional limits. No lead forming or fit test is assumed."
+              }
             }
           }
         }
