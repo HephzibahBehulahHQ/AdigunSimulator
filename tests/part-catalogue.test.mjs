@@ -772,7 +772,7 @@ test("Kingbright display placement preserves pin polarity and rejects split comm
       asset.pads.map(pad => [pad.number, 10 + pad.xMm, 10 + pad.yMm, 1]));
     assert.equal(projectComponentsForView(project, "pcb").components[0].instanceId, instance.instanceId);
     assert.match(projectComponentsForView(project, "breadboard").reconciliationItems[0].reason, /15\.24 mm row spacing/);
-    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "DISPLAY_MODEL_UNAVAILABLE"));
+    assert.ok(runProjectAnalysis(project).errors.some(error => error.code === "DISPLAY_FIXTURE_WIRING"));
     let split = project;
     for (const [a, b] of [[3, 2], [8, 9]]) {
       const startPad = instance.instanceId + ":" + a;
@@ -804,4 +804,34 @@ test("Kingbright display bodies fit the default PCB and older overlaps fail expo
     pad.yMm += 2;
   }
   assert.match(validatePcbFabrication(project).errors.join(" "), /bodies overlap/);
+});
+
+test("Kingbright DC fixture checks polarity and the datasheet point for all variants", async () => {
+  const { addComponent, connectPins, createEmptyProject, updateComponent } = await import("../js/core.mjs");
+  const { runProjectAnalysis } = await import("../js/analysis-dispatch.mjs");
+  for (const [suffix, resistance, vf] of [["ewa", 310, 1.9], ["srwa", 320, 1.8], ["gwa", 300, 2], ["ywa", 305, 1.95]]) {
+    for (const prefix of ["sa", "sc"]) {
+      let project = createEmptyProject();
+      for (const id of ["power.dc-source", "passive.resistor", "kingbright." + prefix + "56-11" + suffix, "ground.signal"]) {
+        project = addComponent(project, id);
+      }
+      const [source, load, display, ground] = project.components.map(component => component.instanceId);
+      project = updateComponent(project, source, { value: "5 V" });
+      project = updateComponent(project, load, { value: resistance + " Ω" });
+      const anode = prefix === "sa" ? "3" : "7";
+      const cathode = prefix === "sa" ? "7" : "8";
+      const wire = (a, k) => [[source + ":+", load + ":1"], [load + ":2", display + ":" + a],
+        [display + ":" + k, source + ":-"], [source + ":-", ground + ":0"]]
+        .reduce((fixture, [from, to]) => connectPins(fixture, from, to), project);
+      const correct = wire(anode, cathode);
+      const result = runProjectAnalysis(correct);
+      assert.equal(result.state, "complete", result.message);
+      assert.equal(result.result.segment, "A");
+      assert.equal(result.result.forwardVoltageV, vf);
+      assert.ok(Math.abs(result.result.currentA - 0.01) < 1e-12);
+      assert.equal(result.scopeDcRecording.nodes[result.scopeDcRecording.preferredNet], vf);
+      assert.equal(runProjectAnalysis(wire(cathode, anode)).errors[0].code, "DISPLAY_FIXTURE_POLARITY");
+      assert.equal(runProjectAnalysis(updateComponent(correct, load, { value: "10 Ω" })).errors[0].code, "DISPLAY_FIXTURE_TEST_POINT");
+    }
+  }
 });

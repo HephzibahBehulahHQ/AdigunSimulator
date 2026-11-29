@@ -10,7 +10,7 @@ Continue in source-backed batches. Attach exact pin and package evidence, retain
 
 ## Sourcing coverage after the Kingbright display batch
 
-The ledger contains 12,160 manufacturer records. It has 12,158 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,747 with symbol assets, 1,730 with footprint assets, and 24 with supported runtime models across the ideal single-byte EEPROM and settled B3F DC fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
+The ledger contains 12,160 manufacturer records. It has 12,158 candidates, two in review and zero independently verified parts. The JSON inventory reports 13 records meeting the evidence check for human review across statuses, 1,747 with symbol assets, 1,730 with footprint assets, and 32 with supported runtime models across the ideal single-byte EEPROM, settled B3F DC, and nominal Kingbright segment fixtures. The CSV marks those runtime models on the corresponding rows. Asset counts alone do not establish native placement or validated simulation.
 
 | Directive family | Target | Ledger records |
 | --- | ---: | ---: |
