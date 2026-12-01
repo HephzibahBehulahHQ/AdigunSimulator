@@ -1920,7 +1920,6 @@ function setWorkspacePanel(side, open) {
   panel.classList.toggle("collapsed", !open);
   $("#workspace").classList.toggle(`${side}-panel-closed`, !open);
   $$(`[data-panel-toggle="${side}"]`).forEach(button => button.setAttribute("aria-expanded", String(Boolean(open))));
-  $(".studio-chrome-menu [value=\"" + (side === "left" ? "library" : "properties") + "\"]").checked = Boolean(open);
   if (!open && panel.contains(document.activeElement)) $(`[data-panel-toggle="${side}"]`).focus();
 }
 
@@ -2861,38 +2860,3 @@ projectSession.install(window, { onLeave: (event) => {
   if (!event.persisted) canvasResizeObserver.disconnect();
 } });
 mountStudioNavigation(loadExample);
-
-const chromeMenu = $(".studio-chrome-menu");
-const chromeChoices = [...chromeMenu.querySelectorAll('input[type="checkbox"]')];
-const studioShell = $("#studio-shell");
-const syncStudioChrome = () => {
-  studioShell.dataset.hiddenChrome = chromeChoices
-    .filter(choice => !choice.checked && !["library", "properties"].includes(choice.value))
-    .map(choice => choice.value).join(" ");
-};
-chromeMenu.addEventListener("change", event => {
-  const choice = event.target;
-  if (choice.value === "library") setWorkspacePanel("left", choice.checked);
-  if (choice.value === "properties") setWorkspacePanel("right", choice.checked);
-  syncStudioChrome();
-});
-chromeMenu.addEventListener("click", event => {
-  const button = event.target.closest("[data-chrome-all]");
-  if (!button) return;
-  const visible = button.dataset.chromeAll === "restore";
-  for (const choice of chromeChoices) choice.checked = visible;
-  setWorkspacePanel("left", visible);
-  setWorkspacePanel("right", visible);
-  syncStudioChrome();
-  chromeMenu.open = false;
-});
-const chromeRows = [$(".identity-header"), $(".command-bar")];
-const measureStudioChrome = () => {
-  const shellTop = studioShell.getBoundingClientRect().top;
-  const chromeBottom = Math.max(12, ...chromeRows.filter(row => row.getClientRects().length).map(row => row.getBoundingClientRect().bottom - shellTop));
-  studioShell.style.setProperty("--studio-tools-top", `${chromeBottom + 6}px`);
-};
-const chromeObserver = new ResizeObserver(measureStudioChrome);
-for (const row of chromeRows) chromeObserver.observe(row);
-setWorkspacePanel("left", false);
-setWorkspacePanel("right", false);
