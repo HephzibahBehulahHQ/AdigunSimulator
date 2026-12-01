@@ -904,3 +904,6 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 @keyframes overview-arrive { from { opacity: .6; transform: translateY(.5rem); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 720px) { .overview-hero, .overview-grid { grid-template-columns: 1fr; } .overview-hero { min-height: auto; } }
 @media (prefers-reduced-motion: reduce) { .overview-reveal { animation: none; } }
+
+#canvasControlsToggle{position:fixed;left:12px;bottom:54px;z-index:90;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:var(--navy-2);color:var(--ivory)}
+#studio-shell.canvas-controls-hidden :is(.studio-back-link,.identity-header,.command-bar,.library-panel,.inspector-panel,.workspace-navigation,.overview-row,.output-panel,.tutorial-companion,.scope-launcher,#bot,footer){visibility:hidden!important}

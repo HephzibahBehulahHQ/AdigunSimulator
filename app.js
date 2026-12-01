@@ -2860,3 +2860,10 @@ projectSession.install(window, { onLeave: (event) => {
   if (!event.persisted) canvasResizeObserver.disconnect();
 } });
 mountStudioNavigation(loadExample);
+
+const canvasControlsToggle = $("#canvasControlsToggle");
+canvasControlsToggle.addEventListener("click", () => {
+  const hidden = $("#studio-shell").classList.toggle("canvas-controls-hidden");
+  canvasControlsToggle.setAttribute("aria-pressed", String(hidden));
+  canvasControlsToggle.textContent = hidden ? "Show canvas controls" : "Hide canvas controls";
+});
