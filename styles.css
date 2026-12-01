@@ -904,3 +904,49 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 @keyframes overview-arrive { from { opacity: .6; transform: translateY(.5rem); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 720px) { .overview-hero, .overview-grid { grid-template-columns: 1fr; } .overview-hero { min-height: auto; } }
 @media (prefers-reduced-motion: reduce) { .overview-reveal { animation: none; } }
+
+@media screen {
+  #studio-shell:has(#workspace:not([hidden])) { --studio-tools-top: 145px; --studio-glass: color-mix(in srgb, var(--navy-2) 94%, transparent); position: relative; }
+  #studio-shell:has(#workspace:not([hidden])) #studio-content { overflow: hidden; }
+  #studio-shell:has(#workspace:not([hidden])) .studio-back-link { position: absolute; z-index: 18; left: 12px; bottom: 12px; border-radius: 8px; }
+  #studio-shell:has(#workspace:not([hidden])) :is(.identity-header,.command-bar) { position: relative; z-index: 15; width: auto; margin: 8px 12px 0; border: 1px solid var(--border); border-radius: 9px; }
+  #studio-shell:has(#workspace:not([hidden])) .command-bar { z-index: 17; }
+  #studio-shell #workspace:not([hidden]) { position: absolute; inset: 0; display: block; min-height: 0; padding: 0; pointer-events: none; }
+  #workspace .canvas-area { position: absolute; inset: 0; display: block; pointer-events: none; }
+  #workspace .canvas-area > #design-canvas {
+    position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%;
+    min-height: 0; aspect-ratio: auto; border: 0; border-radius: 0; pointer-events: auto;
+  }
+  #workspace .canvas-area > :is(.workspace-navigation,.overview-row,.output-panel,.simulation-hud,.studio-chrome-menu),
+  #workspace > :is(.library-panel,.inspector-panel) { position: absolute; z-index: 5; border: 1px solid var(--border); border-radius: 9px; background: var(--studio-glass); pointer-events: auto; }
+  #workspace .workspace-navigation { top: var(--studio-tools-top); left: 12px; max-width: calc(100vw - 24px); }
+  #workspace > :is(.library-panel,.inspector-panel) { top: calc(var(--studio-tools-top) + 52px); bottom: 62px; width: min(278px, calc(50vw - 16px)); min-height: 0; overflow: hidden; }
+  #workspace > .library-panel { left: 12px; }
+  #workspace > .inspector-panel { right: 12px; }
+  #workspace .overview-row { right: 12px; bottom: 160px; width: min(270px, 40vw); height: min(180px, 25vh); }
+  #workspace .output-panel { left: 12px; bottom: 54px; width: min(42vw, 490px); max-height: 155px; min-height: 0; overflow: auto; }
+  #workspace .simulation-hud { right: 12px; bottom: 12px; width: max-content; max-width: calc(100vw - 24px); padding: 4px; }
+  #workspace .studio-chrome-menu { z-index: 19; right: 12px; bottom: 68px; }
+  .studio-chrome-menu > summary { cursor: pointer; list-style: none; padding: 8px 11px; }
+  .studio-chrome-menu > summary::-webkit-details-marker { display: none; }
+  .studio-chrome-menu > div { position: absolute; bottom: calc(100% + 6px); right: 0; display: grid; gap: 5px; width: max-content; max-height: calc(100vh - 112px); overflow: auto; padding: 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--navy-2); }
+  .studio-chrome-menu label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  .studio-chrome-menu button { padding: 5px; border: 1px solid var(--border); border-radius: 5px; }
+  #studio-shell[data-hidden-chrome~="header"] .identity-header,
+  #studio-shell[data-hidden-chrome~="menu"] .menu-buttons,
+  #studio-shell[data-hidden-chrome~="commands"] .project-actions,
+  #studio-shell[data-hidden-chrome~="menu"][data-hidden-chrome~="commands"] .command-bar,
+  #studio-shell[data-hidden-chrome~="views"] .workspace-navigation .view-tabs,
+  #studio-shell[data-hidden-chrome~="toolbar"] .workspace-navigation .canvas-toolbar,
+  #studio-shell[data-hidden-chrome~="views"][data-hidden-chrome~="toolbar"] .workspace-navigation,
+  #studio-shell[data-hidden-chrome~="overview"] .overview-row,
+  #studio-shell[data-hidden-chrome~="output"] .output-panel,
+  #studio-shell[data-hidden-chrome~="simulation"] .simulation-hud,
+  #studio-shell[data-hidden-chrome~="back"] .studio-back-link { display: none !important; }
+  @media (max-width: 700px) {
+    #workspace .output-panel { bottom: 110px; width: min(60vw, 360px); max-height: 140px; }
+    #workspace .studio-chrome-menu { bottom: 94px; }
+    #studio-shell:has(#workspace:not([hidden])) .studio-back-link { bottom: 75px; }
+  }
+}
+@media print { .studio-chrome-menu { display: none; } }

@@ -431,14 +431,6 @@
         </div>
         <section class="output-panel panel" aria-label="Diagnostics and analysis output">
           <div class="output-tabs"><button id="export-simulation-report" class="secondary-button report-export" type="button" data-i18n="exportSimulationReport" disabled>Export Report</button><button class="output-tab active" type="button" data-output="output" data-i18n="simulationOutput">Simulation Output</button><button class="output-tab" type="button" data-output="errors"><span data-i18n="errors">Errors</span> (<span id="error-count">0</span>)</button><button class="output-tab" type="button" data-output="warnings"><span data-i18n="warnings">Warnings</span> (<span id="warning-count">0</span>)</button></div>
-        <div id="simulation-hud" class="simulation-hud" role="group" aria-label="Simulation playback controls" data-playback="idle">
-          <button id="hud-run" class="run-button toolbar-run sim-button" type="button" data-action="run-simulation"><span aria-hidden="true">▶</span><span data-i18n="runCalculation">Run</span></button>
-          <button id="hud-pause" class="sim-button" type="button" data-action="pause-simulation" disabled><span aria-hidden="true">Ⅱ</span><span>Pause</span></button>
-          <button id="hud-stop" class="sim-button" type="button" data-action="stop-simulation" disabled><span aria-hidden="true">■</span><span>Stop</span></button>
-          <button id="hud-step" class="sim-button" type="button" data-action="step-simulation" disabled><span aria-hidden="true">▸│</span><span>Step</span></button>
-          <button id="hud-reset" class="sim-button" type="button" data-action="reset-simulation"><span aria-hidden="true">↻</span><span>Reset</span></button>
-          <output id="simulation-time" aria-live="off">Idle · t=0 s</output>
-        </div>
 
           <div class="workspace-status">
           <span id="wire-crossing-notice" role="alert" hidden></span>
@@ -457,6 +449,32 @@
           <pre id="output-log" tabindex="0">[READY] Local project created. Run is available for the documented analytical DC topologies only.</pre>
           <pre id="issue-list" class="hidden" tabindex="0" aria-live="polite"></pre>
         </section>
+        <div id="simulation-hud" class="simulation-hud" role="group" aria-label="Simulation playback controls" data-playback="idle">
+          <button id="hud-run" class="run-button toolbar-run sim-button" type="button" data-action="run-simulation"><span aria-hidden="true">▶</span><span data-i18n="runCalculation">Run</span></button>
+          <button id="hud-pause" class="sim-button" type="button" data-action="pause-simulation" disabled><span aria-hidden="true">Ⅱ</span><span>Pause</span></button>
+          <button id="hud-stop" class="sim-button" type="button" data-action="stop-simulation" disabled><span aria-hidden="true">■</span><span>Stop</span></button>
+          <button id="hud-step" class="sim-button" type="button" data-action="step-simulation" disabled><span aria-hidden="true">▸│</span><span>Step</span></button>
+          <button id="hud-reset" class="sim-button" type="button" data-action="reset-simulation"><span aria-hidden="true">↻</span><span>Reset</span></button>
+          <output id="simulation-time" aria-live="off">Idle · t=0 s</output>
+        </div>
+        <details class="studio-chrome-menu">
+          <summary>Canvas panels</summary>
+          <div>
+            <label for="canvas-chrome-header"><input id="canvas-chrome-header" type="checkbox" value="header" checked> Header</label>
+            <label for="canvas-chrome-menu"><input id="canvas-chrome-menu" type="checkbox" value="menu" checked> Menus</label>
+            <label for="canvas-chrome-commands"><input id="canvas-chrome-commands" type="checkbox" value="commands" checked> Project commands</label>
+            <label for="canvas-chrome-views"><input id="canvas-chrome-views" type="checkbox" value="views" checked> View tabs</label>
+            <label for="canvas-chrome-toolbar"><input id="canvas-chrome-toolbar" type="checkbox" value="toolbar" checked> Canvas toolbar</label>
+            <label for="canvas-chrome-library"><input id="canvas-chrome-library" type="checkbox" value="library"> Component library</label>
+            <label for="canvas-chrome-properties"><input id="canvas-chrome-properties" type="checkbox" value="properties"> Properties</label>
+            <label for="canvas-chrome-overview"><input id="canvas-chrome-overview" type="checkbox" value="overview" checked> View previews</label>
+            <label for="canvas-chrome-output"><input id="canvas-chrome-output" type="checkbox" value="output" checked> Results and diagnostics</label>
+            <label for="canvas-chrome-simulation"><input id="canvas-chrome-simulation" type="checkbox" value="simulation" checked> Simulation controls</label>
+            <label for="canvas-chrome-back"><input id="canvas-chrome-back" type="checkbox" value="back" checked> Overview link</label>
+            <button type="button" data-chrome-all="hide">Hide all</button>
+            <button type="button" data-chrome-all="restore">Restore all</button>
+          </div>
+        </details>
       </section>
 
       <aside id="properties-panel" class="inspector-panel panel" aria-label="Properties and simulation controls">
