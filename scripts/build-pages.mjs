@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const inventoryJson = "library/component-inventory.json";
 const maxAssetBytes = 25 * 1024 * 1024;
 
-const publicFile = path => ["index.html", "app.js", "styles.css", "CNAME"].includes(path)
+const publicFile = path => ["index.html", "app.js", "styles.css", "CNAME", ".well-known/hb-product.json"].includes(path)
   || /^(assets|js|library|examples)\//.test(path)
     && !path.split("/").some(part => part.startsWith("."))
     && /\.(m?js|json|svg|png|jpe?g|webp|ico|woff2?|ttf|md|txt|csv|gbr|drl|ino|asm|c|cpp|h|hex|bin|pdf)$/i.test(path);
