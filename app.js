@@ -1,3 +1,4 @@
+import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
 import { mountStudioNavigation } from "./js/studio-navigation.mjs";
 import { parseExampleProject, canLoadExampleAnalysis } from './js/example-loading.mjs';
 import { isGlobalSearchShortcut, isGlobalExampleQuery, matchGlobalExample, globalExampleSuggestion, searchGlobalActions } from "./js/global-search.mjs";
@@ -1172,7 +1173,11 @@ function renderResultDashboard(analysis) {
   const result = analysis.result ?? {};
   const metrics = [];
   let waveform = "";
-  if(result.kind==='ladder-scan'){
+  const conservation = dividerConservationPresentation(dividerConservation(state.project, analysis), state.project.metadata.locale);
+  if (conservation) {
+    metrics.push(...conservation.metrics);
+    waveform = `<p data-divider-experiment>${escape(conservation.instruction)}</p>`;
+  } else if(result.kind==='ladder-scan'){
     metrics.push(['Instructions',String(result.instructionCount)],['Scan',result.scanMs+' ms'],['Recorded scans',String(result.samples.length)]);
     waveform='<div class="ladder-results"><p>Logical scan · output tags update together; contact feedback takes one scan. No physical current or motor model.</p><table><thead><tr><th>Output / tag</th><th>Final bit</th></tr></thead><tbody>'+Object.entries(result.samples.at(-1).bits).map(([tag,value])=>`<tr><td>${escape(tag)}</td><td>${value}</td></tr>`).join('')+'</tbody></table></div>';
   } else if (result.kind === "st-l7805c-dc") {

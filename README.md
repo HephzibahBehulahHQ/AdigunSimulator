@@ -34,3 +34,7 @@ The production build packages committed files. See the [deployment runbook](docs
 - `cloudflare/` and `.github/workflows/` contain production delivery code.
 
 AdigunSimulator is an HB Elektroniker project.
+
+## Circuit learning
+
+The native DC divider output includes a [Kirchhoff voltage and power-balance experiment](docs/DIVIDER_CONSERVATION_EXPERIMENT.md), using real component edits and the existing circuit solver in all four interface languages.
