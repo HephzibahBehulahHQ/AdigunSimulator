@@ -30,7 +30,7 @@ function checkedProject(project) {
   return { document, name };
 }
 
-export function createCloudProjectStore(client, { getUserId, projectLimit = CLOUD_PROJECT_LIMIT } = {}) {
+export function createCloudProjectStore(client, { getUserId, verifyAccess = async () => true, projectLimit = CLOUD_PROJECT_LIMIT } = {}) {
   if (!client?.from) throw new TypeError("A Supabase database client is required.");
 
   async function result(promise) {
@@ -39,27 +39,32 @@ export function createCloudProjectStore(client, { getUserId, projectLimit = CLOU
     return response.data;
   }
 
+  async function requireAccess() {
+    if (!await verifyAccess()) throw new Error("Sign in again to use Simulator cloud projects.");
+    return requireUserId(getUserId);
+  }
+
   return Object.freeze({
     async list() {
-      requireUserId(getUserId);
+      await requireAccess();
       return result(client.from(PROJECTS).select("id,name,version,created_at,updated_at")
         .order("updated_at", { ascending: false }).limit(projectLimit));
     },
 
     async get(id) {
-      requireUserId(getUserId);
+      await requireAccess();
       return result(client.from(PROJECTS).select("id,name,data,version,created_at,updated_at")
         .eq("id", id).maybeSingle());
     },
 
     async revisions(projectId) {
-      requireUserId(getUserId);
+      await requireAccess();
       return result(client.from(REVISIONS).select("id,project_id,version,name,data,created_at")
         .eq("project_id", projectId).order("version", { ascending: false }).limit(CLOUD_REVISION_LIMIT));
     },
 
     async save(project) {
-      const userId = requireUserId(getUserId);
+      const userId = await requireAccess();
       const { document, name } = checkedProject(project);
       const existing = await result(client.from(PROJECTS).select("id,version").eq("document_id", document.id).maybeSingle());
       if (existing) {
@@ -71,7 +76,7 @@ export function createCloudProjectStore(client, { getUserId, projectLimit = CLOU
     },
 
     async remove(projectId) {
-      requireUserId(getUserId);
+      await requireAccess();
       const removed = await result(client.from(PROJECTS).delete().eq("id", projectId).select("id").maybeSingle());
       if (!removed) throw new Error("Cloud project was not found. Refresh the list and retry.");
       return removed;

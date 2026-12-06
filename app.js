@@ -1945,7 +1945,10 @@ function rotateSelectedPcbFootprint(degrees) {
   log(`[PCB] ${component.reference}: ${result.rotationDeg}° clockwise from initial layout; ${result.updatedRoutePoints} attached trace point(s) updated. Run PCB checks before export.`);
 }
 
-function handleAction(action) {
+async function handleAction(action) {
+  if (accountSession.state.status === "signed-in") {
+    if (!await accountSession.revalidate()) return;
+  } else if (accountSession.state.status !== "guest") return;
   if(action === "ladder-settings"){try{const config=ladderSettings({scanMs:Number($('#ladder-scan-ms').value),durationMs:Number($('#ladder-duration-ms').value)},state.project.components.length,state.project.nets.length);commitComponentEdit({...state.project,ladderSimulation:config,metadata:{...state.project.metadata,updatedAt:new Date().toISOString()}});}catch(error){showDialog(ladderUiText(state.project.metadata.locale,0),error.message);}return;}
   if(action === "canvas-experience"){canvasExperience.action();return;}
   if (action === "color-palette" || action === "oscilloscope") { designTools.action(action); return; }
@@ -2780,7 +2783,7 @@ const accountSession = createAccountSession(accountClient, {
 const cloudProjectsUi = createCloudProjectsUi({
   document,
   account: accountSession,
-  store: createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id }),
+  store: createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, verifyAccess: () => accountSession.revalidate() }),
   translate,
   getLocale: () => state.project.metadata.locale,
   getProject: () => state.project,
@@ -2816,8 +2819,13 @@ accountUi = createAccountUi({
   }
 });
 void accountSession.initialize();
+const refreshProductAccess = () => {
+  if (document.visibilityState !== "hidden") void accountSession.revalidate();
+};
+window.addEventListener("focus", refreshProductAccess);
+document.addEventListener("visibilitychange", refreshProductAccess);
 window.addEventListener("pagehide", event => {
-  if (!event.persisted) { accountUi.dispose(); cloudProjectsUi.dispose(); }
+  if (!event.persisted) { window.removeEventListener("focus", refreshProductAccess); document.removeEventListener("visibilitychange", refreshProductAccess); accountUi.dispose(); cloudProjectsUi.dispose(); }
 });
 
 const disposeDrawMenu=attachDrawMenu($("#draw-menu"),beginComponentPlacement);

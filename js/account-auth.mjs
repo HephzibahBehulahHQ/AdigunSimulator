@@ -32,6 +32,8 @@ export function createAccountSession(client, {
   let revision = 0;
   let initializing = true;
   let guestTimer;
+  let revalidation;
+  let disposed = false;
 
   const publish = (event, status, user = null) => {
     clearTimeout(guestTimer);
@@ -121,6 +123,26 @@ export function createAccountSession(client, {
       return result.step;
     },
 
+    // Recheck only this product's verification. Never sign out the provider or
+    // touch local project data when an administrator revokes product access.
+    revalidate() {
+      if (disposed || current.status !== "signed-in") return Promise.resolve(false);
+      if (revalidation) return revalidation;
+      const request = ++revision;
+      revalidation = (async () => {
+        try {
+          const { session } = requireData(await client.auth.getSession());
+          if (disposed || request !== revision) return false;
+          const state = await publishSession("PRODUCT_ACCESS_CHECK", session);
+          return !disposed && state.status === "signed-in";
+        } catch {
+          if (!disposed && request === revision) publish("ERROR", "unavailable");
+          return false;
+        }
+      })().finally(() => { revalidation = null; });
+      return revalidation;
+    },
+
     async signOut() {
       ++revision;
       requireData(await client.auth.signOut({ scope: "local" }));
@@ -128,6 +150,7 @@ export function createAccountSession(client, {
     },
 
     dispose() {
+      disposed = true;
       ++revision;
       clearTimeout(guestTimer);
       subscription?.unsubscribe?.();
