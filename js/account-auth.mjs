@@ -134,7 +134,7 @@ export function createAccountSession(client, {
           const { session } = requireData(await client.auth.getSession());
           if (disposed || request !== revision) return false;
           const state = await publishSession("PRODUCT_ACCESS_CHECK", session);
-          return !disposed && state.status === "signed-in";
+          return !disposed && revision === request + 1 && state.status === "signed-in";
         } catch {
           if (!disposed && request === revision) publish("ERROR", "unavailable");
           return false;

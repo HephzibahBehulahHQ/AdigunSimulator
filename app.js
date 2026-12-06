@@ -1945,10 +1945,7 @@ function rotateSelectedPcbFootprint(degrees) {
   log(`[PCB] ${component.reference}: ${result.rotationDeg}° clockwise from initial layout; ${result.updatedRoutePoints} attached trace point(s) updated. Run PCB checks before export.`);
 }
 
-async function handleAction(action) {
-  if (accountSession.state.status === "signed-in") {
-    if (!await accountSession.revalidate()) return;
-  } else if (accountSession.state.status !== "guest") return;
+function handleAction(action) {
   if(action === "ladder-settings"){try{const config=ladderSettings({scanMs:Number($('#ladder-scan-ms').value),durationMs:Number($('#ladder-duration-ms').value)},state.project.components.length,state.project.nets.length);commitComponentEdit({...state.project,ladderSimulation:config,metadata:{...state.project.metadata,updatedAt:new Date().toISOString()}});}catch(error){showDialog(ladderUiText(state.project.metadata.locale,0),error.message);}return;}
   if(action === "canvas-experience"){canvasExperience.action();return;}
   if (action === "color-palette" || action === "oscilloscope") { designTools.action(action); return; }
