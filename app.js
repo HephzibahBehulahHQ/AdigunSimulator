@@ -2780,7 +2780,7 @@ const accountSession = createAccountSession(accountClient, {
 const cloudProjectsUi = createCloudProjectsUi({
   document,
   account: accountSession,
-  store: createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id }),
+  store: createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, verifyAccess: () => accountSession.revalidate() }),
   translate,
   getLocale: () => state.project.metadata.locale,
   getProject: () => state.project,
@@ -2816,8 +2816,13 @@ accountUi = createAccountUi({
   }
 });
 void accountSession.initialize();
+const refreshProductAccess = () => {
+  if (document.visibilityState !== "hidden") void accountSession.revalidate();
+};
+window.addEventListener("focus", refreshProductAccess);
+document.addEventListener("visibilitychange", refreshProductAccess);
 window.addEventListener("pagehide", event => {
-  if (!event.persisted) { accountUi.dispose(); cloudProjectsUi.dispose(); }
+  if (!event.persisted) { window.removeEventListener("focus", refreshProductAccess); document.removeEventListener("visibilitychange", refreshProductAccess); accountUi.dispose(); cloudProjectsUi.dispose(); }
 });
 
 const disposeDrawMenu=attachDrawMenu($("#draw-menu"),beginComponentPlacement);

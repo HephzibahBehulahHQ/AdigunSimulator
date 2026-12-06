@@ -110,3 +110,72 @@ test("guest trials lock at the Worker deadline and cannot restart after sign-out
   assert.deepEqual(requests.map(request => request.allowStart), [true, false]);
   next.dispose();
 });
+
+test("product revocation clears product identity without provider logout or changing local work", async () => {
+  const mock = mockClient({ session: { user: { id: "test-user", email: "test@example.test" } } });
+  let verified = true;
+  mock.client.rpc = async () => ({ data: verified, error: null });
+  const project = { id: "unsaved", components: [{ instanceId: "resistor-1" }] };
+  const original = JSON.stringify(project);
+  const states = [];
+  const account = createAccountSession(mock.client, { onState: state => states.push(state), storage: { setItem() {} } });
+  await account.initialize();
+  assert.equal(account.state.status, "signed-in");
+  verified = false;
+  assert.equal(await account.revalidate(), false);
+  assert.equal(account.state.status, "account-required");
+  assert.equal(account.state.user, null);
+  assert.equal(states.at(-1).event, "PRODUCT_ACCESS_CHECK");
+  assert.equal(mock.calls.some(call => call[0] === "signOut"), false);
+  assert.equal(JSON.stringify(project), original);
+  account.dispose();
+});
+
+test("a failed product access check fails closed and never changes provider authentication", async () => {
+  const mock = mockClient({ session: { user: { id: "test-user" } } });
+  mock.client.rpc = async () => ({ data: true, error: null });
+  const account = createAccountSession(mock.client, { storage: { setItem() {} } });
+  await account.initialize();
+  mock.client.rpc = async () => ({ data: null, error: new Error("offline") });
+  assert.equal(await account.revalidate(), false);
+  assert.equal(account.state.status, "unavailable");
+  assert.equal(mock.calls.some(call => call[0] === "signOut"), false);
+  account.dispose();
+});
+
+test("concurrent action checks share one RPC and a stale read cannot restore signed-out access", async () => {
+  const mock = mockClient({ session: { user: { id: "test-user" } } });
+  let rpcCalls = 0;
+  mock.client.rpc = async () => { rpcCalls++; return { data: true, error: null }; };
+  const account = createAccountSession(mock.client, { storage: { setItem() {} } });
+  await account.initialize();
+  let finish;
+  mock.client.auth.getSession = () => new Promise(resolve => { finish = resolve; });
+  const first = account.revalidate();
+  assert.equal(account.revalidate(), first);
+  await account.signOut();
+  finish({ data: { session: { user: { id: "test-user" } } }, error: null });
+  assert.equal(await first, false);
+  assert.equal(account.state.status, "account-required");
+  assert.equal(rpcCalls, 1);
+  account.dispose();
+});
+
+test("an older RPC cannot overwrite or authorize work after a new successful sign-in", async () => {
+  const mock = mockClient({ session: { user: { id: "old-user" } } });
+  mock.client.rpc = async () => ({ data: true, error: null });
+  const account = createAccountSession(mock.client, { storage: { setItem() {} }, fetchImpl: async () => Response.json({ step:"signed-in", session:{ access_token:"new-test", refresh_token:"new-test" } }) });
+  await account.initialize();
+  let finishOld;
+  mock.client.rpc = () => new Promise(resolve => { finishOld = resolve; });
+  const stale = account.revalidate();
+  await new Promise(resolve => setTimeout(resolve, 0));
+  mock.client.rpc = async () => ({ data: true, error: null });
+  mock.client.auth.setSession = async () => ({ data: { session: { user: { id:"new-user" } } }, error:null });
+  await account.verify("12345678");
+  finishOld({ data: false, error: null });
+  assert.equal(await stale, false);
+  assert.equal(account.state.status, "signed-in");
+  assert.equal(account.state.user.id, "new-user");
+  account.dispose();
+});

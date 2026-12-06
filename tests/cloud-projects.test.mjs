@@ -123,3 +123,21 @@ test("the migration isolates simulator documents and enforces owner access, dele
   assert.match(migration, /revoke all on table public\.adigun_simulator_cloud_projects from anon, authenticated/);
   assert.match(migration, /grant select on table public\.adigun_simulator_cloud_revisions to authenticated/);
 });
+
+test("every cloud action rechecks product access before querying or mutating the local project", async () => {
+  const { client, queries } = createClient();
+  const project = createEmptyProject();
+  project.metadata.name = "Unsaved circuit";
+  const before = JSON.stringify(project);
+  let checks = 0;
+  const store = createCloudProjectStore(client, {
+    getUserId: () => "test-user",
+    verifyAccess: async () => { checks++; return false; }
+  });
+  for (const action of [() => store.list(), () => store.get("saved-1"), () => store.revisions("saved-1"), () => store.save(project), () => store.remove("saved-1")]) {
+    await assert.rejects(action(), /Sign in again/);
+  }
+  assert.equal(checks, 5);
+  assert.equal(queries.length, 0);
+  assert.equal(JSON.stringify(project), before);
+});
