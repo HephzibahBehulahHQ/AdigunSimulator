@@ -301,11 +301,11 @@ test("the approved corporate logo, official links, and current-year footer are p
   assert.doesNotMatch(html, /class="logo-mark"/);
   for (const url of [
     "https://hephzibahbehulah.com/",
-    "https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/main/README.md",
-    "https://github.com/HephzibahBehulahHQ/AdigunSimulator/issues",
+    "https://hephzibahbehulah.com/about",
+    "https://hephzibahbehulah.com/contact",
     "https://www.facebook.com/Hephzibahbehulah/",
     "https://x.com/HephzibaBehulah",
-    "https://www.instagram.com/hephzibahbehulah",
+    "https://www.instagram.com/hephzibahbehulah/",
     "https://www.tiktok.com/@hephzibahbhehulah",
     "https://www.linkedin.com/in/isaacoluwoleadigun/"
   ]) assert.ok(html.includes(`href="${url}"`), `missing approved footer link: ${url}`);
@@ -444,5 +444,5 @@ test("Adigun Overview routes only known Studio and preset hashes", async () => {
     assert.ok((await readFile(new URL("../" + route.preset, import.meta.url), "utf8")).length > 0);
     assert.ok(html.includes('href="' + hash + '"'));
   }
-  assert.match(html, /id="back-to-overview"[^>]+>← Back to Overview/);
+  assert.match(html, /id="back-to-overview"[^>]+aria-label="Back to Overview"[^>]*>←/);
 });

@@ -1,6 +1,6 @@
 export const UI_LOCALES = Object.freeze(["en", "de", "yo", "pcm"]);
 
-export const UI_KEYS = Object.freeze([
+export const UI_KEYS = Object.freeze(["companyAbout", "companyContact", "companyWebsite",
   "pcbNetClasses", "pcbClassNew", "pcbClassChoose", "pcbClassName", "pcbClassMembers", "pcbClassApply", "pcbClassRemove", "pcbClassNoNets", "pcbClassNeedBoard", "pcbClassStale", "pcbClassChecksPass", "pcbClassNote", "pcbRuleNew", "pcbRuleChoose", "pcbRuleFirst", "pcbRuleSecond", "pcbRuleClearance", "pcbRuleApply", "pcbRuleRemove", "pcbRuleNote",
   "pcbBoardSetup", "pcbBoardWidth", "pcbBoardHeight", "pcbBoardThickness", "pcbBoardLayers", "pcbBoardClearance", "pcbBoardTraceWidth", "pcbBoardOutlineType", "pcbBoardRectangle", "pcbBoardPolygon", "pcbBoardOutlinePoints", "pcbBoardOutlineHelp", "pcbBoardCancel", "pcbBoardApply", "pcbBoardNote", "pcbBoardBlocked", "pcbBoardStale", "pcbBoardApplied",
   "openSavedProject", "openRecentProject", "recentProjectHelp", "recentProjectLabel", "noRecentProjects", "removeRecentProject", "removeRecentProjectPrompt", "recentProjectRemoved", "deleteSavedProject", "deleteSavedProjectPrompt", "savedProjectDeleted", "closeProject", "noSavedProject", "unsavedChanges", "savedLocally", "projectExported", "emptyProject", "chooseExample", "discardProjectPrompt", "keepEditing", "discardChanges",
@@ -1571,3 +1571,5 @@ Object.assign(TRANSLATIONS.pcm, {
   cloudChooseProject: "Choose cloud project", cloudNoProjects: "No cloud project don save to this account.", cloudLoading: "Cloud projects dey load…", cloudProjectsLoaded: "Cloud project list don load.", cloudVersionsLoaded: "Saved versions don load.", cloudNoRevisions: "This project no get old saved versions.", cloudProjectMissing: "That cloud project or version no dey again. Refresh the list.", cloudProjectDeleted: "Cloud project and versions don delete.",
   cloudDeleteTitle: "Delete cloud project?", cloudDeletePrompt: "This go permanently delete cloud project and all saved versions. Local copy for this device go remain.", cloudDeleteConfirm: "Delete project and versions", cloudInvalidProject: "This cloud document no valid, so e no fit open.", savedToCloud: "Saved to cloud"
 });
+
+for (const [locale,labels] of Object.entries({en:["About","Contact","Website"],de:["Über uns","Kontakt","Website"],yo:["Nípa wa","Kàn sí wa","Ojú òpó wẹ́ẹ̀bù"],pcm:["About us","Contact","Website"]})) Object.assign(TRANSLATIONS[locale],{companyAbout:labels[0],companyContact:labels[1],companyWebsite:labels[2]});
