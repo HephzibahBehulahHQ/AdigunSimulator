@@ -2,29 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0B1220" />
     <meta name="description" content="AdigunSimulator local-first electrical and electronics design workspace." />
     <title>AdigunSimulator — HB Elektroniker</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="product-shell.css" />
   </head>
   <body>
     <div id="studio-overview" hidden>
-      <nav class="overview-nav" aria-label="Overview">
-        <a class="overview-brand" href="./"><span aria-hidden="true">◈</span> Adigun Studio</a>
-        <a class="overview-pill" href="#studio">Simulator <span aria-hidden="true">→</span></a>
-      </nav>
+      <header class="overview-nav" aria-label="Overview"><div class="product-company-identity"><a class="overview-brand" href="https://hephzibahbehulah.com/" aria-label="Hephzibah Behulah home"><img src="assets/brand/hephzibah-behulah-official.jpg" alt="Hephzibah Behulah" width="80" height="30"></a><nav class="product-company-brands" aria-label="Hephzibah Behulah brands"><a href="https://hephzibahbehulah.com/products?brand=Elektroniker" aria-label="Elektroniker" title="Elektroniker"><span aria-hidden="true">⚡</span><span class="company-brand-name">Elektroniker</span></a><a href="https://hephzibahbehulah.com/products?brand=Trading" aria-label="Trading" title="Trading"><span aria-hidden="true">📈</span><span class="company-brand-name">Trading</span></a><a href="https://hephzibahbehulah.com/products?brand=AI" aria-label="AI" title="AI"><span aria-hidden="true">🤖</span><span class="company-brand-name">AI</span></a><a href="https://hephzibahbehulah.com/products?brand=Evangelist" aria-label="Evangelist" title="Evangelist"><span aria-hidden="true">✝️</span><span class="company-brand-name">Evangelist</span></a><a href="https://hephzibahbehulah.com/products?brand=Politics" aria-label="Politics" title="Politics"><span aria-hidden="true">🏛️</span><span class="company-brand-name">Politics</span></a></nav><button id="landing-theme-toggle" class="icon-button" type="button" aria-label="Switch colour theme" data-i18n-aria="theme">☼</button></div><select id="landing-language" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="yo">Yorùbá</option><option value="pcm">Pidgin</option></select><a class="overview-pill" href="#studio" data-divider-copy="3">Open Studio →</a></header>
       <main id="overview-content">
         <section class="overview-hero" aria-labelledby="overview-heading">
           <div class="overview-intro">
-            <h1 id="overview-heading" tabindex="-1">Build a circuit.<br><em>See it come alive.</em></h1>
-            <p>Adigun Studio is an electronics workspace for drawing circuits, checking connections, and exploring how supported designs behave.</p>
+            <h1 id="overview-heading" tabindex="-1"><span data-divider-copy="0">Build a circuit.</span><br><em data-divider-copy="1">Understand the result.</em></h1>
+            <p data-divider-copy="2">Design connected circuits, compare linked Breadboard, Schematic and PCB views, and test the supported electrical models.</p>
             <a class="overview-launch" href="#studio">Launch Studio <span aria-hidden="true">→</span></a>
           </div>
-          <figure class="overview-telemetry">
-            <canvas id="overview-traces" width="720" height="420" aria-hidden="true"></canvas>
-            <figcaption>Illustrative signal preview</figcaption>
-          </figure>
+          <section class="overview-telemetry landing-divider-study" id="landing-divider-study" aria-labelledby="landing-divider-title"><h2 id="landing-divider-title" data-divider-copy="4">Try a voltage divider</h2>
+<svg viewBox="0 0 480 320" role="img" aria-label="Unloaded DC voltage divider with source, two series resistors and common ground"><path class="divider-wire" d="M80 100V40H280V70M280 122V175M280 227V280H80V160M280 150H410M280 280V296M265 296H295M271 303H289"/><circle cx="80" cy="130" r="30"/><path class="divider-source" d="M70 116H90M80 106V126M70 142H90"/><rect x="264" y="70" width="32" height="52" rx="3"/><rect x="264" y="175" width="32" height="52" rx="3"/><circle class="divider-junction" cx="280" cy="150" r="4"/><text x="24" y="190" data-divider-diagram-source>9V</text><text x="310" y="104">R1</text><text x="310" y="208">R2</text><text x="338" y="140" data-divider-diagram-out>6V</text><text x="300" y="285">0V</text></svg>
+<div class="landing-divider-inputs"><label><span data-divider-copy="5">Supply (V)</span><input aria-label="Supply (V)" data-divider-input="supplyV" type="number" min="0" max="24" step="0.1" value="9"></label><label><span data-divider-copy="6">Upper resistor (kΩ)</span><input aria-label="Upper resistor (kΩ)" data-divider-input="upperKOhm" type="number" min="0.1" max="100" step="0.1" value="1"></label><label><span data-divider-copy="7">Lower resistor (kΩ)</span><input aria-label="Lower resistor (kΩ)" data-divider-input="lowerKOhm" type="number" min="0.1" max="100" step="0.1" value="2"></label></div>
+<dl class="landing-divider-results"><div><dt data-divider-copy="8">Circuit current</dt><dd data-divider-output="current"></dd></div><div><dt data-divider-copy="9">Output voltage</dt><dd data-divider-output="voltage"></dd></div><div><dt data-divider-copy="10">Source / resistor power</dt><dd data-divider-output="power"></dd></div></dl><p role="status" data-divider-status></p><p data-divider-copy="11">Ideal unloaded DC model. Change one value and compare voltage, current and power.</p><div class="landing-divider-actions"><button type="button" data-divider-download data-divider-copy="12">Download experiment JSON</button><button type="button" data-divider-reset data-divider-copy="13">Reset experiment</button><a href="#studio/divider" data-divider-copy="14">Open the default circuit →</a></div></section>
         </section>
         <section class="overview-guide" aria-labelledby="overview-guide-heading">
           <h2 id="overview-guide-heading">From a connection to a reading</h2>
@@ -43,17 +41,17 @@
           </div>
         </section>
       </main>
+      <footer class="overview-company-footer"><span>AdigunSimulator · HB Elektroniker</span><nav class="product-company-links" aria-label="Hephzibah Behulah links"><a href="https://hephzibahbehulah.com/about" target="_blank" rel="noopener noreferrer" data-i18n="companyAbout">About</a><a href="https://github.com/HephzibahBehulah" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://hephzibahbehulah.com/contact" target="_blank" rel="noopener noreferrer" data-i18n="companyContact">Contact</a><a href="https://hephzibahbehulah.com/" target="_blank" rel="noopener noreferrer" data-i18n="companyWebsite">Website</a><a href="https://www.facebook.com/Hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://x.com/HephzibaBehulah" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></footer>
     </div>
     <div id="studio-shell">
-      <a id="back-to-overview" class="studio-back-link" href="#">← Back to Overview</a>
       <div id="studio-content">
     <a class="skip-link" href="#workspace" data-i18n="skipToWorkspace">Skip to workspace</a>
-    <header class="identity-header">
+    <header class="identity-header"><a id="back-to-overview" class="studio-back-link" href="#" aria-label="Back to Overview" title="Back to Overview">←</a>
       <div class="identity">
-        <div class="corporate-brand">
+        <a class="corporate-brand" href="https://hephzibahbehulah.com/" aria-label="Hephzibah Behulah home">
         <img class="corporate-logo" src="assets/brand/hephzibah-behulah-official.jpg" alt="Official Hephzibah Behulah corporate logo" data-i18n-alt="corporateLogoAlt" />
           <div class="corporate-wordmark"><strong>Hephzibah Behulah</strong><span>GLOBAL</span></div>
-        </div>
+        </a><nav class="product-company-brands" aria-label="Hephzibah Behulah brands"><a href="https://hephzibahbehulah.com/products?brand=Elektroniker" aria-label="Elektroniker" title="Elektroniker"><span aria-hidden="true">⚡</span><span class="company-brand-name">Elektroniker</span></a><a href="https://hephzibahbehulah.com/products?brand=Trading" aria-label="Trading" title="Trading"><span aria-hidden="true">📈</span><span class="company-brand-name">Trading</span></a><a href="https://hephzibahbehulah.com/products?brand=AI" aria-label="AI" title="AI"><span aria-hidden="true">🤖</span><span class="company-brand-name">AI</span></a><a href="https://hephzibahbehulah.com/products?brand=Evangelist" aria-label="Evangelist" title="Evangelist"><span aria-hidden="true">✝️</span><span class="company-brand-name">Evangelist</span></a><a href="https://hephzibahbehulah.com/products?brand=Politics" aria-label="Politics" title="Politics"><span aria-hidden="true">🏛️</span><span class="company-brand-name">Politics</span></a></nav>
         <div class="identity-divider" aria-hidden="true"></div>
         <div class="division-brand"><strong>HB Elektroniker</strong><small data-i18n="divisionTagline">Electrical · Automation · Training</small></div>
         <div class="identity-divider" aria-hidden="true"></div>
@@ -371,7 +369,7 @@
     </section>
     <main id="workspace" class="workspace" inert hidden>
       <aside id="components-panel" class="library-panel panel" aria-label="Components library">
-        <div class="panel-heading"><h2 data-i18n="components">Components</h2><button class="panel-close" type="button" aria-label="Collapse component library" data-i18n-aria="collapseLibrary" data-collapse="library-panel">×</button></div>
+        <div class="panel-heading"><button type="button" class="mobile-panel-close" data-panel-toggle="left" aria-controls="components-panel" aria-label="Close panel" data-i18n-aria="close">×</button><h2 data-i18n="components">Components</h2><button class="panel-close" type="button" aria-label="Collapse component library" data-i18n-aria="collapseLibrary" data-collapse="library-panel">×</button></div>
         <div class="library-mode-tabs" role="group" aria-label="Component catalogue" data-i18n-aria="componentCatalogueLabel">
           <button class="library-mode active" type="button" aria-pressed="true" data-library-mode="starter" data-i18n="starterLibraryMode">Starter parts</button>
           <button class="library-mode" type="button" aria-pressed="false" data-library-mode="evidence" data-i18n="manufacturerEvidenceMode">Manufacturer evidence</button>
@@ -460,7 +458,7 @@
       </section>
 
       <aside id="properties-panel" class="inspector-panel panel" aria-label="Properties and simulation controls">
-        <div class="panel-heading"><h2 data-i18n="properties">Properties</h2><button class="panel-close" type="button" aria-label="Collapse properties" data-i18n-aria="collapseProperties" data-collapse="inspector-panel">×</button></div>
+        <div class="panel-heading"><button type="button" class="mobile-panel-close" data-panel-toggle="right" aria-controls="properties-panel" aria-label="Close panel" data-i18n-aria="close">×</button><h2 data-i18n="properties">Properties</h2><button class="panel-close" type="button" aria-label="Collapse properties" data-i18n-aria="collapseProperties" data-collapse="inspector-panel">×</button></div>
         <div class="inspector-tabs" role="tablist"><button class="inspector-tab active" type="button" data-inspector="component" data-i18n="component">Component</button><button class="inspector-tab" type="button" data-inspector="project" data-i18n="project">Project</button><button class="inspector-tab" type="button" data-inspector="simulation" data-i18n="simulation">Simulation</button></div>
         <div class="inspector-content">
         <form id="component-form" class="property-form">
@@ -697,20 +695,7 @@
       </form>
     </dialog>
     <dialog id="status-dialog"><div><h2 id="dialog-title">Status</h2><p id="dialog-message"></p><button id="dialog-close" class="gold-button" type="button" data-i18n="close">Close</button></div></dialog>
-    <footer class="site-footer">
-      <div class="footer-identity"><strong>HEPHZIBAH BEHULAH</strong><span>AdigunSimulator · HB Elektroniker</span></div>
-      <nav class="footer-links" aria-label="Official company links" data-i18n-aria="officialLinks">
-        <a href="https://hephzibahbehulah.com/" target="_blank" rel="noopener noreferrer" data-i18n="corporateWebsite">Corporate website</a>
-        <a href="https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/main/README.md" target="_blank" rel="noopener noreferrer" data-i18n="documentation">Documentation</a>
-        <a href="https://github.com/HephzibahBehulahHQ/AdigunSimulator/issues" target="_blank" rel="noopener noreferrer" data-i18n="support">Support</a>
-        <a href="https://www.facebook.com/Hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://x.com/HephzibaBehulah" target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://www.instagram.com/hephzibahbehulah" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.tiktok.com/@hephzibahbhehulah" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="https://www.linkedin.com/in/isaacoluwoleadigun/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn personal profile" data-i18n-aria="linkedinPersonalProfile"><span>LinkedIn</span> <small data-i18n="personalProfile">(personal profile)</small></a>
-      </nav>
-      <small>© <span id="copyright-year"></span> Hephzibah Behulah. <span data-i18n="allRightsReserved">All rights reserved.</span></small>
-    </footer>
+
     <dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
       <div class="account-dialog-header">
         <h2 id="account-title" data-i18n="accountDialogTitle">AdigunSimulator account</h2>
@@ -790,6 +775,7 @@
       </form>
     </dialog>
       </div>
+      <footer class="site-footer product-studio-footer"><span>© <span id="copyright-year"></span> AdigunSimulator · HB Elektroniker</span><nav class="product-company-links" aria-label="Hephzibah Behulah links"><a href="https://hephzibahbehulah.com/about" target="_blank" rel="noopener noreferrer" data-i18n="companyAbout">About</a><a href="https://github.com/HephzibahBehulah" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://hephzibahbehulah.com/contact" target="_blank" rel="noopener noreferrer" data-i18n="companyContact">Contact</a><a href="https://hephzibahbehulah.com/" target="_blank" rel="noopener noreferrer" data-i18n="companyWebsite">Website</a><a href="https://www.facebook.com/Hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://x.com/HephzibaBehulah" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></footer>
     </div>
     <script type="module" src="app.js"></script>
   </body>

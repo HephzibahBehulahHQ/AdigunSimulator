@@ -146,10 +146,10 @@ test("sidebar toggles preserve project, selection, camera and mounted canvas", (
   const project = { id: "preserved" }, history = [{ project }], pan = { x: 12, y: -4 };
   const state = { project, history, pan, selectedInstanceId: "R1", leftBarOpen: true, rightBarOpen: true };
   const classes = () => ({ values: new Set(), toggle(name, enabled) { enabled ? this.values.add(name) : this.values.delete(name); } });
-  const nodes = { "#workspace": { classList: classes() }, ".library-panel": { classList: classes(), contains: () => true }, ".inspector-panel": { classList: classes(), contains: () => false } };
+  const nodes = { "#workspace": { classList: classes() }, ".library-panel": { classList: classes(), setAttribute() {}, removeAttribute() {}, contains: () => true }, ".inspector-panel": { classList: classes(), setAttribute() {}, removeAttribute() {}, contains: () => false } };
   const buttons = { left: { expanded: "true", focused: false, setAttribute(key, value) { this.expanded = value; }, focus() { this.focused = true; } }, right: { expanded: "true", setAttribute(key, value) { this.expanded = value; } } };
   const lookup = selector => nodes[selector] ?? buttons[selector.includes('"left"') ? "left" : "right"];
-  const set = uiFunction("setWorkspacePanel", "function rotateSelectedPcbFootprint", { state, $: lookup, $$: selector => [lookup(selector)], document: { activeElement: {} } });
+  const set = uiFunction("setWorkspacePanel", "function rotateSelectedPcbFootprint", { state, window: {matchMedia:()=>({matches:false})}, $: lookup, $$: selector => [lookup(selector)], document: { activeElement: {} } });
   set("left", false); set("right", false);
   assert.equal(state.leftBarOpen, false); assert.equal(state.rightBarOpen, false);
   assert.equal(buttons.left.expanded, "false"); assert.equal(buttons.left.focused, true);

@@ -1,5 +1,7 @@
+import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
 import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
-import { mountStudioNavigation } from "./js/studio-navigation.mjs";
+import { createStudioAccountLifecycle } from "./js/studio-account-lifecycle.mjs";
+import { mountStudioNavigation, studioRoute } from "./js/studio-navigation.mjs";
 import { parseExampleProject, canLoadExampleAnalysis } from './js/example-loading.mjs';
 import { isGlobalSearchShortcut, isGlobalExampleQuery, matchGlobalExample, globalExampleSuggestion, searchGlobalActions } from "./js/global-search.mjs";
 import { createExampleBrowser } from './js/example-bank-ui.mjs';
@@ -1921,6 +1923,9 @@ function setInspector(tab) {
 function setWorkspacePanel(side, open) {
   if (!["left", "right"].includes(side)) return;
   const panel = $(side === "left" ? ".library-panel" : ".inspector-panel");
+  const narrow = window.matchMedia("(max-width:900px)").matches;
+  if (narrow && open) { const other = side === "left" ? "right" : "left"; if (state[other === "left" ? "leftBarOpen" : "rightBarOpen"]) setWorkspacePanel(other, false); }
+  if (narrow && open) panel.setAttribute("role", "dialog"); else panel.removeAttribute("role");
   state[side === "left" ? "leftBarOpen" : "rightBarOpen"] = Boolean(open);
   panel.classList.toggle("collapsed", !open);
   $("#workspace").classList.toggle(`${side}-panel-closed`, !open);
@@ -2820,9 +2825,9 @@ accountUi = createAccountUi({
     cloudProjectsUi.renderState(accountState);
   }
 });
-void accountSession.initialize();
+const studioAccountLifecycle = createStudioAccountLifecycle(accountSession);
 const refreshProductAccess = () => {
-  if (document.visibilityState !== "hidden") void accountSession.revalidate();
+  void studioAccountLifecycle.refresh(studioRoute(location.hash).studio, document.visibilityState !== "hidden");
 };
 window.addEventListener("focus", refreshProductAccess);
 document.addEventListener("visibilitychange", refreshProductAccess);
@@ -2869,7 +2874,9 @@ projectSession.install(window, { onLeave: (event) => {
   simulation?.cancel();
   if (!event.persisted) canvasResizeObserver.disconnect();
 } });
-mountStudioNavigation(loadExample);
+mountStudioNavigation(loadExample, { onEnter: () => { void studioAccountLifecycle.enter(); } });
+const disposeResponsivePanels = bindMobileStudioPanels({document, window, setPanel:setWorkspacePanel});
+window.addEventListener("pagehide", event => {if (!event.persisted) disposeResponsivePanels();});
 
 const canvasControlsToggle = $("#canvasControlsToggle");
 canvasControlsToggle.addEventListener("click", () => {
