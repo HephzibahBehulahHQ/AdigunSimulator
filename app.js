@@ -1,3 +1,4 @@
+import { installShortStudioMenus, installShortOutputPanel } from "./js/studio-menu-viewport.mjs";
 import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
 import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
 import { createStudioAccountLifecycle } from "./js/studio-account-lifecycle.mjs";
@@ -2884,3 +2885,7 @@ canvasControlsToggle.addEventListener("click", () => {
   canvasControlsToggle.setAttribute("aria-pressed", String(hidden));
   canvasControlsToggle.textContent = hidden ? "Show canvas controls" : "Hide canvas controls";
 });
+
+installShortStudioMenus(document, window);
+
+installShortOutputPanel(document, window, t);
