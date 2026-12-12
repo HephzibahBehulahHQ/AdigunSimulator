@@ -12,7 +12,7 @@ test("Pages artifact contains committed runtime assets and exact revision, exclu
     await mkdir(repo);
     const git = (...args) => execFileSync("git", ["-C", repo, ...args], { stdio: "pipe" }).toString().trim();
     git("init", "-q");
-    const files = ["index.html", "app.js", "styles.css", "CNAME", "js/core.mjs", "examples/manifest.json", "library/parts-ledger.json", "assets/brand/logo.svg", "js/vendor/sdk.mjs", "scripts/private.mjs", ".env", "assets/.env", "tests/private.mjs"];
+    const files = ["index.html", "app.js", "styles.css", "CNAME", "js/core.mjs", "examples/manifest.json", "library/parts-ledger.json", "assets/brand/logo.svg","assets/media/simulator-native-studio-18ccb67f96c0.mp4","assets/media/simulator-native-studio-b4e1249d7b44.en.vtt","assets/unreviewed.mp4","assets/unreviewed.vtt", "js/vendor/sdk.mjs", "scripts/private.mjs", ".env", "assets/.env", "tests/private.mjs"];
     for (const path of files) { await mkdir(join(repo, path, ".."), { recursive: true }); await writeFile(join(repo, path), `committed:${path}`); }
     await writeFile(join(repo,"js/vendor/sdk.mjs"),'export const retained = "../native.js";');
     const inventory = { schemaVersion: 1, records: [{ id: "example.part", function: "trim  reference" }] };
@@ -26,6 +26,9 @@ test("Pages artifact contains committed runtime assets and exact revision, exclu
     assert.equal(await readFile(join(output, "app.js"), "utf8"), "committed:app.js");
     assert.equal(await readFile(join(output,"js/vendor/sdk.mjs"),"utf8"),'export const retained = "../native.js";');
     assert.equal(await readFile(join(output, "assets/brand/logo.svg"), "utf8"), "committed:assets/brand/logo.svg");
+    assert.equal(await readFile(join(output, "assets/media/simulator-native-studio-18ccb67f96c0.mp4"), "utf8"), "committed:assets/media/simulator-native-studio-18ccb67f96c0.mp4");
+    assert.equal(await readFile(join(output, "assets/media/simulator-native-studio-b4e1249d7b44.en.vtt"), "utf8"), "committed:assets/media/simulator-native-studio-b4e1249d7b44.en.vtt");
+    await assert.rejects(access(join(output,"assets/unreviewed.mp4")));await assert.rejects(access(join(output,"assets/unreviewed.vtt")));
     assert.equal(await readFile(join(output, inventoryPath), "utf8"), JSON.stringify(inventory) + "\n");
     assert.equal(JSON.parse(await readFile(join(output, "release.json"))).commit, result.commit);
     assert.match(JSON.parse(await readFile(join(output,"release.json"))).assetVersion,/^[a-f0-9]{20}$/);
