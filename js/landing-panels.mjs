@@ -1,0 +1,6 @@
+const names=['experiment','learn','examples'];
+function activate(name,focus=false){for(const key of names){const b=document.getElementById('landing-tab-'+key),p=document.getElementById('landing-'+key),selected=key===name;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;p.hidden=!selected;if(selected&&focus)b.focus();}}
+for(const name of names){const button=document.getElementById('landing-tab-'+name);button?.addEventListener('click',()=>activate(name));button?.addEventListener('keydown',event=>{let i=names.indexOf(name);if(event.key==='ArrowRight')i=(i+1)%3;else if(event.key==='ArrowLeft')i=(i+2)%3;else if(event.key==='Home')i=0;else if(event.key==='End')i=2;else return;event.preventDefault();activate(names[i],true);});}
+const labels={en:['Try the circuit','How it works','Start an example'],de:['Schaltung testen','So funktioniert es','Beispiel starten'],yo:['Ṣe àdánwò','Bí ó ṣe ń ṣiṣẹ́','Bẹ̀rẹ̀ àpẹẹrẹ'],pcm:['Try di circuit','How e dey work','Start example']};
+function translate(){const text=labels[document.documentElement.lang]||labels.en;names.forEach((name,i)=>{document.getElementById('landing-tab-'+name).textContent=text[i];});}
+new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});translate();
