@@ -8,12 +8,14 @@
     <title>AdigunSimulator — HB Elektroniker</title>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="product-shell.css" />
+    <link rel="stylesheet" href="assets/fixed-landing.css" />
   </head>
   <body>
     <div id="studio-overview" hidden>
       <header class="overview-nav" aria-label="Overview"><div class="product-company-identity"><a class="overview-brand" href="https://hephzibahbehulah.com/" aria-label="Hephzibah Behulah home"><img src="assets/brand/hephzibah-behulah-official.jpg" alt="Hephzibah Behulah" width="80" height="30"></a><nav class="product-company-brands" aria-label="Hephzibah Behulah brands"><a href="https://hephzibahbehulah.com/products?brand=Elektroniker" aria-label="Elektroniker" title="Elektroniker"><span aria-hidden="true">⚡</span><span class="company-brand-name">Elektroniker</span></a><a href="https://hephzibahbehulah.com/products?brand=Trading" aria-label="Trading" title="Trading"><span aria-hidden="true">📈</span><span class="company-brand-name">Trading</span></a><a href="https://hephzibahbehulah.com/products?brand=AI" aria-label="AI" title="AI"><span aria-hidden="true">🤖</span><span class="company-brand-name">AI</span></a><a href="https://hephzibahbehulah.com/products?brand=Evangelist" aria-label="Evangelist" title="Evangelist"><span aria-hidden="true">✝️</span><span class="company-brand-name">Evangelist</span></a><a href="https://hephzibahbehulah.com/products?brand=Politics" aria-label="Politics" title="Politics"><span aria-hidden="true">🏛️</span><span class="company-brand-name">Politics</span></a></nav><button id="landing-theme-toggle" class="icon-button" type="button" aria-label="Switch colour theme" data-i18n-aria="theme">☼</button></div><select id="landing-language" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="yo">Yorùbá</option><option value="pcm">Pidgin</option></select><a class="overview-pill" href="#studio" data-divider-copy="3">Open Studio →</a></header>
+      <nav class="landing-section-tabs" aria-label="Landing sections" role="tablist"><button type="button" id="landing-tab-experiment" role="tab" aria-selected="true" aria-controls="landing-experiment">Try the circuit</button><button type="button" id="landing-tab-learn" role="tab" aria-selected="false" aria-controls="landing-learn" tabindex="-1">How it works</button><button type="button" id="landing-tab-examples" role="tab" aria-selected="false" aria-controls="landing-examples" tabindex="-1">Start an example</button></nav>
       <main id="overview-content">
-        <section class="overview-hero" aria-labelledby="overview-heading">
+        <section id="landing-experiment" class="overview-hero" role="tabpanel" aria-labelledby="landing-tab-experiment">
           <div class="overview-intro">
             <h1 id="overview-heading" tabindex="-1"><span data-divider-copy="0">Build a circuit.</span><br><em data-divider-copy="1">Understand the result.</em></h1>
             <p data-divider-copy="2">Design connected circuits, compare linked Breadboard, Schematic and PCB views, and test the supported electrical models.</p>
@@ -24,7 +26,7 @@
 <div class="landing-divider-inputs"><label><span data-divider-copy="5">Supply (V)</span><input aria-label="Supply (V)" data-divider-input="supplyV" type="number" min="0" max="24" step="0.1" value="9"></label><label><span data-divider-copy="6">Upper resistor (kΩ)</span><input aria-label="Upper resistor (kΩ)" data-divider-input="upperKOhm" type="number" min="0.1" max="100" step="0.1" value="1"></label><label><span data-divider-copy="7">Lower resistor (kΩ)</span><input aria-label="Lower resistor (kΩ)" data-divider-input="lowerKOhm" type="number" min="0.1" max="100" step="0.1" value="2"></label></div>
 <dl class="landing-divider-results"><div><dt data-divider-copy="8">Circuit current</dt><dd data-divider-output="current"></dd></div><div><dt data-divider-copy="9">Output voltage</dt><dd data-divider-output="voltage"></dd></div><div><dt data-divider-copy="10">Source / resistor power</dt><dd data-divider-output="power"></dd></div></dl><p role="status" data-divider-status></p><p data-divider-copy="11">Ideal unloaded DC model. Change one value and compare voltage, current and power.</p><div class="landing-divider-actions"><button type="button" data-divider-download data-divider-copy="12">Download experiment JSON</button><button type="button" data-divider-reset data-divider-copy="13">Reset experiment</button><a href="#studio/divider" data-divider-copy="14">Open the default circuit →</a></div></section>
         </section>
-        <section class="overview-guide" aria-labelledby="overview-guide-heading">
+        <section id="landing-learn" class="overview-guide" role="tabpanel" aria-labelledby="landing-tab-learn" hidden>
           <h2 id="overview-guide-heading">From a connection to a reading</h2>
           <div class="overview-grid">
             <article><h3>Draw it</h3><p>Add components and connect their pins. Schematic, Breadboard, and PCB share the project’s component and net identities. Physical views flag any missing mappings.</p></article>
@@ -32,7 +34,7 @@
             <article><h3>Inspect it</h3><p>Use the floating controls to change views or run analysis. When the solver can produce supported readings, open the oscilloscope to examine the signal.</p></article>
           </div>
         </section>
-        <section class="overview-presets" aria-labelledby="overview-presets-heading">
+        <section id="landing-examples" class="overview-presets" role="tabpanel" aria-labelledby="landing-tab-examples" hidden>
           <h2 id="overview-presets-heading">Start with a working circuit</h2>
           <div class="overview-grid">
             <a href="#studio/led"><strong>LED current limiter</strong><span>See how a series resistor controls current. →</span></a>
@@ -778,6 +780,7 @@
       <footer class="site-footer product-studio-footer"><span>© <span id="copyright-year"></span> AdigunSimulator · HB Elektroniker</span><nav class="product-company-links" aria-label="Hephzibah Behulah links"><a href="https://hephzibahbehulah.com/about" target="_blank" rel="noopener noreferrer" data-i18n="companyAbout">About</a><a href="https://github.com/HephzibahBehulah" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://hephzibahbehulah.com/contact" target="_blank" rel="noopener noreferrer" data-i18n="companyContact">Contact</a><a href="https://hephzibahbehulah.com/" target="_blank" rel="noopener noreferrer" data-i18n="companyWebsite">Website</a><a href="https://www.facebook.com/Hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://x.com/HephzibaBehulah" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/hephzibahbehulah/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></footer>
     </div>
     <script type="module" src="app.js"></script>
+    <script type="module" src="js/landing-panels.mjs"></script>
   </body>
 </html>
 
