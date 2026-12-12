@@ -1,3 +1,4 @@
+import {readInterfacePreferences,saveInterfacePreference} from "./js/interface-preferences.mjs";
 import { installShortStudioMenus, installShortOutputPanel } from "./js/studio-menu-viewport.mjs";
 import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
 import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
@@ -120,8 +121,10 @@ if (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
 const STORAGE_KEY = PROJECT_STORAGE_KEY;
 const recentProjects = createRecentProjectStore();
 
+const interfacePreferences = readInterfacePreferences();
+document.body.classList.toggle("light", interfacePreferences.theme === "light");
 const state = {
-  project: createEmptyProject(),
+  project: createEmptyProject({locale: interfacePreferences.locale}),
   currentProjectId: null,
   savedDisposition: "empty",
   lastAnalysis: null,
@@ -2640,6 +2643,7 @@ $("#project-form").addEventListener("submit", (event) => {
   render();
 });
 $("#language").addEventListener("change", (event) => {
+  saveInterfacePreference("locale", event.target.value);
   state.project = { ...state.project, metadata: { ...state.project.metadata, locale: event.target.value } };
   state.dirty = true;
   render();
@@ -2688,7 +2692,10 @@ async function loadExample(path) {
   }
 }
 $("#load-example").addEventListener("click", () => { void loadExample($("#example-picker").value); });
-$("#theme-toggle").addEventListener("click", () => document.body.classList.toggle("light"));
+$("#theme-toggle").addEventListener("click", () => {
+  document.body.classList.toggle("light");
+  saveInterfacePreference("theme", document.body.classList.contains("light") ? "light" : "dark");
+});
 $("#global-search-toggle").addEventListener("click", () => {
   const search = $(".global-search");
   search.hidden = !search.hidden;

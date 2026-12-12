@@ -1,0 +1,46 @@
+{
+  "product": "AdigunSimulator",
+  "sourceRepository": "HephzibahBehulahHQ/AdigunSimulator",
+  "recordedSourceCommit": "a99857c1891e377991f9f201cd5f25ee6c883de3",
+  "sourceURL": "https://adigunsimulator.hephzibahbehulah.com/",
+  "example": "examples/002-dc-voltage-divider.adigun.json",
+  "viewport": {
+    "width": 1600,
+    "height": 1100,
+    "completeViewport": true
+  },
+  "durationSeconds": 37.28,
+  "actions": "Open native Studio and actual example; inspect Breadboard/Schematic/PCB previews; edit source9V to12V; native analytical calculation; save; download native project and simulation report.",
+  "verifiedResult": {
+    "sourceV": 12,
+    "upperOhm": 1000,
+    "lowerOhm": 2000,
+    "outputV": 8,
+    "currentA": 0.004,
+    "sourcePowerW": 0.048
+  },
+  "modelBoundary": "Ideal unloaded analytical DC voltage divider; PCB preview does not by itself certify manufacturing validity; not a general circuit solver.",
+  "cursor": "Event-driven pointer overlay follows actual native pointer events; controls operated through genuine browser interactions; no fabricated scene or output.",
+  "encoding": "System ffmpeg H264 yuv420p; full viewport, no crop, no stock content or fabricated scene/results; silent with English captions aligned to recorded action times.",
+  "artifacts": {
+    "video": {
+      "path": "assets/media/simulator-native-studio-18ccb67f96c0.mp4",
+      "sha256": "18ccb67f96c03357694f33a53f31e1995256c3da60c70f15528be2291ba76895",
+      "bytes": 1739073
+    },
+    "poster": {
+      "path": "assets/media/simulator-native-studio-1dca76ad5685.jpg",
+      "sha256": "1dca76ad5685a0fd828f49d368f6bb2de794fb6f4829ea670c74d77067dbff23",
+      "bytes": 203712
+    },
+    "captions": {
+      "path": "assets/media/simulator-native-studio-b4e1249d7b44.en.vtt",
+      "sha256": "b4e1249d7b44779e74d717c2ad4e22b7391c23482827415e6bb7bf527371d41e",
+      "bytes": 641
+    }
+  },
+  "exportEvidence": {
+    "projectSha256": "1a868c8ed569988ac634b185655925deb7b3f32b2e9c69191de1dccb6e3e67f6",
+    "reportSha256": "0a70e32d5e9f901b5a6bff9d1f55b3b106d2c7119ecf433274193d2c576aed19"
+  }
+}
