@@ -396,7 +396,8 @@ test("project import validates and confirms before resetting to an unsaved sessi
 
 test("boot is empty and transient snapshots are never hydrated by the app", async () => {
   const source = await readFile(new URL("../app.js", import.meta.url), "utf8");
-  assert.ok(source.includes("project: createEmptyProject()"));
+  assert.ok(source.includes("project: createEmptyProject({locale: interfacePreferences.locale})"));
+  assert.ok(source.includes("const interfacePreferences = readInterfacePreferences()"));
   assert.ok(source.includes("projectSession.install(window"));
   for (const removed of ["loadStarterExample", "initialProject", "readRecoveryDraft", "writeRecoveryDraft", "function loadProject"]) assert.equal(source.includes(removed), false, removed);
   const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
