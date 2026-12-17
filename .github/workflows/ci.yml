@@ -39,6 +39,8 @@ jobs:
           node-version: 22
       - name: Build committed Worker assets
         run: npm run build -- dist
+      - name: Require product-local release evidence
+        run: node scripts/product-release-gate.mjs --release
       - name: Deploy production Worker
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
