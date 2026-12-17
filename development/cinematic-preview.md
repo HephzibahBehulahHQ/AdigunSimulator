@@ -17,3 +17,7 @@ Resting scene is now clean actual native canvas-only footage, official identity/
 Learning, guide, task search, language/theme and corporate navigation are grouped on demand. The original native analysis/study and guarded Studio are preserved, with no fake session/editor access. Private Site presentation defaults clean at the bare URL through a presentation-only data attribute; product production remains opt-in until approval.
 
 The recorded editor pointer was removed by excluding the upper40px native canvas margin and starting the excerpt0.8s later. This retains genuine native pixels, with no painting/generated repair. Updated desktop/phone resting screenshots and native checks passed before private publication.
+
+## Latest owner-approved layout supersedes earlier clean-screen interpretation
+
+The active candidate follows AdigunSPs: licensed Chicago aerial movie (Life with Neil, CC BY3.0), official top identity/five brand links, horizontal central product name/entry, bottom compact icon dock and slim icon footer. The earlier single-corner-menu/native-only layout described above is superseded. Full attribution and Rajdhani SIL OFL licence are local and accessible through Media credits. Native footage remains an optional scene; actual native learning, exports, search, guides and guarded Studio are preserved on demand. All implementation and media are vendored locally, without fetching another owned repository. Production remains unchanged pending approval and release gates.

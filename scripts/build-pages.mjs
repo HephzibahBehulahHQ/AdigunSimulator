@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const inventoryJson = "library/component-inventory.json";
 const maxAssetBytes = 25 * 1024 * 1024;
 
-const ownedWorkflowMedia = ["assets/media/simulator-native-canvas-background.mp4", "assets/media/simulator-native-studio-18ccb67f96c0.mp4", "assets/media/simulator-native-studio-b4e1249d7b44.en.vtt"];
+const ownedWorkflowMedia = ["assets/media/chicago-aerial.mp4", "assets/media/simulator-native-canvas-background.mp4", "assets/media/simulator-native-studio-18ccb67f96c0.mp4", "assets/media/simulator-native-studio-b4e1249d7b44.en.vtt"];
 const publicFile = path => ownedWorkflowMedia.includes(path) || ["index.html", "app.js", "styles.css", "product-shell.css", "CNAME", ".well-known/hb-product.json"].includes(path)
   || /^(assets|js|library|examples)\//.test(path)
     && !path.split("/").some(part => part.startsWith("."))
