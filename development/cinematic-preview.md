@@ -12,6 +12,8 @@ The local canonical validator keeps every release gate pending for owner/scoped 
 
 ## FIRST clean-screen interpretation
 
-Resting scene is now clean actual native canvas-only footage, official identity/product name, one enter arrow and one edge action menu. It contains no editor menu/property/readout panels, subtitle, duplicate branding/footer strips or dense action row. The original full movie remains on demand. New provenance is `assets/media/simulator-native-canvas-background-provenance.json`; native part/pin labels are source canvas pixels, not fabricated UI. Its600×450 native crop is display-fitted; no new HD source-detail claim is made.
+Resting scene is now clean actual native canvas-only footage, official identity/product name, one enter arrow and one edge action menu. It contains no editor menu/property/readout panels, subtitle, duplicate branding/footer strips or dense action row. The original full movie remains on demand. New provenance is `assets/media/simulator-native-canvas-background-provenance.json`; native part/pin labels are source canvas pixels, not fabricated UI. Its600×410 native crop is display-fitted; no new HD source-detail claim is made.
 
 Learning, guide, task search, language/theme and corporate navigation are grouped on demand. The original native analysis/study and guarded Studio are preserved, with no fake session/editor access. Private Site presentation defaults clean at the bare URL through a presentation-only data attribute; product production remains opt-in until approval.
+
+The recorded editor pointer was removed by excluding the upper40px native canvas margin and starting the excerpt0.8s later. This retains genuine native pixels, with no painting/generated repair. Updated desktop/phone resting screenshots and native checks passed before private publication.
