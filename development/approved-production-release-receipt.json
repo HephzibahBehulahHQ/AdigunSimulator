@@ -1,0 +1,225 @@
+{
+  "product": "AdigunSimulator",
+  "status": "merged, published and actual public native checks passed",
+  "liveURL": "https://adigunsimulator.hephzibahbehulah.com/",
+  "pullRequest": {
+    "number": 1099,
+    "state": "merged",
+    "reviewedReleaseHead": "407671718c1f33a8b4ec7cbb2cc95cc6579af311",
+    "merge": "a485535f8109ea181daee5e2f670108028988231"
+  },
+  "exactHeadRequiredCI": {
+    "run": 50182911911,
+    "conclusion": "success"
+  },
+  "existingPublisher": {
+    "run": 50183142542,
+    "conclusion": "success"
+  },
+  "approvedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f",
+  "publicBytes": {
+    "normalCA": true,
+    "exactMergeBuildFiles": 16,
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 97325,
+        "sha256": "d486e36d8ad4141896f58689871ad1e84ea20bf7561ed898fe10aa4c76b4cea0"
+      },
+      {
+        "path": "release.json",
+        "bytes": 122,
+        "sha256": "600d1254130005f976e6562f8dd215e4fa1ec5509f4d020261d1d4891767470c"
+      },
+      {
+        "path": "product-shell.css",
+        "bytes": 26572,
+        "sha256": "f90f112fe91ec696de43f8ef6e85fe37bac2ffa28c9df02a8801ce443c0cf383"
+      },
+      {
+        "path": "js/cinematic-landing.mjs",
+        "bytes": 15903,
+        "sha256": "961406f58fcbc7c7133b70c745d8b1d072a19e82613dceef4f912c3d7d07b808"
+      },
+      {
+        "path": "js/landing-divider.mjs",
+        "bytes": 1094,
+        "sha256": "6e485ed77ca4c4b27df9162b57f8ae42515c6545616cff380931c50a98c2df15"
+      },
+      {
+        "path": "js/landing-divider-ui.mjs",
+        "bytes": 5427,
+        "sha256": "5de8a54962513f9df7a5130ea91eb836185676e2a7a3ca2e4ae69ed34083fe52"
+      },
+      {
+        "path": "js/core.mjs",
+        "bytes": 789589,
+        "sha256": "0a75a0f8ef8277392d35cf82fc9e59091f7dd7e93136b80d6872735afc60c1c0"
+      },
+      {
+        "path": "js/divider-conservation.mjs",
+        "bytes": 4149,
+        "sha256": "04e0959655582c536c58bf089e79d7afeebaf7cb0c2338fa0001c9cdb27ac722"
+      },
+      {
+        "path": "assets/media/chicago-aerial.mp4",
+        "bytes": 5083318,
+        "sha256": "c3a20e4d212650a80eb6d07a8c740cd037aaf5fe9f14d5aaa6063af7e785aeef"
+      },
+      {
+        "path": "assets/media/chicago-aerial.jpg",
+        "bytes": 227202,
+        "sha256": "393e51569a3900c7aabd7dfdde6c6ed126315ae87a91631cf5decc804e633326"
+      },
+      {
+        "path": "assets/media/chicago-aerial-provenance.json",
+        "bytes": 636,
+        "sha256": "5b3d833aa3204781f5609c86407912b4235166edf6a769c178b317f488c40a05"
+      },
+      {
+        "path": "assets/fonts/Rajdhani-SemiBold.ttf",
+        "bytes": 390340,
+        "sha256": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da"
+      },
+      {
+        "path": "assets/fonts/Rajdhani-OFL.txt",
+        "bytes": 4373,
+        "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f"
+      },
+      {
+        "path": "assets/brand/company-official.jpg",
+        "bytes": 54461,
+        "sha256": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95"
+      },
+      {
+        "path": "library/component-inventory.json",
+        "bytes": 18986554,
+        "sha256": "bc596f247fbaf9256de621483d34f486a1b497017cddb38bcacc86d2a52f27eb"
+      },
+      {
+        "path": "library/component-inventory.csv",
+        "bytes": 18247815,
+        "sha256": "8b7cdc0e6a44029726db2e3d85cc07ab32b253bce312214c28be413f0cae2dc4"
+      }
+    ]
+  },
+  "approvedPreviewComparison": {
+    "status": "passed",
+    "reviewedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f",
+    "publicComparisonBasedOn": "Actual normal-CA public bytes first matched current merged build; local immutable approved package compared here",
+    "files": [
+      {
+        "path": "index.html",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "product-shell.css",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "js/cinematic-landing.mjs",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "js/landing-divider.mjs",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "js/landing-divider-ui.mjs",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "js/core.mjs",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "js/divider-conservation.mjs",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/media/chicago-aerial.mp4",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/media/chicago-aerial.jpg",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/media/chicago-aerial-provenance.json",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/fonts/Rajdhani-SemiBold.ttf",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/fonts/Rajdhani-OFL.txt",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "assets/brand/company-official.jpg",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "library/component-inventory.json",
+        "rawExact": true,
+        "normalization": null
+      },
+      {
+        "path": "library/component-inventory.csv",
+        "rawExact": true,
+        "normalization": null
+      }
+    ],
+    "releaseMetadata": "Simulator release.json intentionally records actual new production merge; not expected identical to older private build."
+  },
+  "independentRootProof": {
+    "receiptPath": "/workspace/shared/simulator-independent-approved-public.json",
+    "result": "passed",
+    "comparison": "Osc core raw bytes match approved package; Simulator markup/modules differ only by literal build cache token ?v=a55ea600225f3022126f; approved CSS/cinema/video raw bytes match."
+  },
+  "actualPublicNativeVerification": {
+    "scope": "Approved SPs-reference cinematic entrance, existing native divider analysis/study controls and guarded native Studio route; no account/session injection, backend writes, new physical-circuit certification or fake editor.",
+    "checks": [
+      "One original native Studio canvas retained; reduced-motion background paused; account API requests blocked during QA",
+      "1440x900 entrance controls fit and are pointer reachable",
+      "320x568 entrance controls fit and are pointer reachable",
+      "568x320 entrance controls fit and are pointer reachable",
+      "Four written task/control languages and original translated native study; Escape restores opener",
+      "Actual native engine:9V/1kΩ/2kΩ gives6V;12V gives8V and4mA; real experiment JSON contains those engine results",
+      "Original guide preserved on demand; original study reset works",
+      "All five optional corporate brand links use real routes and safe new tabs",
+      "Original guarded native Studio opens without bypass; unavailable account leaves editor inert rather than faking editable access"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  "actualPublicMediaAndFrameVerification": "Passed both normal public bare URLs: top/centre/dock/footer geometry+hit targets3viewports, credits/local font link, real decoded videoWidth/readyState/currentTime play/pause, native/city scene selection.",
+  "authorization": {
+    "record": "development/owner-authorized-release.json",
+    "scope": "explicit-owner-approved-preview-release-2026-12-17",
+    "sourceDigest": "78bf5263ee4bc530539d22c93a891609d943c532f09f172a9251b22eba0e61ff",
+    "canonicalGateStatuses": "All13pending outcomes remain pending; no blanket privacy/account/backend/native-speaker/hardware certification."
+  },
+  "limits": [
+    "No secure native account/member sessions were supplied or fabricated; cloud/member save/reopen and cross-user privacy remain unverified.",
+    "Native browser QA used own-origin requests and blocked account APIs; no users/emails/provider/auth flags/credentials/schema/billing changed.",
+    "Normal-CA curl establishes public bytes. Chromium ignoreHTTPSErrors was only an explicit environment-proxy-CA accommodation, not native session bypass.",
+    "Osc CSP remains connect-src none. Native movie/image decoding checks respect media/img CSP; separate normal-CA curl verified exact bytes.",
+    "Approved MP4 runtime/layout preserved; unreviewed WebM/design changes not included."
+  ],
+  "followUpState": "No further runtime/design edits; other product releases remain separately gated."
+}
