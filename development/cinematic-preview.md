@@ -9,3 +9,9 @@ Four written task/control languages and original learning guide are preserved. T
 Evidence: `development/cinematic-native-evidence.json`, actual browser controls/engine/download/guarded route. Native unit checks: `node --test tests/landing-divider.test.mjs tests/divider-conservation.test.mjs`. Build reads committed local Git objects through the existing explicit public allowlist. Optional corporate links open safe new tabs and do not supply runtime imports.
 
 The local canonical validator keeps every release gate pending for owner/scoped review and blocks production. No SPs owner-release exception copied.
+
+## FIRST clean-screen interpretation
+
+Resting scene is now clean actual native canvas-only footage, official identity/product name, one enter arrow and one edge action menu. It contains no editor menu/property/readout panels, subtitle, duplicate branding/footer strips or dense action row. The original full movie remains on demand. New provenance is `assets/media/simulator-native-canvas-background-provenance.json`; native part/pin labels are source canvas pixels, not fabricated UI. Its600×450 native crop is display-fitted; no new HD source-detail claim is made.
+
+Learning, guide, task search, language/theme and corporate navigation are grouped on demand. The original native analysis/study and guarded Studio are preserved, with no fake session/editor access. Private Site presentation defaults clean at the bare URL through a presentation-only data attribute; product production remains opt-in until approval.
