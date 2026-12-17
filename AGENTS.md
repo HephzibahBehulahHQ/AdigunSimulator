@@ -130,3 +130,5 @@ These instructions remain active wherever they have been configured until explic
 ## Cinematic rollout review gate
 
 Private cinematic work remains opt-in until real owner website preview approval. Use local `development/release-gate.json` and `scripts/product-release-gate.mjs`; no runtime Brand Rules fetch. Preserve real native engine/editor and all auth guards, truthful four-language learning scope and local assets. Optional corporate navigation opens new tabs; required runtime survives deletion of other owned repositories. Never copy a different product release exception or fabricate live account evidence.
+
+FIRST clean-screen rule: at rest show clean actual native canvas-only footage (no full editor GUI, menus, metric/readout panels or paragraphs), official identity/product name, one clear enter arrow and one sparse edge action menu. Place all lessons, full films, search, guide, preferences and company navigation on demand. Preserve the actual guarded Studio and truthful model limits; never fake a native session/editor. Private preview bare URL must work while explicit Studio routes remain native.
