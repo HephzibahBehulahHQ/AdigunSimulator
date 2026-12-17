@@ -1,0 +1,18 @@
+{
+  "product": "AdigunSimulator",
+  "source": "assets/media/simulator-native-studio-18ccb67f96c0.mp4",
+  "originalProvenance": "assets/media/simulator-native-studio-provenance.json",
+  "recordedSourceCommit": "a99857c1891e377991f9f201cd5f25ee6c883de3",
+  "startSeconds": 11.5,
+  "durationSeconds": 7,
+  "crop": {
+    "x": 310,
+    "y": 300,
+    "width": 600,
+    "height": 410
+  },
+  "scope": "Actual native main-canvas pixels only, from existing product-owned recording; excludes editor menus, property controls, metrics, toolbar and floating bot. Native part labels/geometry are retained as source pixels. No fabricated editor, trace or engine output.",
+  "originalFilmPreserved": true,
+  "limit": "Original600x410 crop is fitted to the display; no claim of newly captured HD detail or live project state. The original full-resolution film remains on demand.",
+  "pointerExclusion": "Canvas crop starts40px lower and footage starts0.8s later, excluding recorded editor pointer in the upper native canvas margin. Native source pixels only; no painting/generated repair."
+}

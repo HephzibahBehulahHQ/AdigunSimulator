@@ -38,3 +38,8 @@ AdigunSimulator is an HB Elektroniker project.
 ## Circuit learning
 
 The native DC divider output includes a [Kirchhoff voltage and power-balance experiment](docs/DIVIDER_CONSERVATION_EXPERIMENT.md), using real component edits and the existing circuit solver in all four interface languages.
+
+
+## Cinematic owner-review preview
+
+The optional cinematic candidate keeps the native divider study/analysis, original guarded Studio and complete original film. Its resting scene follows the approved AdigunSPs top identity/brands, central entry, bottom icon dock and slim footer, with licensed cinematic footage. Production remains unchanged pending approval and local release gates. Actual interactive owner-private review URL and scope are recorded in `development/private-preview-receipt.json`; no account/backend certification is implied.
