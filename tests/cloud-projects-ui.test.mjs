@@ -117,10 +117,11 @@ test("cloud project results from a previous account cannot replace the current a
  test("the actual app account/cloud wiring performs only one list request per Manage click",async()=>{
   const elements=new Map();const get=selector=>{if(!elements.has(selector))elements.set(selector,new Element());return elements.get(selector)};
   get("#account-dialog").querySelector=()=>new Element();const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Element()};
-  const accountSession={state:{status:"signed-in",user:{id:"A",email:"a@example.test"}}};let lists=0;
+  const accountSession={state:{status:"signed-in",user:{id:"A",email:"a@example.test"}}};let lists=0,saveRefreshes=0;
   const state={project:{metadata:{locale:"en",name:"A"},components:[]},dirty:false};const cloudProjectsUi=createCloudProjectsUi({document,account:accountSession,store:{async list(){lists++;return []}},translate:(_,key)=>key,getLocale:()=>"en",getProject:()=>state.project,onOpenDocument:async()=>{}});
   const source=await readFile(new URL("../app.js",import.meta.url),"utf8");const start=source.indexOf("accountUi = createAccountUi({"),end=source.indexOf("accountProfileUi = createAccountProfileUi",start);
   assert.ok(start>=0&&end>start);
-  runInNewContext(source.slice(start,end),{document,createAccountUi,accountSession,state,cloudProjectsUi,translate:(_,key)=>key,accountProjectScope:{transition:()=>({changed:false})},renderWorkspaceAccess(){},accountProfileUi:undefined,openAccountDeviceDraft(){},confirmDiscardChanges:async()=>true});
+  runInNewContext(source.slice(start,end),{document,createAccountUi,accountSession,state,cloudProjectsUi,translate:(_,key)=>key,accountProjectScope:{transition:()=>({changed:false})},renderWorkspaceAccess(){},accountProfileUi:undefined,projectSaveUi:{renderAccount(){saveRefreshes++;}},openAccountDeviceDraft(){},confirmDiscardChanges:async()=>true});
+  assert.ok(saveRefreshes>0);
   await get("#account-cloud-manage").fire("click");await sleepTurn();assert.equal(lists,1);
  });

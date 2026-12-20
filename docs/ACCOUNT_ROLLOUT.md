@@ -27,3 +27,15 @@ Status: bounded device-ownership release candidate, **not a completed account ro
 6. Existing native project/storage round trips and accessibility checks after any later changes; exact-head CI and normal publisher; verify actual live source. No deployment claim until all relevant gates pass.
 
 No existing save is deleted, no draft is automatically uploaded, and no other account's draft is automatically adopted. An explicit guest import is an explicit local copy into the current working canvas; it remains unsaved until the learner chooses a real save destination.
+
+## 20 December 2026: named Save and shared-computer standard
+
+Adopts [HB account-and-saving standard v1](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules/blob/41f8dcc/global-accounts-and-trials/account-and-saving-standard.md) as a development reference, never a runtime dependency. The focused candidate adds explicit native project naming and device/cloud/download destinations, identity-preserving rename, explicit separate-copy identity, durable acknowledgements, stale-operation fencing, and continuity-bound guest recovery. Historical unassigned guest records remain quarantined without deletion or arbitrary import. Browser downloads truthfully report a request rather than guaranteed disk persistence. Real provider two-account/direct-ID server checks remain pending owner private verification; controlled-provider browser checks do not certify hosted privacy. Profile provisioning is separately reviewed and its feature flag remains off.
+
+### Guest document continuity hardening
+
+Every new document now creates a fresh guest nonce; copied sessionStorage does not establish ownership. This prevents duplicated pre-sign-in tabs from sharing guest saved-project, Recent or recovery namespaces. Reloaded guest documents cannot automatically reopen earlier anonymous work: prior bytes remain quarantined, never deleted or assigned to another user. Download a native file before leaving, or explicitly import the current document draft into its first verified account. Verified member saved/recovery namespaces and current-document guest import remain intact. This is browser application isolation, not encryption against browser-profile or operating-system inspection. Real controlled-account hosted privacy acceptance remains pending.
+
+### Explicit computer-file location
+
+Save destinations distinguish **Save in this browser** (browser storage), private cloud, and **Save on this device…** (a secure supported system Save As picker). Where the system picker is unavailable, the native-file destination says **Download a file** and explains the browser setting for asking where to save. The picker is invoked directly in the submit user gesture; cancellation or failure never silently falls back to a download. Native filename, metadata and identity are preserved; choosing a file destination makes no extra manual browser/cloud save. All four locales carry these labels and explanations.

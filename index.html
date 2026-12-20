@@ -503,7 +503,7 @@
           </form>
         </section>
         <form id="project-form" class="property-form hidden">
-          <label><span data-i18n="projectName">Project name</span> <input id="project-name" required /></label>
+          <label><span data-i18n="projectName">Project name</span> <input id="project-name" maxlength="100" required /></label>
           <label><span data-i18n="locale">Locale</span> <input id="project-locale" readonly /></label>
           <button class="outline-button" type="submit" data-i18n="applyProject">Apply project settings</button>
         </form>
@@ -752,6 +752,25 @@
         </div>
       </form>
       <p id="account-message" class="account-message" role="status" aria-live="polite"></p>
+    </dialog>
+    <dialog id="project-save-dialog" class="project-save-dialog" aria-labelledby="project-save-title">
+      <form id="project-save-form">
+        <div class="project-save-heading"><h2 id="project-save-title" data-i18n="saveNamedProject">Save project</h2><button id="project-save-cancel" type="button" class="secondary-button" data-i18n="accountClose">Close</button></div>
+        <p><span data-i18n="saveWorkspaceOwner">Workspace:</span> <strong id="project-save-owner"></strong></p>
+        <label for="project-save-name" data-i18n="projectName">Project name</label>
+        <input id="project-save-name" maxlength="100" required autocomplete="off" />
+        <label for="project-save-destination" data-i18n="saveDestination">Where do you want to save?</label>
+        <select id="project-save-destination" required>
+          <option value="" data-i18n="saveChooseDestination">Choose a destination</option>
+          <option value="device" data-i18n="saveOnDevice">Save in this browser</option>
+          <option value="cloud" data-i18n="saveToMyCloud">Save to my cloud</option>
+          <option value="download" data-i18n="saveDownloadFile">Download a file</option>
+        </select>
+        <p id="project-save-help"></p>
+        <label class="project-save-copy"><input id="project-save-copy" type="checkbox" /><span data-i18n="saveSeparateCopy">Create a separate copy with a new project ID</span></label>
+        <button id="project-save-confirm" type="submit" class="gold-button" data-i18n="saveConfirmDestination">Save to selected destination</button>
+        <p id="project-save-message" role="status" aria-live="polite"></p>
+      </form>
     </dialog>
     <dialog id="cloud-save-dialog" aria-labelledby="cloud-save-title" aria-describedby="cloud-save-disclosure">
       <form method="dialog">

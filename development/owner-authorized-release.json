@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "New owner authority for bounded device/account ownership correction. This is not a claim that the owner reviewed the changed account UI or that pending privacy/profile/backend checks passed.",
-  "sourceDigest": "64eba3a05c9b0605313093972cbce2ce06dedf91fb3fb7a666f8c38e494b7d57",
+  "instruction": "Owner-directed file picker and distinct browser storage choices. No full privacy certification.",
+  "sourceDigest": "becdb933200b88b04b6f693c3942acedfbf2d76dc3d5e8e76fe9ab6c294b02d3",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -717,6 +717,7 @@
     "js/pin-substitution-preview.mjs",
     "js/plc-start-stop-sequence.mjs",
     "js/project-appearance.mjs",
+    "js/project-save-ui.mjs",
     "js/project-session.mjs",
     "js/pwm-fan-controller.mjs",
     "js/qfn-footprint-review.mjs",
@@ -4566,6 +4567,7 @@
     "tests/preview-server.test.mjs",
     "tests/print-scene-extent.test.mjs",
     "tests/product-account-worker.test.mjs",
+    "tests/project-save-ui.test.mjs",
     "tests/project-session.test.mjs",
     "tests/recent-projects.test.mjs",
     "tests/recovery-storage.test.mjs",
@@ -4612,12 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "All pending evidence remains pending. No account/member/two-user privacy/hardware/native-speaker result is claimed. No provider/auth flag/credential/schema/billing changes, users or emails. No unreviewed WebM/layout changes. Exact product-local source exception only; normal canonical validator unchanged.",
+  "limits": "All13 pending gates remain pending. Actual native browser controlled-system-picker tests prove invocation/filename/content/cancel semantics, not an actual OS file dialog or hosted two-account privacy. No provider changes/emails/profile enablement. Current guest continuity hardening retained.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
-  "previousApprovedEntrance": {
-    "reviewedPrivateURL": "https://adigunsimulator-native-preview-20261217.balancedgnat256.chatgpt.site/",
-    "reviewedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f"
-  },
-  "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md"
+  "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
+  "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
+  "reviewedBy": "/root",
+  "reviewedAt": "2026-12-20T10:27:11.507711+00:00",
+  "reviewedSourceCommit": "58007ea69a2aacd5b4a5ea34d09b9d9535122fc0",
+  "supersedesRecordBlob": "d1e7c287af0b2a1e46ba827e03c488e463521a3e"
 }

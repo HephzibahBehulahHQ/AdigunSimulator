@@ -1,4 +1,4 @@
-export function createCloudProjectsUi({ document, account, store, translate, getLocale, getProject, onOpenDocument, onSaved = () => {} }) {
+export function createCloudProjectsUi({ document, account, store, translate, getLocale, getProject, onOpenDocument, onSaved = () => {}, onSaveRequested = null }) {
   const saveButton = document.querySelector("#account-cloud-save");
   const manageButton = document.querySelector("#account-cloud-manage");
   const saveDialog = document.querySelector("#cloud-save-dialog");
@@ -148,7 +148,7 @@ export function createCloudProjectsUi({ document, account, store, translate, get
     manager.showModal();
     void refresh();
   }
-  saveButton.addEventListener("click", openSaveDialog);
+  saveButton.addEventListener("click", onSaveRequested || openSaveDialog);
   manageButton.addEventListener("click", openManager);
 
   document.querySelector("#cloud-refresh").addEventListener("click", () => { void refresh(); });

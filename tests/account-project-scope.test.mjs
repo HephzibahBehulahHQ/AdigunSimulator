@@ -7,12 +7,12 @@ import { readFile } from 'node:fs/promises';
 import { runInNewContext } from 'node:vm';
 function setup() { const values = new Map(); return { values, storage:{ getItem:key=>values.get(key)??null, setItem:(key,value)=>values.set(key,value) } }; }
 const member=id=>({status:'signed-in',user:{id}});
-test('account namespace is based on stable ID, leaves legacy data guest-only and separates saved keys and recent databases',()=>{
+test('account namespace is based on stable ID, quarantines unassigned legacy data and separates saved keys and recent databases',()=>{
  const {storage,values}=setup();values.set(LEGACY_DEVICE_PROJECT_KEY,'legacy guest');const scope=createAccountProjectScope({storage});
  const guestKey=scope.savedKey,guestDB=scope.recentDatabase;scope.transition(member('A'));const aKey=scope.savedKey,aDB=scope.recentDatabase;
- assert.equal(scope.readDraft(),null);assert.equal(scope.readDraft({guestImport:true}),'legacy guest');
+ assert.equal(scope.readDraft(),null);assert.equal(scope.readDraft({guestImport:true}),null);
  storage.setItem(aKey,'A private');scope.transition(member('B'));assert.notEqual(scope.savedKey,aKey);assert.notEqual(scope.recentDatabase,aDB);assert.notEqual(scope.recentDatabase,guestDB);assert.equal(storage.getItem(scope.savedKey),null);
- scope.transition(member('A'));assert.equal(storage.getItem(scope.savedKey),'A private');assert.equal(values.get(guestKey),'legacy guest');assert.equal(deviceProjectNamespace('a/b'),'user:a%2Fb');
+ scope.transition(member('A'));assert.equal(storage.getItem(scope.savedKey),'A private');assert.equal(values.get(LEGACY_DEVICE_PROJECT_KEY),'legacy guest');assert.notEqual(guestKey,LEGACY_DEVICE_PROJECT_KEY);assert.equal(deviceProjectNamespace('a/b'),'user:a%2Fb');
 });
 test('old-owner draft is preserved without adoption by the next owner, including offline/quota failures',()=>{
  for(const failing of [false,true]){const {storage}=setup();if(failing)storage.setItem=()=>{throw Error('quota')};const scope=createAccountProjectScope({storage});scope.transition(member('A'));const result=scope.transition(member('B'),'A unsaved');assert.equal(result.persisted,!failing);assert.equal(scope.readDraft(),null);scope.transition(member('A'));assert.equal(scope.readDraft(),'A unsaved');}
@@ -32,4 +32,36 @@ test('delayed A Recent get cannot install its project into B native canvas',asyn
 test('delayed A Recent deletion cannot prompt or delete after B owns the UI',async()=>{
  const source=await readFile(new URL('../app.js',import.meta.url),'utf8');const start=source.indexOf('async function removeSelectedRecentProject()'),end=source.indexOf('async function openSelectedRecentProject()',start);const {storage}=setup();const scope=createAccountProjectScope({storage});scope.transition(member('A'));let resolve,deleted=false,prompted=false;
  const run=runInNewContext(source.slice(start,end)+'\nremoveSelectedRecentProject',{accountProjectScope:scope,$:()=>({value:'private-A'}),recentProjects:{get:()=>new Promise(r=>resolve=r),async delete(){deleted=true}},confirm(){prompted=true;return true},showDialog(){throw Error('unexpected')},t:key=>key});const pending=run();scope.transition(member('B'));resolve({id:'private-A',name:'A private name'});await pending;assert.equal(prompted,false);assert.equal(deleted,false);
+});
+
+ test('same normal browser A logout to B cannot restore or import A guest/private drafts, and A can recover only its own',()=>{
+  const {storage}=setup();const scope=createAccountProjectScope({storage});scope.transition(member('A'),'A guest work');const aKey=scope.savedKey,aRecent=scope.recentDatabase,ticket=scope.capture();
+  scope.transition({status:'account-required'},'A private work');scope.transition(member('B'));
+  assert.equal(scope.readDraft(),null);assert.equal(scope.readDraft({guestImport:true}),null);assert.notEqual(scope.savedKey,aKey);assert.notEqual(scope.recentDatabase,aRecent);
+  scope.transition({status:'account-required'});scope.transition(member('A'));assert.equal(scope.readDraft(),'A private work');assert.equal(scope.readDraft({guestImport:true}),'A guest work');assert.equal(ticket(),false);
+ });
+ test('guest expiry and BFCache suspension invalidate active work without exposing an unassigned legacy draft',()=>{
+  const {storage}=setup();const scope=createAccountProjectScope({storage});const ticket=scope.capture();assert.equal(scope.transition({status:'guest-expired'},'current guest').changed,true);assert.equal(ticket(),false);
+  scope.transition(member('A'));assert.equal(scope.readDraft({guestImport:true}),'current guest');scope.checkpoint('A checkpoint');const active=scope.capture();assert.equal(scope.transition({status:'loading',event:'BFCACHE_REVALIDATE'},'A current').changed,true);assert.equal(active(),false);assert.equal(scope.readDraft({guestImport:true}),null);scope.transition(member('B'));assert.equal(scope.readDraft(),null);assert.equal(scope.readDraft({guestImport:true}),null);
+ });
+ test('claimed guest continuity cannot be resurrected through a later tab/session namespace',()=>{
+  const {storage}=setup();const sessionValues=new Map();const sessionStorage={getItem:k=>sessionValues.get(k),setItem:(k,v)=>sessionValues.set(k,v)};let id=0;const options={storage,sessionStorage,newGuestId:()=>String(++id)};
+  const first=createAccountProjectScope(options);const originalSession=[...sessionValues.values()][0];first.transition(member('A'),'bound A draft');for(const k of sessionValues.keys())sessionValues.set(k,originalSession);
+  const second=createAccountProjectScope(options);second.transition(member('B'));assert.equal(second.readDraft({guestImport:true}),null);assert.equal(second.readDraft(),null);
+ });
+test('even a forced duplicate nonce cannot reassign continuity claimed by first verified owner',()=>{const {storage}=setup();const sessionValues=new Map();const sessionStorage={getItem:k=>sessionValues.get(k),setItem:(k,v)=>sessionValues.set(k,v)};const options={storage,sessionStorage,newGuestId:()=> 'forced-shared-guest-nonce'};const first=createAccountProjectScope(options);const copiedTab=createAccountProjectScope(options);first.checkpoint('A pending guest');first.transition(member('A'));copiedTab.transition(member('B'),'stale A guest canvas');assert.equal(copiedTab.readDraft({guestImport:true}),null);first.transition({status:'account-required'});first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A pending guest');});
+
+test('cloned guest sessionStorage never shares saved, Recent or recovery scope before first claim',()=>{
+ const {storage}=setup(),sessionA=new Map();let sequence=0;
+ const make=session=>createAccountProjectScope({storage,sessionStorage:{getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)},newGuestId:()=>`document-guest-${++sequence}`});
+ const first=make(sessionA);storage.setItem(first.savedKey,'A guest saved project');first.checkpoint('A guest recovery');const clone=make(new Map(sessionA));
+ assert.notEqual(clone.savedKey,first.savedKey);assert.notEqual(clone.recentDatabase,first.recentDatabase);assert.equal(storage.getItem(clone.savedKey),null);assert.equal(clone.readDraft(),null);
+ clone.transition(member('B'));assert.equal(clone.readDraft({guestImport:true}),null);first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A guest recovery');
+ assert.equal(storage.getItem(first.savedKey),null);first.transition({status:'account-required'});first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A guest recovery');
+});
+test('reload quarantines historical guest bytes but preserves verified member saved and recovery namespaces',()=>{
+ const {storage}=setup(),session=new Map();let sequence=0;const options={storage,sessionStorage:{getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)},newGuestId:()=>`document-guest-${++sequence}`};
+ const first=createAccountProjectScope(options),guestKey=first.savedKey;storage.setItem(guestKey,'quarantined guest saved');first.checkpoint('quarantined guest recovery');
+ const second=createAccountProjectScope(options);assert.notEqual(second.savedKey,guestKey);assert.equal(second.readDraft(),null);assert.equal(storage.getItem(guestKey),'quarantined guest saved');
+ first.transition(member('A'));const memberKey=first.savedKey;storage.setItem(memberKey,'A saved');first.checkpoint('A recovery');second.transition(member('A'));assert.equal(second.savedKey,memberKey);assert.equal(storage.getItem(second.savedKey),'A saved');assert.equal(second.readDraft(),'A recovery');
 });
