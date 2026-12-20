@@ -2,6 +2,7 @@ import {readInterfacePreferences,saveInterfacePreference} from "./js/interface-p
 import { installShortStudioMenus, installShortOutputPanel } from "./js/studio-menu-viewport.mjs";
 import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
 import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
+import { createAccountProjectScope } from "./js/account-project-scope.mjs";
 import { createStudioAccountLifecycle } from "./js/studio-account-lifecycle.mjs";
 import { mountStudioNavigation, studioRoute } from "./js/studio-navigation.mjs";
 import { parseExampleProject, canLoadExampleAnalysis } from './js/example-loading.mjs';
@@ -44,7 +45,7 @@ import { movePcbFootprint } from "./js/pcb-edit.mjs";
 import { rotatePcbFootprint } from "./js/pcb-rotate.mjs";
 import { createPcbRoute } from "./js/pcb-routing.mjs";
 import { CANVAS_ZOOM, createCanvasCamera, zoomCanvasCamera, canvasClientPoint, canvasClientDelta } from "./js/canvas-camera.mjs";
-import { PROJECT_STORAGE_KEY, createProjectSession, confirmProjectReplacement } from "./js/project-session.mjs";
+import { createProjectSession, confirmProjectReplacement } from "./js/project-session.mjs";
 import { createRecentProjectStore } from "./js/recent-projects.mjs";
 import { exportPcbFabrication, validatePcbFabrication } from "./js/pcb-export.mjs";
 import { createManufacturingExportPack } from "./js/manufacturing-export-pack.mjs";
@@ -118,8 +119,8 @@ import { answerBotProductQuestion, getBotQuestionClarification, isBotProjectGoal
 const yearLabel = document.querySelector("#copyright-year");
 if (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
 
-const STORAGE_KEY = PROJECT_STORAGE_KEY;
-const recentProjects = createRecentProjectStore();
+const accountProjectScope = createAccountProjectScope();
+let recentProjects = createRecentProjectStore(indexedDB, { databaseName:accountProjectScope.recentDatabase });
 
 const interfacePreferences = readInterfacePreferences();
 document.body.classList.toggle("light", interfacePreferences.theme === "light");
@@ -392,7 +393,7 @@ async function resetCanvas() {
 async function openSavedProject() {
   const isCurrent = projectSession.beginLoad();
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const stored = localStorage.getItem(accountProjectScope.savedKey);
     if (!stored) return showDialog(t("openSavedProject"), t("noSavedProject"));
     const project = parseProject(stored);
     if (!await confirmDiscardChanges() || !isCurrent()) return;
@@ -404,11 +405,11 @@ async function openSavedProject() {
 
 function deleteSavedProject() {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const stored = localStorage.getItem(accountProjectScope.savedKey);
     if (!stored) return showDialog(t("deleteSavedProject"), t("noSavedProject"));
     const project = parseProject(stored);
     if (!confirm(`${t("deleteSavedProjectPrompt")}\n\n${project.metadata.name}`)) return;
-    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(accountProjectScope.savedKey);
     if (state.savedDisposition === "local" && state.currentProjectId === project.id) {
       state.dirty = true;
       updateSaveState();
@@ -434,8 +435,10 @@ function populateRecentProjectPicker(records) {
 }
 
 async function openRecentProjectsDialog() {
+  const isCurrentOwner = accountProjectScope.capture();
   try {
     const records = await recentProjects.list();
+    if (!isCurrentOwner()) return;
     populateRecentProjectPicker(records);
     $("#recent-project-status").hidden = true;
     if (!records.length) return showDialog(t("openRecentProject"), t("noRecentProjects"));
@@ -444,14 +447,18 @@ async function openRecentProjectsDialog() {
 }
 
 async function removeSelectedRecentProject() {
+  const isCurrentOwner = accountProjectScope.capture();
+  const ownerStore = recentProjects;
   const id = $("#recent-project-picker").value;
   if (!id) return;
   try {
-    const record = await recentProjects.get(id);
+    const record = await ownerStore.get(id);
+    if (!isCurrentOwner()) return;
     if (!record) return void openRecentProjectsDialog();
     if (!confirm(`${t("removeRecentProjectPrompt")}\n\n${record.name}`)) return;
-    await recentProjects.delete(id);
-    const records = await recentProjects.list();
+    await ownerStore.delete(id);
+    const records = await ownerStore.list();
+    if (!isCurrentOwner()) return;
     populateRecentProjectPicker(records);
     const status = $("#recent-project-status");
     status.textContent = records.length
@@ -483,7 +490,7 @@ function saveLocal() {
   try {
     const project = state.project;
     const serialized = serializeProject(project);
-    localStorage.setItem(STORAGE_KEY, serialized);
+    localStorage.setItem(accountProjectScope.savedKey, serialized);
     recentProjects.save(project, serialized).catch((error) => log(`[RECENTS] ${error.message}`));
     componentPropertiesUi.resetSession();
     projectSession.markSaved("local");
@@ -2795,6 +2802,21 @@ const accountClient = createAccountClient();
 const accountSession = createAccountSession(accountClient, {
   onState: accountState => accountUi?.renderState(accountState)
 });
+async function openAccountDeviceDraft(guestImport = false) {
+  const isCurrentOwner = accountProjectScope.capture();
+  const serialized = accountProjectScope.readDraft({ guestImport });
+  if (!serialized) return showDialog(t("accountDeviceDraft"), t("accountNoDeviceDraft"));
+  try {
+    const project = parseProject(serialized);
+    if (guestImport && !confirm(t("accountGuestImportPrompt"))) return;
+    if (!await confirmDiscardChanges() || !isCurrentOwner()) return;
+    projectSession.reset(project, { dirty:true });
+    componentPropertiesUi.resetSession();
+    updateSaveState();
+    // Explicit opening/importing is a local working copy, never an automatic cloud save.
+    log("[DEVICE DRAFT] Explicitly opened a device draft; no cloud upload made.");
+  } catch { showDialog(t("accountDeviceDraft"), t("cloudInvalidProject")); }
+}
 const cloudProjectsUi = createCloudProjectsUi({
   document,
   account: accountSession,
@@ -2827,8 +2849,22 @@ accountUi = createAccountUi({
   translate,
   getLocale: () => state.project.metadata.locale,
   onCloudSave: () => cloudProjectsUi.openSaveDialog?.(),
+  onDeviceDraft: () => openAccountDeviceDraft(false),
+  onGuestImport: () => openAccountDeviceDraft(true),
+  beforeSignOut: () => confirmDiscardChanges(),
   onCloudManage: () => cloudProjectsUi.openManager?.(),
   onAccountState: accountState => {
+    const snapshot = state.dirty || state.project.components?.length || state.project.nodes?.length
+      ? serializeProject(state.project) : null;
+    const change = accountProjectScope.transition(accountState, snapshot);
+    if (change.changed) {
+      recentProjects = createRecentProjectStore(indexedDB, { databaseName:accountProjectScope.recentDatabase });
+      projectSession.reset();
+      componentPropertiesUi.resetSession();
+      populateRecentProjectPicker([]);
+      for (const dialog of document.querySelectorAll("dialog[open]:not(#account-dialog)")) dialog.close();
+      if (!change.persisted) log("[DEVICE DRAFT] Browser storage unavailable; prior-owner draft retained only in this tab until it closes.");
+    }
     renderWorkspaceAccess(accountState);
     cloudProjectsUi.renderState(accountState);
   }

@@ -1,6 +1,6 @@
 export const UI_LOCALES = Object.freeze(["en", "de", "yo", "pcm"]);
 
-export const UI_KEYS = Object.freeze(["companyAbout", "companyContact", "companyWebsite",
+export const UI_KEYS = Object.freeze(["accountDeviceDraft", "accountGuestImport", "accountNoDeviceDraft", "accountGuestImportPrompt", "accountDevicePrivacy", "companyAbout", "companyContact", "companyWebsite",
   "pcbNetClasses", "pcbClassNew", "pcbClassChoose", "pcbClassName", "pcbClassMembers", "pcbClassApply", "pcbClassRemove", "pcbClassNoNets", "pcbClassNeedBoard", "pcbClassStale", "pcbClassChecksPass", "pcbClassNote", "pcbRuleNew", "pcbRuleChoose", "pcbRuleFirst", "pcbRuleSecond", "pcbRuleClearance", "pcbRuleApply", "pcbRuleRemove", "pcbRuleNote",
   "pcbBoardSetup", "pcbBoardWidth", "pcbBoardHeight", "pcbBoardThickness", "pcbBoardLayers", "pcbBoardClearance", "pcbBoardTraceWidth", "pcbBoardOutlineType", "pcbBoardRectangle", "pcbBoardPolygon", "pcbBoardOutlinePoints", "pcbBoardOutlineHelp", "pcbBoardCancel", "pcbBoardApply", "pcbBoardNote", "pcbBoardBlocked", "pcbBoardStale", "pcbBoardApplied",
   "openSavedProject", "openRecentProject", "recentProjectHelp", "recentProjectLabel", "noRecentProjects", "removeRecentProject", "removeRecentProjectPrompt", "recentProjectRemoved", "deleteSavedProject", "deleteSavedProjectPrompt", "savedProjectDeleted", "closeProject", "noSavedProject", "unsavedChanges", "savedLocally", "projectExported", "emptyProject", "chooseExample", "discardProjectPrompt", "keepEditing", "discardChanges",
@@ -1573,3 +1573,10 @@ Object.assign(TRANSLATIONS.pcm, {
 });
 
 for (const [locale,labels] of Object.entries({en:["About","Contact","Website"],de:["Über uns","Kontakt","Website"],yo:["Nípa wa","Kàn sí wa","Ojú òpó wẹ́ẹ̀bù"],pcm:["About us","Contact","Website"]})) Object.assign(TRANSLATIONS[locale],{companyAbout:labels[0],companyContact:labels[1],companyWebsite:labels[2]});
+
+for (const [locale, labels] of Object.entries({
+  en: ["Open my device draft", "Import guest device draft", "No device draft is available for this account.", "Import the guest/legacy device draft into your current account's working canvas? This does not save to cloud or remove the guest original.", "Device copies are separated by account in this browser, not encrypted against other people using the same browser profile."],
+  de: ["Meinen Geräteentwurf öffnen", "Gastentwurf importieren", "Für dieses Konto ist kein Geräteentwurf vorhanden.", "Gast-/Altentwurf in die Arbeitsfläche dieses Kontos importieren? Keine Cloud-Speicherung; das Gastoriginal bleibt erhalten.", "Gerätekopien sind in diesem Browser nach Konto getrennt, aber nicht vor anderen Personen mit Zugriff auf dasselbe Browserprofil verschlüsselt."],
+  yo: ["Ṣí àkọ́pamọ́ ẹ̀rọ mi", "Gbé àkọ́pamọ́ àlejò wọlé", "Kò sí àkọ́pamọ́ ẹ̀rọ fún àkọọ́lẹ̀ yìí.", "Ṣé kí a gbé àkọ́pamọ́ àlejò/àtijọ́ sínú ibi iṣẹ́ àkọọ́lẹ̀ yìí? Kò ní lọ sí awọsánmà, àkọ́kọ́ yóò sì dúró.", "A ya ẹ̀dà ẹ̀rọ sọ́tọ̀ nípasẹ̀ àkọọ́lẹ̀ nínú aṣàwákiri yìí; kì í ṣe ìfipamọ́ kúrò lọ́wọ́ ẹni tó ní ìwọlé sí profaili aṣàwákiri kan náà."],
+  pcm: ["Open my device draft", "Import guest device draft", "No device draft dey for this account.", "Import guest/old device draft enter this account work canvas? E no go save for cloud or remove guest original.", "Device copies dey separate by account for this browser, but dem no encrypt against other people wey use the same browser profile."]
+})) Object.assign(TRANSLATIONS[locale], Object.fromEntries(["accountDeviceDraft", "accountGuestImport", "accountNoDeviceDraft", "accountGuestImportPrompt", "accountDevicePrivacy"].map((key, index) => [key, labels[index]])));

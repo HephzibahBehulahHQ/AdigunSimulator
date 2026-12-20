@@ -118,7 +118,7 @@ test("actual Save clears dirty only after storage succeeds and remains explicitl
   for (const fail of [false, true]) {
     const { state, storage, records, session } = setup(); let errors = 0;
     if (fail) storage.setItem = () => { throw new Error("quota"); };
-    const save = realFunction("saveLocal", "function captureHistory", { state, localStorage: storage, STORAGE_KEY: PROJECT_STORAGE_KEY, serializeProject, recentProjects: { save: async () => {} }, projectSession: session, componentPropertiesUi: { resetSession() {} }, updateSaveState() {}, log() {}, t: (key) => key, showDialog: () => errors++ });
+    const save = realFunction("saveLocal", "function captureHistory", { state, localStorage: storage, accountProjectScope: { savedKey:PROJECT_STORAGE_KEY, capture:() => () => true }, serializeProject, recentProjects: { save: async () => {} }, projectSession: session, componentPropertiesUi: { resetSession() {} }, updateSaveState() {}, log() {}, t: (key) => key, showDialog: () => errors++ });
     save(); assert.equal(state.dirty, fail); assert.equal(errors, Number(fail));
     if (!fail) { assert.equal(state.currentProjectId, state.project.id); assert.equal(parseProject(records.get(PROJECT_STORAGE_KEY)).id, state.project.id); }
   }
@@ -128,7 +128,7 @@ test("recent-history storage failure does not invalidate the primary local save"
   const { state, storage, session } = setup();
   const messages = [];
   const save = realFunction("saveLocal", "function captureHistory", {
-    state, localStorage: storage, STORAGE_KEY: PROJECT_STORAGE_KEY, serializeProject,
+    state, localStorage: storage, accountProjectScope: { savedKey:PROJECT_STORAGE_KEY, capture:() => () => true }, serializeProject,
     recentProjects: { save: async () => { throw new Error("IndexedDB unavailable"); } },
     projectSession: session, componentPropertiesUi: { resetSession() {} }, updateSaveState() {},
     log: (message) => messages.push(message), t: (key) => key, showDialog: () => assert.fail("Primary save should succeed")
@@ -184,7 +184,7 @@ test("removing a recent project requires confirmation and leaves other saved cop
   const start = source.indexOf("function populateRecentProjectPicker("), end = source.indexOf("async function openSelectedRecentProject(", start);
   assert.ok(start >= 0 && end > start);
   const remove = runInNewContext(`${source.slice(start, end)}\nremoveSelectedRecentProject`, {
-    $: selector => selectors[selector], recentProjects,
+    $: selector => selectors[selector], recentProjects, accountProjectScope: { capture:() => () => true },
     document: { createElement: () => ({}) }, confirm: () => confirmed,
     t: key => key, showDialog: () => assert.fail("Unexpected removal error")
   });
@@ -212,7 +212,7 @@ test("deleting the saved project copy confirms, preserves Recent snapshots, and 
   const start = source.indexOf("function deleteSavedProject("), end = source.indexOf("function populateRecentProjectPicker(", start);
   assert.ok(start >= 0 && end > start);
   const remove = runInNewContext(`${source.slice(start, end)}\ndeleteSavedProject`, {
-    state, STORAGE_KEY: PROJECT_STORAGE_KEY, localStorage: {
+    state, accountProjectScope: { savedKey:PROJECT_STORAGE_KEY, capture:() => () => true }, localStorage: {
       getItem: key => storage.get(key) ?? null,
       removeItem: key => storage.delete(key)
     }, parseProject, confirm: prompt => { messages.push(prompt); return confirmed; },
@@ -242,7 +242,7 @@ test("deleting a local saved copy does not dirty a different or cloud-saved open
   let updates = 0;
   const start = source.indexOf("function deleteSavedProject("), end = source.indexOf("function populateRecentProjectPicker(", start);
   const remove = runInNewContext(`${source.slice(start, end)}\ndeleteSavedProject`, {
-    state, STORAGE_KEY: PROJECT_STORAGE_KEY, localStorage: { getItem: key => storage.get(key), removeItem: key => storage.delete(key) },
+    state, accountProjectScope: { savedKey:PROJECT_STORAGE_KEY, capture:() => () => true }, localStorage: { getItem: key => storage.get(key), removeItem: key => storage.delete(key) },
     parseProject, confirm: () => true, updateSaveState: () => updates++, log() {},
     t: key => key, showDialog() {}
   });

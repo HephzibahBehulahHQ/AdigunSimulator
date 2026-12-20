@@ -225,6 +225,7 @@ export function createCloudProjectsUi({ document, account, store, translate, get
         activeUserId = userId;
         sessionGeneration += 1;
         pendingDelete = null;
+        for (const field of [saveName, saveMessage, managerMessage, deleteName]) field.textContent = "";
         setBusy(false);
         renderProjectOptions([]);
         closeDialogs();

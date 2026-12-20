@@ -699,16 +699,21 @@
 
     <dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
       <div class="account-dialog-header">
-        <h2 id="account-title" data-i18n="accountDialogTitle">AdigunSimulator account</h2>
+        <div><h2 id="account-title" data-i18n="accountDialogTitle">AdigunSimulator account</h2>
+          <p id="account-identity" hidden><span data-i18n="accountLoggedIn">Signed in as</span> <strong id="account-session-email"></strong></p></div>
         <button class="secondary-button" type="button" data-account-close data-i18n="accountClose">Close</button>
       </div>
       <p id="account-intro" class="account-intro" data-i18n="accountIntro">Your email is used for sign-in and password recovery. Signing in does not upload your circuit; each cloud save will require your choice.</p>
       <section id="account-session" hidden aria-live="polite">
-        <p><span data-i18n="accountLoggedIn">Signed in as</span> <strong id="account-session-email"></strong></p>
         <div class="account-cloud-actions">
           <button id="account-cloud-save" class="gold-button" type="button" data-i18n="cloudSaveCurrent">Save current project to cloud</button>
           <button id="account-cloud-manage" class="secondary-button" type="button" data-i18n="cloudManage">Manage cloud projects</button>
         </div>
+        <div class="account-cloud-actions">
+          <button id="account-device-draft" class="secondary-button" type="button" data-i18n="accountDeviceDraft">Open my device draft</button>
+          <button id="account-guest-import" class="secondary-button" type="button" data-i18n="accountGuestImport">Import guest device draft</button>
+        </div>
+        <p data-i18n="accountDevicePrivacy">Device copies are separated by account in this browser, not encrypted against other people using the same browser profile.</p>
         <button id="account-sign-out" class="secondary-button" type="button" data-i18n="accountSignOut">Sign out</button>
       </section>
       <form id="account-form" class="account-form">

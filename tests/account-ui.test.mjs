@@ -59,3 +59,22 @@ test("opening the account panel refreshes its session and cloud controls from th
   assert.equal(elements.get("#account-cloud-save").hidden, false);
   assert.equal(elements.get("#account-cloud-manage").hidden, false);
 });
+
+test("closing and reopening the popup preserves the current email challenge without sending another email", async () => {
+  const selectors = ["#account-status", "#account-dialog", "#account-form", "#account-email", "#account-password", "#account-password-row", "#account-password-confirm-row", "#account-password-confirm", "#account-code-row", "#account-code", "#account-submit", "#account-mode-toggle", "#account-forgot", "#account-session", "#account-session-email", "#account-sign-out", "#account-cloud-save", "#account-cloud-manage", "#account-message"];
+  const elements = new Map(selectors.map(selector => [selector, new Element()]));
+  const close = new Element(); elements.get("#account-dialog").querySelector = () => close;
+  let requests = 0;
+  createAccountUi({document:{querySelector:s=>elements.get(s)}, account:{state:{status:"guest"},async begin(){requests++}}, translate:(_,k)=>k,getLocale:()=>"en"});
+  elements.get("#account-status").click(); elements.get("#account-email").value="owner@example.test"; elements.get("#account-password").value="correct horse battery staple";
+  await elements.get("#account-form").listeners.submit({preventDefault(){}});
+  assert.equal(requests,1); elements.get("#account-code").value="123"; close.click(); elements.get("#account-status").click();
+  assert.equal(elements.get("#account-code-row").hidden,false); assert.equal(elements.get("#account-code").value,"123"); assert.equal(elements.get("#account-email").disabled,true); assert.equal(requests,1);
+});
+
+test("cancelled unsaved-work confirmation does not sign out or clear the working account", async () => {
+ const selectors=["#account-status", "#account-dialog", "#account-form", "#account-email", "#account-password", "#account-password-row", "#account-password-confirm-row", "#account-password-confirm", "#account-code-row", "#account-code", "#account-submit", "#account-mode-toggle", "#account-forgot", "#account-session", "#account-session-email", "#account-sign-out", "#account-cloud-save", "#account-cloud-manage", "#account-message"];
+ const elements=new Map(selectors.map(s=>[s,new Element()]));elements.get("#account-dialog").querySelector=()=>new Element();let signedOut=false;
+ createAccountUi({document:{querySelector:s=>elements.get(s)},account:{state:{status:"signed-in",user:{id:"A"}},async signOut(){signedOut=true}},translate:(_,k)=>k,getLocale:()=>"en",beforeSignOut:async()=>false});
+ await elements.get("#account-sign-out").listeners.click();assert.equal(signedOut,false);assert.equal(elements.get("#account-sign-out").disabled,false);
+});
