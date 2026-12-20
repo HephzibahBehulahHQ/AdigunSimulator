@@ -40,6 +40,6 @@ Every new document now creates a fresh guest nonce; copied sessionStorage does n
 
 Save destinations distinguish **Save in this browser** (browser storage), private cloud, and **Save on this device…** (a secure supported system Save As picker). Where the system picker is unavailable, the native-file destination says **Download a file** and explains the browser setting for asking where to save. The picker is invoked directly in the submit user gesture; cancellation or failure never silently falls back to a download. Native filename, metadata and identity are preserved; choosing a file destination makes no extra manual browser/cloud save. All four locales carry these labels and explanations.
 
-## Guest circuit consent in the profile draft
+## Guest circuit consent on sign-in
 
 Before signing in, tick the optional import box to offer this page’s guest circuit to the account you are verifying. Import still asks for confirmation. A successful sign-in on another tab, session restoration or signing in without that choice cannot claim the guest circuit. Closing the dialog, switching modes, a failed code or a ten-minute timeout cancels consent. Save a computer file before leaving the guest workspace if you need a lasting copy. Earlier unconfirmed drafts stay separate from the new consent records.
