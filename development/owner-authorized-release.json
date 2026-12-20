@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "New owner authority for bounded device/account ownership correction. This is not a claim that the owner reviewed the changed account UI or that pending privacy/profile/backend checks passed.",
-  "sourceDigest": "64eba3a05c9b0605313093972cbce2ce06dedf91fb3fb7a666f8c38e494b7d57",
+  "instruction": "Fresh explicit owner direction for bounded native named-save, explicit destinations and shared-computer isolation correction; not a claim that the owner reviewed changed UI or hosted privacy passed.",
+  "sourceDigest": "30b32f0a2a145d03a785d1e4ef658548662eba438f71133932772044b4e6a70c",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -717,6 +717,7 @@
     "js/pin-substitution-preview.mjs",
     "js/plc-start-stop-sequence.mjs",
     "js/project-appearance.mjs",
+    "js/project-save-ui.mjs",
     "js/project-session.mjs",
     "js/pwm-fan-controller.mjs",
     "js/qfn-footprint-review.mjs",
@@ -4566,6 +4567,7 @@
     "tests/preview-server.test.mjs",
     "tests/print-scene-extent.test.mjs",
     "tests/product-account-worker.test.mjs",
+    "tests/project-save-ui.test.mjs",
     "tests/project-session.test.mjs",
     "tests/recent-projects.test.mjs",
     "tests/recovery-storage.test.mjs",
@@ -4612,12 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "All pending evidence remains pending. No account/member/two-user privacy/hardware/native-speaker result is claimed. No provider/auth flag/credential/schema/billing changes, users or emails. No unreviewed WebM/layout changes. Exact product-local source exception only; normal canonical validator unchanged.",
+  "limits": "All 13 pending gates remain pending. Controlled-provider native browser tests and 947 prior full-suite Node tests plus current focused regression tests; final exact-head CI pending do not certify actual two-account hosted privacy. Profile candidate remains disabled and separate. No migration replay, provider settings, user creation or emails. Fresh product-local exact-source candidate for root review.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
-  "previousApprovedEntrance": {
-    "reviewedPrivateURL": "https://adigunsimulator-native-preview-20261217.balancedgnat256.chatgpt.site/",
-    "reviewedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f"
-  },
-  "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md"
+  "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
+  "reviewedBy": "/root",
+  "reviewedAt": "2026-12-20T09:50:08.936933+00:00",
+  "reviewedSourceCommit": "adbc500d982d0cc6c6131d561396eea1b51f01ae",
+  "supersedesRecordBlob": "93eaa33b84b0c85a2e8e7b82e16a754a1a8d2e46",
+  "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer."
 }
