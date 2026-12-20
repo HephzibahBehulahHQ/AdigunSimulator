@@ -11,7 +11,7 @@ Root’s precheck for this acceptance run found A already registered but without
 Download [HB Account Test A](../development/account-rollout-preview/hb-account-test-a.adigun.json). It is the existing DC-divider example with a fresh document ID and the title **HB Account Test A**. Its four components/three nets validate; the bounded analytical model gives 6 V output from 9 V at 3 mA. Only the ID/title changed; no account or credential data is present.
 
 1. Open the live Studio. **A already has a Simulator account:** Account → Sign in → enter A’s password and email code privately.
-2. Save existing work if needed. **File → Import** the downloaded JSON. Confirm the canvas title is **HB Account Test A**.
+2. Save existing work if needed. **File → Open** the downloaded JSON. Confirm the canvas title is **HB Account Test A**.
 3. Account → **Save current project to cloud** → confirm **Save project to cloud**. Wait for the real saved acknowledgement. In **Manage cloud projects**, reopen the same test project and check its title/components.
 4. If root needs concurrent sessions for the rollback test, keep this A session open and establish B in a separate browser context first.
 5. For the same-browser check, sign out A after preserving work. **B is new:** Create account → verify registration code → Sign in → fresh sign-in code. Enter credentials/codes only on the real website.
