@@ -30,7 +30,6 @@ export function createAccountSession(client, {
   let subscription;
   let initializePromise;
   let revision = 0;
-  let initializing = true;
   let guestTimer;
   let revalidation;
   let disposed = false;
@@ -108,9 +107,9 @@ export function createAccountSession(client, {
         // Suspend synchronously; network verification runs after the provider releases its lock.
         setTimeout(() => { if (subscription && ticket === revision) void publishSession(event, session); }, 0);
       }).data?.subscription;
+      const request = revision;
       initializePromise = initializeSession()
-        .catch(() => publish("ERROR", "unavailable"))
-        .finally(() => { initializing = false; });
+        .catch(() => request === revision && !disposed ? publish("ERROR", "unavailable") : current);
       return initializePromise;
     },
 
@@ -120,7 +119,9 @@ export function createAccountSession(client, {
     },
 
     async verify(code) {
+      const request = revision;
       const result = await accountRequest({ step: "verify", code: code.trim() });
+      if (disposed || request !== revision) throw new Error("account-changed");
       if (result.step === "signed-in") {
         completingVerification = true;
         try {
