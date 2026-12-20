@@ -27,3 +27,7 @@ Status: bounded device-ownership release candidate, **not a completed account ro
 6. Existing native project/storage round trips and accessibility checks after any later changes; exact-head CI and normal publisher; verify actual live source. No deployment claim until all relevant gates pass.
 
 No existing save is deleted, no draft is automatically uploaded, and no other account's draft is automatically adopted. An explicit guest import is an explicit local copy into the current working canvas; it remains unsaved until the learner chooses a real save destination.
+
+## 20 December 2026: named Save and shared-computer standard
+
+Adopts [HB account-and-saving standard v1](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules/blob/41f8dcc/global-accounts-and-trials/account-and-saving-standard.md) as a development reference, never a runtime dependency. The focused candidate adds explicit native project naming and device/cloud/download destinations, identity-preserving rename, explicit separate-copy identity, durable acknowledgements, stale-operation fencing, and continuity-bound guest recovery. Historical unassigned guest records remain quarantined without deletion or arbitrary import. Browser downloads truthfully report a request rather than guaranteed disk persistence. Real provider two-account/direct-ID server checks remain pending owner private verification; controlled-provider browser checks do not certify hosted privacy. Profile provisioning is separately reviewed and its feature flag remains off.

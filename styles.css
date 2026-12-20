@@ -916,3 +916,12 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 .account-dialog-header > div { min-width:0; }
 .account-dialog-header #account-identity { margin:.3rem 0 0; font-size:.7rem; overflow-wrap:anywhere; }
 .account-dialog-header [data-account-close] { flex-shrink:0; }
+
+.project-save-dialog { width:min(28rem,calc(100vw - 2rem)); max-height:calc(100dvh - 2rem); overflow:auto; background:var(--navy-2); color:var(--ivory); }
+#project-save-form { display:grid; gap:.6rem; }
+.project-save-heading { display:flex; align-items:center; justify-content:space-between; gap:.5rem; position:sticky; top:-1rem; background:var(--navy-2); z-index:1; padding:.3rem 0; }
+.project-save-heading h2 { margin:0; font-size:1.1rem; }
+.project-save-heading button { flex-shrink:0; }
+#project-save-form input:not([type=checkbox]), #project-save-form select { min-width:0; width:100%; padding:.6rem; color:var(--ivory); background:var(--navy); border:1px solid var(--border); }
+.project-save-copy { display:flex; gap:.5rem; align-items:flex-start; font-size:.8rem; }
+#project-save-form p { margin:.25rem 0; font-size:.8rem; overflow-wrap:anywhere; }

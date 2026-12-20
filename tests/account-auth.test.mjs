@@ -179,3 +179,5 @@ test("an older RPC cannot overwrite or authorize work after a new successful sig
   assert.equal(account.state.user.id, "new-user");
   account.dispose();
 });
+
+test('logout conceals authority before provider cleanup even when cleanup fails offline',async()=>{const mock=mockClient({session:{user:{id:'A',email:'a@example.test'}}});mock.client.rpc=async()=>({data:true,error:null});let reject;mock.client.auth.signOut=()=>new Promise((_,r)=>reject=r);const account=createAccountSession(mock.client);await account.initialize();assert.equal(account.state.status,'signed-in');const pending=account.signOut();assert.equal(account.state.status,'account-required');assert.equal(account.state.user,null);reject(new Error('offline'));await assert.rejects(pending,/offline/);assert.equal(account.state.status,'account-required');account.dispose();});

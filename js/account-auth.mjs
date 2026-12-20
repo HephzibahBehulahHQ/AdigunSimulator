@@ -34,6 +34,8 @@ export function createAccountSession(client, {
   let guestTimer;
   let revalidation;
   let disposed = false;
+  let completingVerification = false;
+  let resumePromise;
 
   const publish = (event, status, user = null) => {
     clearTimeout(guestTimer);
@@ -63,11 +65,14 @@ export function createAccountSession(client, {
   }
 
   async function initializeSession() {
+    const request = revision;
     const { session } = requireData(await client.auth.getSession());
+    if (disposed || request !== revision) return current;
     if (session) return publishSession("INITIAL_SESSION", session);
     const remembered = Boolean(storage?.getItem(trialMarker));
     const started = performance.now();
     const trial = await accountRequest({ step:"guest", allowStart:!remembered });
+    if (disposed || request !== revision) return current;
     if (trial.step !== "guest" || !Number.isInteger(trial.remainingMs) || trial.remainingMs < 0 || trial.remainingMs > maximumGuestMs) {
       throw new Error("Invalid guest trial");
     }
@@ -96,9 +101,12 @@ export function createAccountSession(client, {
     initialize() {
       if (initializePromise) return initializePromise;
       subscription = client.auth.onAuthStateChange((event, session) => {
-        if (initializing || event === "INITIAL_SESSION") return;
-        // Supabase Auth holds its session lock while it invokes this callback.
-        setTimeout(() => { if (subscription) void publishSession(event, session); }, 0);
+        if (event === "INITIAL_SESSION") return;
+        const ticket = ++revision;
+        if ((session?.user?.id ?? null) !== (current.user?.id ?? null) || event === "SIGNED_IN" || event === "SIGNED_OUT") publish("ACCOUNT_SWITCH_CHECK", "loading");
+        if (completingVerification) return;
+        // Suspend synchronously; network verification runs after the provider releases its lock.
+        setTimeout(() => { if (subscription && ticket === revision) void publishSession(event, session); }, 0);
       }).data?.subscription;
       initializePromise = initializeSession()
         .catch(() => publish("ERROR", "unavailable"))
@@ -114,9 +122,12 @@ export function createAccountSession(client, {
     async verify(code) {
       const result = await accountRequest({ step: "verify", code: code.trim() });
       if (result.step === "signed-in") {
-        const data = requireData(await client.auth.setSession(result.session));
-        const state = await publishSession("SIGNED_IN", data.session);
-        if (state.status !== "signed-in") throw new Error("account-unavailable");
+        completingVerification = true;
+        try {
+          const data = requireData(await client.auth.setSession(result.session));
+          const state = await publishSession("SIGNED_IN", data.session);
+          if (state.status !== "signed-in") throw new Error("account-unavailable");
+        } finally { completingVerification = false; }
       } else if (result.step !== "registered" && result.step !== "password-reset") {
         throw new Error("account-unavailable");
       }
@@ -143,10 +154,20 @@ export function createAccountSession(client, {
       return revalidation;
     },
 
+    resume() {
+      if (disposed) return Promise.resolve(current);
+      if (resumePromise) return resumePromise;
+      ++revision;
+      publish("BFCACHE_REVALIDATE", "loading");
+      resumePromise = initializeSession().catch(() => publish("ERROR", "unavailable")).finally(() => { resumePromise = null; });
+      return resumePromise;
+    },
+
     async signOut() {
       ++revision;
-      requireData(await client.auth.signOut({ scope: "local" }));
+      // Conceal private work before fallible provider cleanup, including offline logout.
       publish("SIGNED_OUT", "account-required");
+      requireData(await client.auth.signOut({ scope: "local" }));
     },
 
     dispose() {
