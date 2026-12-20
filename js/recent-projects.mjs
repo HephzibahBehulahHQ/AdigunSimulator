@@ -6,13 +6,14 @@ export function sortRecentProjects(projects, limit = MAX_RECENT_PROJECTS) {
     .slice(0, limit);
 }
 
-export function createRecentProjectStore(indexedDBRef = globalThis.indexedDB) {
+export function createRecentProjectStore(indexedDBRef = globalThis.indexedDB, { databaseName = "adigun-simulator-recent-projects" } = {}) {
+  if (typeof databaseName !== "string" || !databaseName.startsWith("adigun-simulator-recent-projects")) throw new TypeError("Invalid product database namespace.");
   let databasePromise;
   function database() {
     if (!indexedDBRef) return Promise.reject(new Error("Recent projects are unavailable in this browser."));
     if (!databasePromise) {
       const pending = new Promise((resolve, reject) => {
-        const request = indexedDBRef.open("adigun-simulator-recent-projects", 1);
+        const request = indexedDBRef.open(databaseName, 1);
         request.onupgradeneeded = () => request.result.createObjectStore("projects", { keyPath: "id" });
         request.onsuccess = () => {
           request.result.onversionchange = () => request.result.close();

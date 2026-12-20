@@ -1,0 +1,29 @@
+# Account rollout · first ownership milestone
+
+Status: bounded device-ownership release candidate, **not a completed account rollout or live privacy certification**. Owner authorised the 24-product account proposal on 20 December 2026. This implements only Simulator's device ownership / account-switch milestone; other repositories are unchanged. `hallo/account-login-proposal` is read-only design reference, never a runtime dependency.
+
+## Corrected
+
+- Browser saves and Recent databases are scoped by product and stable user ID. Legacy unscoped copies remain guest/unclaimed device data; they are neither deleted nor silently assigned to a member.
+- Changing identity stores the previous owner's working draft under that owner's device namespace, then resets the actual native project, history, simulation, selections, controls and pending loads. The next account starts blank. Own drafts are reopened explicitly; guest/legacy drafts require an explicit import confirmation, with no automatic cloud save.
+- Browser storage denial retains the previous owner's draft in this tab's memory and reports that it will not survive tab closure. It never presents that draft to the next owner. Device separation does not encrypt data against people with the same OS/browser profile.
+- Delayed Recent list/get/delete operations cannot populate the next account's UI or install its project. Cloud manager already guarded session generations; old save/project/delete names and messages are now cleared too.
+- Unsaved-work cancellation is respected before sign-out. Account popup close/reopen keeps the current code challenge without requesting another code. Actual current account identity remains in the compact sticky header; Close stays reachable on short/mobile screens.
+
+## Evidence
+
+- Original full `npm test`: **933 passed, 0 failed** at this milestone's first full run. Two subsequently added adversarial tests and final UI identity changes were verified in focused runs rather than claiming the original count includes them.
+- Final scope/UI/Recent/project/cloud UI focused run: **32 passed**. Later sticky-identity UI/scope check: **10 passed**. Existing auth/cloud/i18n/Worker focused checks: **22 passed**. `npm run check` passed.
+- Headless Chromium exercised the actual native app and genuine save/import/reset controls with explicitly synthetic provider HTTP fixtures: seeded legacy first boot remains blank; guest example/save → A sign-in blank → explicit guest import/save → sign-out → B sign-in blank/no own draft → A sign-in/explicit own-draft reopen. No page errors, no extra begin request from closing/reopening a code step. This is **not** a real provider or two-real-account cloud authorisation test.
+- Account bounds/Close checked at 320×568, 568×320 and 1440×1000. [Signed-in phone](../development/account-rollout-preview/mobile-signed-in.png), [sign-in](../development/account-rollout-preview/sign-in.png), [create](../development/account-rollout-preview/create-account.png), [code](../development/account-rollout-preview/email-code.png). Synthetic identities only; captures are review material, not proof of deployed accounts.
+
+## Still required before full completion / production release
+
+1. The owner renewed explicit progressive merge/deploy authority on 20 December: “every one should deploy and merge ans make live”. A fresh exact-source account-device release record documents this narrow authority; it does not pretend the owner inspected this new account UI or certify pending privacy/profile gates. Original entrance preview approval is historical context only.
+2. Coordinated real registration, fresh sign-in OTP, recovery/session restore and mail timing. Two controlled identities are available via the owner, but passwords/codes/tokens must stay outside chat/logs. No real mail was sent during this milestone.
+3. Two real accounts must prove cloud list/read/create/update/delete and object isolation, including direct IDs. Current source RLS is not proof of deployed schema behaviour.
+4. Provider retry metadata/expiry/resend UX still needs a measured product-specific change; no guessed cooldown or removed abuse limits.
+5. Actual display-name/avatar service remains absent from the existing Simulator UI/backend. A separate candidate must be reviewed and installed before enabling its controls; no fake profile success is added here.
+6. Existing native project/storage round trips and accessibility checks after any later changes; exact-head CI and normal publisher; verify actual live source. No deployment claim until all relevant gates pass.
+
+No existing save is deleted, no draft is automatically uploaded, and no other account's draft is automatically adopted. An explicit guest import is an explicit local copy into the current working canvas; it remains unsaved until the learner chooses a real save destination.

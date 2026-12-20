@@ -907,3 +907,12 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 
 #canvasControlsToggle{position:fixed;left:12px;bottom:54px;z-index:90;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:var(--navy-2);color:var(--ivory)}
 #studio-shell.canvas-controls-hidden :is(.studio-back-link,.identity-header,.command-bar,.library-panel,.inspector-panel,.workspace-navigation,.overview-row,.output-panel,.tutorial-companion,.scope-launcher,#bot,footer){visibility:hidden!important}
+
+/* Keep the account Close control reachable with zoom, short screens and mobile keyboards. */
+.account-dialog { max-height:calc(100dvh - 2rem); overflow:auto; }
+.account-dialog-header { position:sticky; top:-1.1rem; z-index:1; padding:.4rem 0; background:var(--navy-2); }
+.account-cloud-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+
+.account-dialog-header > div { min-width:0; }
+.account-dialog-header #account-identity { margin:.3rem 0 0; font-size:.7rem; overflow-wrap:anywhere; }
+.account-dialog-header [data-account-close] { flex-shrink:0; }

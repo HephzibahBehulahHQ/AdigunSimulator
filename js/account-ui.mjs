@@ -1,4 +1,4 @@
-export function createAccountUi({ document, account, translate, getLocale, onCloudSave = () => {}, onCloudManage = () => {}, onAccountState = () => {} }) {
+export function createAccountUi({ document, account, translate, getLocale, onCloudSave = () => {}, onCloudManage = () => {}, onAccountState = () => {}, onDeviceDraft = () => {}, onGuestImport = () => {}, beforeSignOut = async () => true }) {
   const button = document.querySelector("#account-status");
   const dialog = document.querySelector("#account-dialog");
   const form = document.querySelector("#account-form");
@@ -21,6 +21,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   let mode = "sign-in";
   let busy = false;
   let awaitingCode = false;
+  let renderedUserId = null;
 
   const t = key => translate(getLocale(), key);
   const setMessage = value => { message.textContent = value; };
@@ -54,11 +55,20 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
 
   function renderSession(state) {
     const signedIn = state.status === "signed-in";
+    const nextUserId = signedIn ? state.user?.id ?? null : null;
+    if (renderedUserId && nextUserId !== renderedUserId) {
+      selectMode("sign-in");
+      email.value = "";
+    }
+    renderedUserId = nextUserId;
+    if (!signedIn) sessionEmail.textContent = "";
     const guest = state.status === "guest";
     button.dataset.authState = signedIn ? "signed-in" : guest ? "guest" : state.status;
     button.setAttribute("aria-label", t(signedIn ? "accountSignedInAria" : "accountGuestAria"));
     button.title = t(signedIn ? "accountSignedInTooltip" : "accountGuestTooltip");
     sessionPanel.hidden = !signedIn;
+    const identity = document.querySelector("#account-identity");
+    if (identity) identity.hidden = !signedIn;
     form.hidden = signedIn;
     if (signedIn) {
       sessionEmail.textContent = state.user.email ?? "";
@@ -74,10 +84,10 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   function renderState(state) { renderSession(state); }
 
   button.addEventListener("click", () => {
-    selectMode("sign-in");
+    if (!awaitingCode) selectMode("sign-in");
     renderSession(account.state);
     dialog.showModal();
-    if (account.state.status !== "signed-in") email.focus();
+    if (account.state.status !== "signed-in") (awaitingCode ? code : email).focus();
   });
   dialog.querySelector("[data-account-close]").addEventListener("click", () => dialog.close());
   modeToggle.addEventListener("click", () => {
@@ -89,14 +99,19 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
     email.focus();
   });
   signOut.addEventListener("click", async () => {
+    if (busy) return;
     setBusy(true);
     try {
+      if (!await beforeSignOut()) return;
       await account.signOut();
       selectMode("sign-in");
       setMessage(t("accountSignedOut"));
     } catch (error) { setMessage(error.message || t("accountAuthError")); }
     finally { setBusy(false); }
   });
+  document.querySelector("#account-device-draft")?.addEventListener("click", () => onDeviceDraft());
+  document.querySelector("#account-guest-import")?.addEventListener("click", () => onGuestImport());
+  dialog.addEventListener("close", () => { password.value = ""; confirmPassword.value = ""; button.focus(); });
   cloudSave.addEventListener("click", () => onCloudSave());
   cloudManage.addEventListener("click", () => onCloudManage());
   form.addEventListener("submit", async event => {
