@@ -9,6 +9,9 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
   if(storage===undefined)try{storage=globalThis.localStorage}catch{storage=null;}
   if(sessionStorage===undefined)try{sessionStorage=globalThis.sessionStorage}catch{sessionStorage=null;}
   let owner='guest',generation=0,locked=false;
+  // The offer lives only in this document. The original guest checkpoint
+  // stays separate from every account until the user actually imports it.
+  const offers=new Map();
   const memory=new Map(),sessionKey=prefix+'.guest-continuity.v2';
   const read=key=>{try{return storage?.getItem(key)??null}catch{return null}};
   const write=(key,value)=>{memory.set(key,value);try{storage.setItem(key,value);return true}catch{return false}};
@@ -38,15 +41,18 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
         // Only a draft created in this tab's current anonymous continuity can be offered,
         // and it is bound to the FIRST verified owner before any preview/import.
         const claimed=read(prefix+'.guest-claimed.'+guest);
-        const draft=claimed?null:typeof serializedDraft==='string'?serializedDraft:value(key('draft'))??value(key('project'));
-        if(draft){const pending=key('pending-guest',next),old=value(pending);if(old&&old!==draft)write(pending+'.retained.'+newGuestId(),old);persisted=write(pending,draft)&&persisted;}
+        const draft=claimed||state.event!=="GUEST_IMPORT_VERIFIED"?null:typeof serializedDraft==='string'?serializedDraft:value(key('draft'))??value(key('project'));
+        if(draft)offers.set(next,draft);
         if(!claimed)write(prefix+'.guest-claimed.'+guest,next);guest=freshGuest();
       }else if(owner!=='guest'&&next==='guest')guest=freshGuest();
       owner=next;locked=lock;generation++;return {changed:true,persisted};
     },
+    finishGuestImport(serialized){
+      if(owner!=='guest' && offers.get(owner)===serialized)offers.delete(owner);
+    },
     checkpoint(serialized){return typeof serialized==='string'?write(key('draft'),serialized):false;},
     readDraft({guestImport=false}={}){
-      if(guestImport)return owner==='guest'?null:value(key('pending-guest'));
+      if(guestImport)return owner==='guest'?null:offers.get(owner)??null;
       // Earlier member-scoped drafts stay readable only by that same verified ID.
       // Unassigned legacy/global guest saves are quarantined: never read or preview them.
       return value(key('draft'))??(owner!=='guest'?read(priorUserKey('draft')):null);

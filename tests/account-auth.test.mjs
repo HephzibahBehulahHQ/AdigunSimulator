@@ -184,3 +184,18 @@ test('logout conceals authority before provider cleanup even when cleanup fails 
 
 
 test('late verification cannot install a session after logout',async()=>{const mock=mockClient();let finish;const account=createAccountSession(mock.client,{storage:{getItem(){return '1'},setItem(){}},fetchImpl:async(_url,options)=>JSON.parse(options.body).step==='guest'?Response.json({step:'guest',remainingMs:0}):new Promise(resolve=>finish=resolve)});await account.initialize();const pending=account.verify('123456');await account.signOut();finish(Response.json({step:'signed-in',session:{access_token:'fixture',refresh_token:'fixture'}}));await assert.rejects(pending,/account-changed/);assert.equal(mock.calls.some(call=>call[0]==='setSession'),false);assert.equal(account.state.status,'account-required');account.dispose();});
+
+test("only explicit consent for the verified owner signals a guest import", async () => {
+  for (const email of [null, "other@example.test", "owner@example.test"]) {
+    const mock = mockClient();
+    mock.client.rpc = async () => ({ data: true, error: null });
+    const account = createAccountSession(mock.client, {
+      storage: { setItem() {} },
+      fetchImpl: async () => Response.json({
+        step: "signed-in", session: { access_token: "test", refresh_token: "test" }
+      })
+    });
+    await account.verify("12345678", email ? user => user.email === email : undefined);
+    assert.equal(account.state.event, email === "owner@example.test" ? "GUEST_IMPORT_VERIFIED" : "SIGNED_IN");
+  }
+});

@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner-directed file picker and distinct browser storage choices. No full privacy certification.",
-  "sourceDigest": "becdb933200b88b04b6f693c3942acedfbf2d76dc3d5e8e76fe9ab6c294b02d3",
+  "instruction": "Owner-directed guest consent and private account boundaries. Pending guest offers stay in memory.",
+  "sourceDigest": "cf7d89070b915566224dbac27e477a8f3a81c25f0aacb27d813d49ce0080a1fc",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "All13 pending gates remain pending. Actual native browser controlled-system-picker tests prove invocation/filename/content/cancel semantics, not an actual OS file dialog or hosted two-account privacy. No provider changes/emails/profile enablement. Current guest continuity hardening retained.",
+  "limits": "32 local account checks passed on this revision. Full final CI required. Account privacy, provider and owner checks remain pending. No new profile activation.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T10:27:11.507711+00:00",
-  "reviewedSourceCommit": "58007ea69a2aacd5b4a5ea34d09b9d9535122fc0",
-  "supersedesRecordBlob": "d1e7c287af0b2a1e46ba827e03c488e463521a3e"
+  "reviewedAt": "2026-12-20T11:55:45.127588+00:00",
+  "reviewedSourceCommit": "5045896b5c4bbf07d56726b0578433e61a42a113",
+  "supersedesRecordBlob": "61b5d61378cb1324905794bc0ba035290a7f9bdf"
 }

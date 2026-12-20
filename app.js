@@ -2820,6 +2820,7 @@ async function openAccountDeviceDraft(guestImport = false) {
     if (guestImport && !confirm(t("accountGuestImportPrompt"))) return;
     if (!await confirmDiscardChanges() || !isCurrentOwner()) return;
     projectSession.reset(project, { dirty:true });
+    if (guestImport) accountProjectScope.finishGuestImport(serialized);
     componentPropertiesUi.resetSession();
     updateSaveState();
     // Explicit opening/importing is a local working copy, never an automatic cloud save.
