@@ -78,3 +78,42 @@ test("cancelled unsaved-work confirmation does not sign out or clear the working
  createAccountUi({document:{querySelector:s=>elements.get(s)},account:{state:{status:"signed-in",user:{id:"A"}},async signOut(){signedOut=true}},translate:(_,k)=>k,getLocale:()=>"en",beforeSignOut:async()=>false});
  await elements.get("#account-sign-out").listeners.click();assert.equal(signedOut,false);assert.equal(elements.get("#account-sign-out").disabled,false);
 });
+
+test('guest consent applies only to the same interactive sign-in, and closing cancels it', async () => {
+  for (const [chosen, interrupted, verifiedEmail, expected] of [
+    [true, false, 'a@example.test', true],
+    [false, false, 'a@example.test', false],
+    [true, true, 'a@example.test', false],
+    [true, false, 'b@example.test', false],
+  ]) {
+    const elements = new Map();
+    const get = selector => {
+      if (!elements.has(selector)) elements.set(selector,new Element());
+      return elements.get(selector);
+    };
+    const dialog = get('#account-dialog');
+    dialog.querySelector = get;
+    let permitted;
+    const account = {
+      state:{status:'guest'}, async begin(){},
+      async verify(_code, consent) {
+        permitted = consent({email:verifiedEmail});
+        return 'signed-in';
+      }
+    };
+    createAccountUi({document:{querySelector:get},account,translate:(_,key)=>key,getLocale:()=>'en'});
+    get('#account-status').click();
+    get('#account-email').value = 'a@example.test';
+    get('#account-import-choice').checked = chosen;
+    const submit = () => get('#account-form').listeners.submit({preventDefault(){}});
+    await submit();
+    if (interrupted) {
+      dialog.close();
+      dialog.listeners.close();
+      get('#account-status').click();
+    }
+    get('#account-code').value = '123456';
+    await submit();
+    assert.equal(permitted,expected);
+  }
+});

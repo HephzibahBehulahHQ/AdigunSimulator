@@ -47,7 +47,7 @@ export function createAccountSession(client, {
     return data;
   };
 
-  async function publishSession(event, session) {
+  async function publishSession(event, session, allowGuestImport) {
     const request = ++revision;
     try {
       const user = session?.user;
@@ -57,7 +57,9 @@ export function createAccountSession(client, {
       if (request !== revision) return current;
       if (!verified) return publish(event, "account-required");
       storage?.setItem(trialMarker, "1");
-      return publish(event, "signed-in", user);
+      // Only a directly verified, still-consenting sign-in may transfer this page's draft.
+      const transfer = allowGuestImport?.(user) === true;
+      return publish(transfer ? "GUEST_IMPORT_VERIFIED" : event, "signed-in", user);
     } catch {
       return request === revision ? publish("ERROR", "unavailable") : current;
     }
@@ -118,7 +120,7 @@ export function createAccountSession(client, {
       if (result.step !== "verify") throw new Error("account-unavailable");
     },
 
-    async verify(code) {
+    async verify(code, allowGuestImport) {
       const request = revision;
       const result = await accountRequest({ step: "verify", code: code.trim() });
       if (disposed || request !== revision) throw new Error("account-changed");
@@ -126,7 +128,7 @@ export function createAccountSession(client, {
         completingVerification = true;
         try {
           const data = requireData(await client.auth.setSession(result.session));
-          const state = await publishSession("SIGNED_IN", data.session);
+          const state = await publishSession("SIGNED_IN", data.session, allowGuestImport);
           if (state.status !== "signed-in") throw new Error("account-unavailable");
         } finally { completingVerification = false; }
       } else if (result.step !== "registered" && result.step !== "password-reset") {

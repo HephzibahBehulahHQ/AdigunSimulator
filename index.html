@@ -745,6 +745,11 @@
           <label for="account-code" data-i18n="accountCodeLabel">Email verification code</label>
           <input id="account-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" />
         </div>
+        <div id="account-import-row" hidden>
+          <label><input id="account-import-choice" type="checkbox" autocomplete="off" />
+            <span data-i18n="accountImportChoice">Offer this guest circuit for import after sign-in</span>
+          </label>
+        </div>
         <button id="account-submit" class="gold-button" type="submit" data-i18n="accountSubmitSignIn">Sign in</button>
         <div class="account-form-links">
           <button id="account-mode-toggle" class="text-button" type="button" data-i18n="accountModeSignUp">Create an account</button>
