@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner requires no project exposure on shared devices after sign-out, including offline.",
-  "sourceDigest": "c9baa5937e2fdeec882c68f4e6137eec0bfa982ff1dab452ef5d11b302708aef",
+  "instruction": "Owner-directed private browser isolation including logout failures.",
+  "sourceDigest": "04f0fecd84da90ea363497605a1177d027b9193683ef45a6b690e28732ed430e",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "963 local tests passed. Two-tab controlled Chromium checks passed including quota failure. No provider changes. Hosted two-owner tests and all canonical pending evidence remain open.",
+  "limits": "21 current auth and UI checks plus three controlled Chromium two-tab cases passed. Earlier full local suite passed before the quota fallback. Full current CI and real provider privacy evidence required. No backend changes.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T12:17:13.489882+00:00",
-  "reviewedSourceCommit": "9fa757d644cb0ea3c39d883ddf80adc1265f3c51",
-  "supersedesRecordBlob": "48873163ab7691d75f5eecbb2248c330a81a2b94"
+  "reviewedAt": "2026-12-20T12:19:12.637897+00:00",
+  "reviewedSourceCommit": "515b94eb05d5a97db27e6083374087dd3fbcd1cf",
+  "supersedesRecordBlob": "735f9123ada2705d4487a57f83e0028a9efc6d5f"
 }
