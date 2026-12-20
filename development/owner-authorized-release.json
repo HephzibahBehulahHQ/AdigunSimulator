@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner-directed browser sign-out and private workspace boundaries.",
-  "sourceDigest": "18e3f7fbae1045772fecee97f8785d32f675c5dae4ed7a7f710226f2f8708903",
+  "instruction": "Owner-directed private cloud project isolation across account changes.",
+  "sourceDigest": "7b898fcd876a28206bd618965c886c6567b356c85898803181327d7d7866e45c",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "22 local sign-in and interface tests passed. Status only for the compact fallback. Full current checks required. No hosted account certification.",
+  "limits": "18 focused cloud and membership tests passed. Existing server RLS remains authoritative. Hosted two-account checks pending.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T12:27:20.437745+00:00",
-  "reviewedSourceCommit": "01baaddc007eef4a770442aaac58e189dd052a3f",
-  "supersedesRecordBlob": "cc04c6a78b474e0486c7ff379565ecfc949a136e"
+  "reviewedAt": "2026-12-20T12:34:45.996384+00:00",
+  "reviewedSourceCommit": "6ec4c403ae4ce20937cd5119cfa62cc1b68a5fb7",
+  "supersedesRecordBlob": "7a0dc7995f91c8db31e8c9d4a3e9f2597b1e3799"
 }

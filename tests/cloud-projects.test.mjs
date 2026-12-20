@@ -141,3 +141,28 @@ test("every cloud action rechecks product access before querying or mutating the
   assert.equal(queries.length, 0);
   assert.equal(JSON.stringify(project), before);
 });
+
+test("every query binds the initiating owner even if the SDK session changes in another tab", async () => {
+  const { client, queries } = createClient(async () => ({ data: { id: "p" }, error: null }));
+  const store = createCloudProjectStore(client, { getUserId: () => "owner-1" });
+  await store.list();
+  await store.get("p");
+  await store.revisions("p");
+  await store.save(createEmptyProject({ name: "Original" }));
+  await store.remove("p");
+  assert.deepEqual(queries.map(q => q.operation), ["select", "select", "select", "select", "update", "delete"]);
+  for (const q of queries) assert.equal(q.filters.user_id, "owner-1");
+});
+
+test("late cloud results never reach the next signed-in user", async () => {
+  for (const action of ["list", "get", "revisions", "remove", "save"]) {
+    let owner = "owner-1";
+    const { client, queries } = createClient(async () => {
+      owner = "owner-2";
+      return { data: { id: "p" }, error: null };
+    });
+    const store = createCloudProjectStore(client, { getUserId: () => owner });
+    await assert.rejects(store[action](action === "save" ? createEmptyProject({ name: "Private" }) : "p"), /Account changed/);
+    assert.equal(queries.length, 1);
+  }
+});
