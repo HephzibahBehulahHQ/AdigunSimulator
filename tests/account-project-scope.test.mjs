@@ -75,3 +75,19 @@ test('peer login, restored member and sign-in without consent cannot claim guest
   assert.equal(scope.readDraft(),null);
  }
 });
+
+test('guest offer stays in this document and is consumed only by the intended account',()=>{
+  const {storage,values}=setup();
+  const scope=createAccountProjectScope({storage});
+  scope.transition({...member('A'),event:'GUEST_IMPORT_VERIFIED'},'only in guest');
+  const copies=[...values].filter(([,v])=>v==='only in guest');assert.equal(copies.length,1);assert.match(copies[0][0],/draft[.]guest:/);
+  const restored=createAccountProjectScope({storage});
+  restored.transition(member('A'));
+  assert.equal(restored.readDraft({guestImport:true}),null);
+  scope.transition(member('B'));
+  scope.finishGuestImport('only in guest');
+  scope.transition(member('A'));
+  assert.equal(scope.readDraft({guestImport:true}),'only in guest');
+  scope.finishGuestImport('only in guest');
+  assert.equal(scope.readDraft({guestImport:true}),null);
+});

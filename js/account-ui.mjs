@@ -64,7 +64,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   }
 
   function renderSession(state) {
-    if (["SIGNED_OUT", "BFCACHE_REVALIDATE", "ERROR", "GUEST_EXPIRED"].includes(state.event)) cancelImport();
+    if (["SIGNED_IN", "ACCOUNT_SWITCH_CHECK", "SIGNED_OUT", "BFCACHE_REVALIDATE", "ERROR", "GUEST_EXPIRED"].includes(state.event)) cancelImport();
     const signedIn = state.status === "signed-in";
     const nextUserId = signedIn ? state.user?.id ?? null : null;
     if (nextUserId !== renderedUserId) {
