@@ -14,13 +14,13 @@ export function nativeProjectFilename(name) {
   return base+'.adigun.json';
 }
 
-export function createProjectSaveUi({ document, getProject, captureContext, canCloud, ownerLabel, saveDevice, saveCloud, download, onCommitted, translate, getLocale }) {
+export function createProjectSaveUi({ document, getProject, captureContext, canCloud, ownerLabel, saveDevice, saveCloud, download, onCommitted, translate, getLocale, canPickFile = () => typeof globalThis.window?.showSaveFilePicker==='function' && globalThis.window.isSecureContext }) {
   const node=id=>document.querySelector('#'+id);
   const dialog=node('project-save-dialog'),form=node('project-save-form'),name=node('project-save-name'),destination=node('project-save-destination'),copy=node('project-save-copy'),submit=node('project-save-confirm'),message=node('project-save-message'),help=node('project-save-help'),owner=node('project-save-owner');
-  const cloudOption=destination.querySelector('[value="cloud"]');
+  const cloudOption=destination.querySelector('[value="cloud"]'),fileOption=destination.querySelector('[value="download"]');
   let context=null,busy=false,revision=0,opener=null;
   const t=key=>translate(getLocale(),key);
-  function details(){help.textContent=t(destination.value==='device'?'saveDeviceHelp':destination.value==='cloud'?'saveCloudHelp':destination.value==='download'?'saveDownloadHelp':'saveChooseHelp')+(!canCloud()?' '+t('saveGuestReloadWarning'):'')}
+  function details(){help.textContent=t(destination.value==='device'?'saveDeviceHelp':destination.value==='cloud'?'saveCloudHelp':destination.value==='download'?(canPickFile()?'saveNativePickerHelp':'saveDownloadHelp'):'saveChooseHelp')+(!canCloud()?' '+t('saveGuestReloadWarning'):'')}
   function close(){revision++;context=null;busy=false;submit.disabled=false;if(dialog.open)dialog.close();}
   dialog.addEventListener('close',()=>{revision++;context=null;busy=false;submit.disabled=false;opener?.focus?.()});
   node('project-save-cancel').addEventListener('click',close);
@@ -47,7 +47,7 @@ export function createProjectSaveUi({ document, getProject, captureContext, canC
   return Object.freeze({
     open(preferred=''){
       if(busy)return;
-      opener=document.activeElement;context=captureContext();name.value=context.project.metadata.name||'';copy.checked=false;message.textContent='';owner.textContent=ownerLabel();cloudOption.disabled=!canCloud();destination.value=['device','cloud','download'].includes(preferred)?preferred:'';
+      fileOption.textContent=t(canPickFile()?'saveOnDevicePicker':'saveDownloadFile');opener=document.activeElement;context=captureContext();name.value=context.project.metadata.name||'';copy.checked=false;message.textContent='';owner.textContent=ownerLabel();cloudOption.disabled=!canCloud();destination.value=['device','cloud','download'].includes(preferred)?preferred:'';
       if(destination.value==='cloud'&&!canCloud())destination.value='';details();if(!dialog.open)dialog.showModal();name.focus();name.select?.();
     },
     renderAccount(){if(context&&!context.isCurrent())close();},
@@ -57,7 +57,8 @@ export function createProjectSaveUi({ document, getProject, captureContext, canC
 
 export async function downloadNativeProject(project, {window,document,isCurrent=()=>true}) {
   const filename=nativeProjectFilename(project.metadata.name),text=serializeProject(project);
-  if(typeof window.showSaveFilePicker==='function'&&window.isSecureContext&&window.navigator.userActivation?.isActive){
+  if(typeof window.showSaveFilePicker==='function'&&window.isSecureContext){
+    if(window.navigator.userActivation?.isActive===false)throw new Error('save-user-gesture-required');
     const handle=await window.showSaveFilePicker({suggestedName:filename,types:[{description:'Adigun native project',accept:{'application/json':['.json']}}]});
     if(!isCurrent())throw new Error('save-context-changed');
     const stream=await handle.createWritable();

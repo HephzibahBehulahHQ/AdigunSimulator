@@ -35,3 +35,7 @@ Adopts [HB account-and-saving standard v1](https://github.com/HephzibahBehulahHQ
 ### Guest document continuity hardening
 
 Every new document now creates a fresh guest nonce; copied sessionStorage does not establish ownership. This prevents duplicated pre-sign-in tabs from sharing guest saved-project, Recent or recovery namespaces. Reloaded guest documents cannot automatically reopen earlier anonymous work: prior bytes remain quarantined, never deleted or assigned to another user. Download a native file before leaving, or explicitly import the current document draft into its first verified account. Verified member saved/recovery namespaces and current-document guest import remain intact. This is browser application isolation, not encryption against browser-profile or operating-system inspection. Real controlled-account hosted privacy acceptance remains pending.
+
+### Explicit computer-file location
+
+Save destinations distinguish **Save in this browser** (browser storage), private cloud, and **Save on this device…** (a secure supported system Save As picker). Where the system picker is unavailable, the native-file destination says **Download a file** and explains the browser setting for asking where to save. The picker is invoked directly in the submit user gesture; cancellation or failure never silently falls back to a download. Native filename, metadata and identity are preserved; choosing a file destination makes no extra manual browser/cloud save. All four locales carry these labels and explanations.
