@@ -33,7 +33,7 @@ export function createAccountSession(client, {
   let guestTimer;
   let revalidation;
   let disposed = false;
-  let completingVerification = false;
+  let installing = null;
   let resumePromise;
 
   const publish = (event, status, user = null) => {
@@ -93,6 +93,12 @@ export function createAccountSession(client, {
       body: JSON.stringify(payload)
     });
     const result = await response.json().catch(() => ({}));
+    if (response.status === 429) {
+      const error = new Error("wait-and-retry");
+      const seconds = response.headers.get("Retry-After");
+      if (/^[1-9]\d{0,8}$/.test(seconds)) error.retryAfter = Number(seconds);
+      throw error;
+    }
     if (!response.ok) throw new Error(result.error || "account-unavailable");
     return result;
   }
@@ -103,9 +109,15 @@ export function createAccountSession(client, {
       if (initializePromise) return initializePromise;
       subscription = client.auth.onAuthStateChange((event, session) => {
         if (event === "INITIAL_SESSION") return;
+        // setSession synchronously notifies this tab before it resolves. Keep
+        // this single local notification distinct from a peer account switch.
+        if (event === "SIGNED_IN" && installing?.access_token &&
+            session?.access_token === installing.access_token) {
+          publish("OTP_SESSION_CHECK", "loading");
+          return;
+        }
         const ticket = ++revision;
         if ((session?.user?.id ?? null) !== (current.user?.id ?? null) || event === "SIGNED_IN" || event === "SIGNED_OUT") publish("ACCOUNT_SWITCH_CHECK", "loading");
-        if (completingVerification) return;
         // Suspend synchronously; network verification runs after the provider releases its lock.
         setTimeout(() => { if (subscription && ticket === revision) void publishSession(event, session); }, 0);
       }).data?.subscription;
@@ -125,12 +137,17 @@ export function createAccountSession(client, {
       const result = await accountRequest({ step: "verify", code: code.trim() });
       if (disposed || request !== revision) throw new Error("account-changed");
       if (result.step === "signed-in") {
-        completingVerification = true;
+        installing = result.session;
         try {
           const data = requireData(await client.auth.setSession(result.session));
+          if (disposed || request !== revision) throw new Error("account-changed");
+          installing = null;
           const state = await publishSession("SIGNED_IN", data.session, allowGuestImport);
           if (state.status !== "signed-in") throw new Error("account-unavailable");
-        } finally { completingVerification = false; }
+        } catch (error) {
+          if (!disposed && request === revision) publish("ERROR", "unavailable");
+          throw error;
+        } finally { if (installing === result.session) installing = null; }
       } else if (result.step !== "registered" && result.step !== "password-reset") {
         throw new Error("account-unavailable");
       }

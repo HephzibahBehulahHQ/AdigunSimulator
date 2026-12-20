@@ -119,3 +119,17 @@ test("guest cookies retain one immutable four-minute deadline without Supabase",
     assert.deepEqual(await (await post({ step:"guest", allowStart:true }, "__Host-adigun-simulator-trial=invalid")).json(), { step:"guest", remainingMs:0 });
   } finally { clock.mock.restore(); }
 });
+
+test('OTP throttling passes on valid provider delays only and never retries automatically', async t => {
+  let hint = null;
+  const fetcher = t.mock.method(globalThis,'fetch',async () =>
+    Response.json({message:'private detail'},{status:429,headers:hint ? {'Retry-After':hint} : {}}));
+  for (const [value,expected] of [['45','45'],['invalid',null],['-1',null],[null,null]]) {
+    hint=value;
+    const response=await begin('register');
+    assert.equal(response.status,429);
+    assert.equal(response.headers.get('Retry-After'),expected);
+    assert.deepEqual(await response.json(),{error:'wait-and-retry'});
+  }
+  assert.equal(fetcher.mock.callCount(),4);
+});
