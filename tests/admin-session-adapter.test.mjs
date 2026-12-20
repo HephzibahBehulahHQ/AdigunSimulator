@@ -29,9 +29,9 @@ test('transactional product audit includes session, confirmation, owner guard an
 test('native account gate rechecks revoked synthetic membership on next auth event',async()=>{
  let membership=true,listener;
  const user={id:'synthetic-test-user',email:'synthetic@example.test',is_anonymous:false};
- const native=createAccountSession({auth:{getSession:async()=>({data:{session:{user}}}),onAuthStateChange:fn=>{listener=fn;return {data:{subscription:{unsubscribe(){}}}};}},rpc:async name=>{
+ const native=createAccountSession({auth:{getSession:async()=>({data:{session:{user,access_token:'fixture-token'}}}),onAuthStateChange:fn=>{listener=fn;return {data:{subscription:{unsubscribe(){}}}};}},rpc:async name=>{
   assert.equal(name,'adigun_simulator_has_verified_product_session');return {data:membership,error:null};
- }},{storage:{getItem(){return '1';},setItem(){}}});
+ }},{sessionInfo:async()=>membership?{userId:user.id,sessionEpoch:'fixture-session',serverNow:1,expiresAt:1001}:null,storage:{getItem(){return '1';},setItem(){}}});
  assert.equal((await native.initialize()).status,'signed-in');
  membership=false;listener('TOKEN_REFRESHED',{user});
  await new Promise(resolve=>setTimeout(resolve,10));
