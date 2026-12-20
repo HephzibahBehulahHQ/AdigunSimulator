@@ -18,6 +18,13 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   const cloudSave = document.querySelector("#account-cloud-save");
   const cloudManage = document.querySelector("#account-cloud-manage");
   const message = document.querySelector("#account-message");
+  const importRow = document.querySelector("#account-import-row");
+  const importChoice = document.querySelector("#account-import-choice");
+  let guestIntent = null;
+  function cancelImport() {
+    guestIntent = null;
+    if (importChoice) importChoice.checked = false;
+  }
   let mode = "sign-in";
   let busy = false;
   let awaitingCode = false;
@@ -30,6 +37,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   function renderMode() {
     const recovery = mode === "recovery";
     const signUp = mode === "sign-up";
+    if (importRow) importRow.hidden = awaitingCode || recovery || signUp;
     email.disabled = awaitingCode;
     passwordRow.hidden = awaitingCode;
     confirmRow.hidden = awaitingCode || (!signUp && !recovery);
@@ -45,6 +53,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   }
 
   function selectMode(next) {
+    cancelImport();
     mode = next;
     awaitingCode = false;
     password.value = "";
@@ -55,6 +64,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   }
 
   function renderSession(state) {
+    if (["SIGNED_OUT", "BFCACHE_REVALIDATE", "ERROR", "GUEST_EXPIRED"].includes(state.event)) cancelImport();
     const signedIn = state.status === "signed-in";
     const nextUserId = signedIn ? state.user?.id ?? null : null;
     if (nextUserId !== renderedUserId) {
@@ -115,7 +125,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   });
   document.querySelector("#account-device-draft")?.addEventListener("click", () => onDeviceDraft());
   document.querySelector("#account-guest-import")?.addEventListener("click", () => onGuestImport());
-  dialog.addEventListener("close", () => { password.value = ""; confirmPassword.value = ""; button.focus(); });
+  dialog.addEventListener("close", () => { cancelImport(); password.value = ""; confirmPassword.value = ""; button.focus(); });
   cloudSave.addEventListener("click", () => onCloudSave());
   cloudManage.addEventListener("click", () => onCloudManage());
   form.addEventListener("submit", async event => {
@@ -132,7 +142,11 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
     setMessage("");
     try {
       if (awaitingCode) {
-        const result = await account.verify(code.value);
+        const intent = guestIntent;
+        const result = await account.verify(code.value, user =>
+          !!intent && guestIntent === intent && dialog.open && Date.now() < intent.expires &&
+          user.email?.toLowerCase() === intent.email
+        );
         if (generation !== actionGeneration) return;
         selectMode("sign-in");
         if (result === "signed-in") renderSession(account.state);
@@ -142,6 +156,8 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
         }
       } else {
         const intent = mode === "sign-up" ? "register" : mode === "recovery" ? "reset-password" : "sign-in";
+        guestIntent = intent === "sign-in" && importChoice?.checked
+          ? { email:email.value.trim().toLowerCase(), expires:Date.now()+600000 } : null;
         await account.begin(intent, email.value, passwordValue);
         if (generation !== actionGeneration) return;
         awaitingCode = true;
@@ -153,6 +169,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
       }
     } catch (error) {
       if (generation !== actionGeneration) return;
+      cancelImport();
       const messageKey = {
         "invalid-or-expired-email-code": "accountInvalidCode",
         "invalid-product-credentials": "accountInvalidCredentials",
