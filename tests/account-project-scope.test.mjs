@@ -49,4 +49,19 @@ test('delayed A Recent deletion cannot prompt or delete after B owns the UI',asy
   const first=createAccountProjectScope(options);const originalSession=[...sessionValues.values()][0];first.transition(member('A'),'bound A draft');for(const k of sessionValues.keys())sessionValues.set(k,originalSession);
   const second=createAccountProjectScope(options);second.transition(member('B'));assert.equal(second.readDraft({guestImport:true}),null);assert.equal(second.readDraft(),null);
  });
-test('already-open tab cannot reassign guest continuity claimed by first verified owner',()=>{const {storage}=setup();const sessionValues=new Map();const sessionStorage={getItem:k=>sessionValues.get(k),setItem:(k,v)=>sessionValues.set(k,v)};let id=0;const options={storage,sessionStorage,newGuestId:()=>String(++id)};const first=createAccountProjectScope(options);const copiedTab=createAccountProjectScope(options);first.checkpoint('A pending guest');first.transition(member('A'));copiedTab.transition(member('B'),'stale A guest canvas');assert.equal(copiedTab.readDraft({guestImport:true}),null);first.transition({status:'account-required'});first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A pending guest');});
+test('even a forced duplicate nonce cannot reassign continuity claimed by first verified owner',()=>{const {storage}=setup();const sessionValues=new Map();const sessionStorage={getItem:k=>sessionValues.get(k),setItem:(k,v)=>sessionValues.set(k,v)};const options={storage,sessionStorage,newGuestId:()=> 'forced-shared-guest-nonce'};const first=createAccountProjectScope(options);const copiedTab=createAccountProjectScope(options);first.checkpoint('A pending guest');first.transition(member('A'));copiedTab.transition(member('B'),'stale A guest canvas');assert.equal(copiedTab.readDraft({guestImport:true}),null);first.transition({status:'account-required'});first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A pending guest');});
+
+test('cloned guest sessionStorage never shares saved, Recent or recovery scope before first claim',()=>{
+ const {storage}=setup(),sessionA=new Map();let sequence=0;
+ const make=session=>createAccountProjectScope({storage,sessionStorage:{getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)},newGuestId:()=>`document-guest-${++sequence}`});
+ const first=make(sessionA);storage.setItem(first.savedKey,'A guest saved project');first.checkpoint('A guest recovery');const clone=make(new Map(sessionA));
+ assert.notEqual(clone.savedKey,first.savedKey);assert.notEqual(clone.recentDatabase,first.recentDatabase);assert.equal(storage.getItem(clone.savedKey),null);assert.equal(clone.readDraft(),null);
+ clone.transition(member('B'));assert.equal(clone.readDraft({guestImport:true}),null);first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A guest recovery');
+ assert.equal(storage.getItem(first.savedKey),null);first.transition({status:'account-required'});first.transition(member('A'));assert.equal(first.readDraft({guestImport:true}),'A guest recovery');
+});
+test('reload quarantines historical guest bytes but preserves verified member saved and recovery namespaces',()=>{
+ const {storage}=setup(),session=new Map();let sequence=0;const options={storage,sessionStorage:{getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)},newGuestId:()=>`document-guest-${++sequence}`};
+ const first=createAccountProjectScope(options),guestKey=first.savedKey;storage.setItem(guestKey,'quarantined guest saved');first.checkpoint('quarantined guest recovery');
+ const second=createAccountProjectScope(options);assert.notEqual(second.savedKey,guestKey);assert.equal(second.readDraft(),null);assert.equal(storage.getItem(guestKey),'quarantined guest saved');
+ first.transition(member('A'));const memberKey=first.savedKey;storage.setItem(memberKey,'A saved');first.checkpoint('A recovery');second.transition(member('A'));assert.equal(second.savedKey,memberKey);assert.equal(storage.getItem(second.savedKey),'A saved');assert.equal(second.readDraft(),'A recovery');
+});
