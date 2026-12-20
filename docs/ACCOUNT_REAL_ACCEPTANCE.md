@@ -58,6 +58,6 @@ The UI list check does **not** prove direct-ID server authorisation. Root must s
 
 Root may run the optional `tests/account-profile-existing-session-rollback.sql` after setting its two owner emails privately in the same SQL session. It uses only existing permanent accounts and verified sessions, reports missing prerequisites and rolls profile test changes back. It does not create Auth users/sessions or write Storage metadata.
 
-Before enabling the profile flag, separately verify real client/profile CRUD, image upload through the Storage API, signed image access, cross-account object denial, account-switch cleanup and storage lifecycle/quota behaviour. Never manually insert `storage.objects` rows to pretend an upload worked. A five-minute signed URL is not instantly revoked merely because the UI signs out.
+Before enabling the profile flag, separately verify real client/profile CRUD, image upload through the Storage API, authenticated image access, cross-account object denial, account-switch cleanup and storage lifecycle/quota behaviour. Never manually insert `storage.objects` rows to pretend an upload worked. Confirm the temporary local image URL is revoked when the account changes or the dialog closes.
 
 The optional SQL result is database policy evidence only; it is not proof of email delivery, transport-level sign-in, Storage upload bytes or complete production privacy.

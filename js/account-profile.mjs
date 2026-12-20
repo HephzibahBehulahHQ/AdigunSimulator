@@ -30,14 +30,18 @@ export function createAccountProfileStore(client, { getUserId, verifyAccess, ran
       const profile=checked(await client.from(PROFILE_TABLE).select("user_id,display_name,avatar_path,updated_at").eq("user_id",id).maybeSingle());
       stillOwner(id);
       if(profile && profile.user_id!==id)throw new Error("profile-account-changed");
-      if(!profile)return {user_id:id,display_name:"",avatar_path:null,avatar_url:null};
-      let avatar_url=null;
+      if(!profile)return {user_id:id,display_name:"",avatar_path:null,avatarBlob:null};
+      let avatarBlob=null;
       if(ownedPath(profile.avatar_path,id)){
-        const signed=await client.storage.from(AVATAR_BUCKET).createSignedUrl(profile.avatar_path,300);
+        const result=await client.storage.from(AVATAR_BUCKET).download(profile.avatar_path);
         stillOwner(id);
-        if(!signed.error)avatar_url=signed.data?.signedUrl??null;
+        if(!result.error && result.data instanceof Blob){
+          try { await validateAvatar(result.data); avatarBlob=result.data; }
+          catch { /* An invalid image must not prevent access to the profile name. */ }
+          stillOwner(id);
+        }
       }
-      return {...profile,avatar_url};
+      return {...profile,avatarBlob};
     },
     async save({displayName,avatarFile=null}) {
       const name=typeof displayName==="string"?displayName.trim():"";
@@ -50,7 +54,7 @@ export function createAccountProfileStore(client, { getUserId, verifyAccess, ran
       let uploaded=null;
       if(avatarFile){
         uploaded=id+"/"+randomId()+"."+extension;
-        checked(await client.storage.from(AVATAR_BUCKET).upload(uploaded,avatarFile,{contentType:avatarFile.type,upsert:false,cacheControl:"300"}));
+        checked(await client.storage.from(AVATAR_BUCKET).upload(uploaded,avatarFile,{contentType:avatarFile.type,upsert:false,cacheControl:"0"}));
         stillOwner(id);
         row.avatar_path=uploaded;
       }

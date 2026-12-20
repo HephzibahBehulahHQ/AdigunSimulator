@@ -10,13 +10,13 @@ export function createAccountProfileUi({document,account,store,translate,getLoca
   const clear=()=>{if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}name.value='';file.value='';image.removeAttribute('src');image.hidden=true;status.textContent='';};
   function close(){editing=false;generation++;clear();panel.hidden=true;session.hidden=account.state.status!=='signed-in';}
   function current(ticket,id){return ticket===generation&&account.state.status==='signed-in'&&account.state.user?.id===id;}
-  function render(profile){if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}name.value=profile.display_name||'';file.value='';if(profile.avatar_url){image.src=profile.avatar_url;image.hidden=false}else{image.removeAttribute('src');image.hidden=true}}
+  function render(profile){if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}name.value=profile.display_name||'';file.value='';if(profile.avatarBlob){previewUrl=URL.createObjectURL(profile.avatarBlob);image.src=previewUrl;image.hidden=false}else{image.removeAttribute('src');image.hidden=true}}
   function unavailable(error){return t(error.message==='profile-invalid-image'?'accountProfileImageInvalid':error.message==='profile-invalid-name'?'accountProfileNameInvalid':'accountProfileUnavailable')}
   open.disabled=!enabled;setup.hidden=enabled;
   open.addEventListener('click',async()=>{
     if(!enabled || busy || account.state.status!=='signed-in')return;
     const id=account.state.user?.id,ticket=++generation;editing=true;session.hidden=true;panel.hidden=false;clear();status.textContent=t('accountProfileLoading');save.disabled=true;busy=true;
-    try{const profile=await store.load();if(current(ticket,id)){render(profile);status.textContent='';name.focus()}}
+    try{const profile=await store.load();if(current(ticket,id)){render(profile);status.textContent=profile.avatar_path&&!profile.avatarBlob?t('accountProfileUnavailable'):'';name.focus()}}
     catch(error){if(current(ticket,id))status.textContent=unavailable(error)}
     finally{if(current(ticket,id)){busy=false;save.disabled=false}}
   });
@@ -32,7 +32,7 @@ export function createAccountProfileUi({document,account,store,translate,getLoca
     event.preventDefault();if(!enabled || busy || account.state.status!=='signed-in')return;
     const id=account.state.user?.id,ticket=++generation;busy=true;save.disabled=true;status.textContent=t('accountProfileSaving');
     try{const saved=await store.save({displayName:name.value,avatarFile:file.files?.[0]??null});if(!current(ticket,id))return;name.value=saved.display_name;file.value='';status.textContent=t('accountProfileSaved');
-      try{const profile=await store.load();if(current(ticket,id))render(profile)}catch{if(current(ticket,id))status.textContent=t('accountProfileSavedPreviewUnavailable')}
+      try{const profile=await store.load();if(current(ticket,id)){render(profile);if(profile.avatar_path&&!profile.avatarBlob)status.textContent=t('accountProfileSavedPreviewUnavailable')}}catch{if(current(ticket,id))status.textContent=t('accountProfileSavedPreviewUnavailable')}
     }catch(error){if(current(ticket,id))status.textContent=unavailable(error)}
     finally{if(current(ticket,id)){busy=false;save.disabled=false}}
   });
