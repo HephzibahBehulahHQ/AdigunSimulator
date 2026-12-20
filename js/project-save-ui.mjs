@@ -20,7 +20,7 @@ export function createProjectSaveUi({ document, getProject, captureContext, canC
   const cloudOption=destination.querySelector('[value="cloud"]');
   let context=null,busy=false,revision=0,opener=null;
   const t=key=>translate(getLocale(),key);
-  function details(){help.textContent=t(destination.value==='device'?'saveDeviceHelp':destination.value==='cloud'?'saveCloudHelp':destination.value==='download'?'saveDownloadHelp':'saveChooseHelp')}
+  function details(){help.textContent=t(destination.value==='device'?'saveDeviceHelp':destination.value==='cloud'?'saveCloudHelp':destination.value==='download'?'saveDownloadHelp':'saveChooseHelp')+(!canCloud()?' '+t('saveGuestReloadWarning'):'')}
   function close(){revision++;context=null;busy=false;submit.disabled=false;if(dialog.open)dialog.close();}
   dialog.addEventListener('close',()=>{revision++;context=null;busy=false;submit.disabled=false;opener?.focus?.()});
   node('project-save-cancel').addEventListener('click',close);
