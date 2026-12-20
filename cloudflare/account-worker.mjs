@@ -74,7 +74,7 @@ async function begin(body, env, origin) {
     if (!accepted) return reply(401, { error:"invalid-product-credentials" });
   }
   const sent = await provider(env, "/auth/v1/otp", { email, create_user:mode === "register" });
-  if (sent.status === 429) return reply(429, { error:"wait-and-retry" });
+  if (sent.status === 429) return providerThrottle(sent);
   if (!sent.ok) {
     const detail = await sent.json().catch(() => null);
     const code = detail?.error_code ?? detail?.code;
@@ -93,7 +93,7 @@ async function verify(body, request, env, origin) {
   if (!challenge || challenge.origin !== origin || challenge.expiresAt <= Date.now()) return reply(400, { error:"email-code-request-required" });
   if (typeof body.code !== "string" || !/^\d{6,10}$/.test(body.code)) return reply(400, { error:"invalid-email-code" });
   const checked = await provider(env, "/auth/v1/verify", { email:challenge.email, token:body.code, type:"email" });
-  if (checked.status === 429) return reply(429, { error:"wait-and-retry" });
+  if (checked.status === 429) return providerThrottle(checked);
   if (checked.status >= 500) return reply(503, { error:"account-unavailable" });
   if (!checked.ok) return reply(401, { error:"invalid-or-expired-email-code" });
   const session = await checked.json();
@@ -131,6 +131,18 @@ async function rpc(env, name, data, token) {
   const allowed = await response.json();
   if (typeof allowed !== "boolean") throw new Error("Invalid account authorization result");
   return allowed;
+}
+
+function providerThrottle(response) {
+  const hint = response.headers.get("Retry-After")?.trim();
+  const result = reply(429, { error:"wait-and-retry" });
+  // Forward only documented delay seconds or a canonical HTTP date.
+  if (!hint) return result;
+  const date = new Date(hint);
+  const seconds = /^\d{1,9}$/.test(hint) ? Number(hint)
+    : date.toUTCString() === hint ? Math.ceil((date.getTime() - Date.now()) / 1000) : 0;
+  if (seconds > 0) result.headers.set("Retry-After", String(seconds));
+  return result;
 }
 
 function reply(status, payload, setCookie) {
