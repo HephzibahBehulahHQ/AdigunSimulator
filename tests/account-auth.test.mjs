@@ -209,3 +209,39 @@ test('retry delay is reported only when supplied by the account service', async 
       error=>error.message==='wait-and-retry'&&error.retryAfter===(value?45:undefined));
   }
 });
+
+test('offline logout survives peer refresh and reload until a new explicit verification', async () => {
+  const values = new Map(), events = new EventTarget();
+  const storage = {
+    getItem:key=>values.get(key)??null,
+    setItem(key,value){
+      values.set(key,value);
+      events.dispatchEvent(Object.assign(new Event('storage'),{key,newValue:value}));
+    },
+    removeItem:key=>values.delete(key)
+  };
+  const clients = [];
+  const start = async () => {
+    const {client}=mockClient({session:{user:{id:'A',email:'a@example.test'}}});
+    client.rpc=async()=>({data:true});
+    client.auth.signOut=async()=>{throw new Error('offline')};
+    const account=createAccountSession(client,{storage,events,fetchImpl:async()=>Response.json({
+      step:'signed-in',session:{access_token:'test',refresh_token:'test'}
+    })});
+    await account.initialize();
+    clients.push(account);
+    return account;
+  };
+  const first=await start(),peer=await start();
+  assert.equal(peer.state.status,'signed-in');
+  await assert.rejects(first.signOut(),/offline/);
+  assert.equal(peer.state.user,null);
+  await peer.resume();
+  assert.equal(peer.state.status,'account-required');
+  const reload=await start();
+  assert.equal(reload.state.status,'account-required');
+  assert.equal(reload.state.event,'LOGOUT_UNCONFIRMED');
+  assert.equal(await reload.verify('123456'),'signed-in');
+  assert.equal(reload.state.user.email,'owner@example.test');
+  clients.forEach(account=>account.dispose());
+});

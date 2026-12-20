@@ -2,6 +2,8 @@ import { createClient } from "./vendor/supabase-sdk.mjs";
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "./supabase-public-config.mjs";
 
 const trialMarker = "adigun-simulator.guest-started.v1";
+const logoutKey = "adigun-simulator.logout.v1";
+const logoutCookie = "__Host-adigun-simulator-logout";
 const maximumGuestMs = 240_000;
 
 export function createAccountClient({
@@ -24,6 +26,7 @@ export function createAccountClient({
 export function createAccountSession(client, {
   onState = () => {},
   fetchImpl = globalThis.fetch,
+  events = globalThis.window,
   storage = globalThis.localStorage
 } = {}) {
   let current = { status: "loading", user: null, event: "INITIAL_SESSION" };
@@ -34,6 +37,39 @@ export function createAccountSession(client, {
   let revalidation;
   let disposed = false;
   let installing = null;
+  let denied = null;
+  let peers;
+  function marker() {
+    try {
+      const match = globalThis.document?.cookie?.split("; ").find(item=>item.startsWith(logoutCookie+"="));
+      if (match) return match.slice(logoutCookie.length+1);
+    } catch { /* Local storage remains independently checked. */ }
+    try {
+      const saved = storage?.getItem?.(logoutKey);
+      if (saved?.startsWith("logout-")) return saved;
+    } catch { return "logout-unconfirmed"; }
+    return null;
+  }
+  function persistMarker(value) {
+    // Contains only a denial and a random event ID. It can never grant access.
+    try {
+      if (globalThis.document) document.cookie = logoutCookie+"="+(value??"")+"; Path=/; Secure; SameSite=Strict; Max-Age="+(value?31536000:0);
+    } catch { /* Storage and memory still apply. */ }
+    try {
+      if (value) storage?.setItem(logoutKey,value);
+      else storage?.removeItem?.(logoutKey);
+    } catch { /* Keep the tab locked even if storage is full. */ }
+  }
+  function lockEvent(value) {
+    return value?.startsWith("logout-done-") ? "SIGNED_OUT" : "LOGOUT_UNCONFIRMED";
+  }
+  function peerLogout(value) {
+    if (disposed || typeof value!=="string" || !value.startsWith("logout-") || denied===value) return;
+    denied=value;
+    ++revision;
+    publish(lockEvent(value),"account-required");
+  }
+  const receiveStorage = event => { if (event.key===logoutKey) peerLogout(event.newValue); };
   let resumePromise;
 
   const publish = (event, status, user = null) => {
@@ -47,7 +83,9 @@ export function createAccountSession(client, {
     return data;
   };
 
-  async function publishSession(event, session, allowGuestImport) {
+  async function publishSession(event, session, allowGuestImport, interactive=false, markerAtVerify=null) {
+    const held = denied || marker();
+    if (held && !interactive) return publish(lockEvent(held),"account-required");
     const request = ++revision;
     try {
       const user = session?.user;
@@ -56,6 +94,12 @@ export function createAccountSession(client, {
       const verified = requireData(await client.rpc("adigun_simulator_has_verified_product_session")) === true;
       if (request !== revision) return current;
       if (!verified) return publish(event, "account-required");
+      if (interactive) {
+        if (marker()!==markerAtVerify) return publish("ACCOUNT_SWITCH_CHECK","account-required");
+        persistMarker(null);
+        if (marker()) return publish("ERROR","unavailable");
+        denied=null;
+      }
       storage?.setItem(trialMarker, "1");
       // Only a directly verified, still-consenting sign-in may transfer this page's draft.
       const transfer = allowGuestImport?.(user) === true;
@@ -66,13 +110,15 @@ export function createAccountSession(client, {
   }
 
   async function initializeSession() {
+    const held = denied || marker();
+    if (held && lockEvent(held)==="LOGOUT_UNCONFIRMED") return publish(lockEvent(held),"account-required");
     const request = revision;
     const { session } = requireData(await client.auth.getSession());
     if (disposed || request !== revision) return current;
     if (session) return publishSession("INITIAL_SESSION", session);
     const remembered = Boolean(storage?.getItem(trialMarker));
     const started = performance.now();
-    const trial = await accountRequest({ step:"guest", allowStart:!remembered });
+    const trial = await accountRequest({ step:"guest", allowStart:!held && !remembered });
     if (disposed || request !== revision) return current;
     if (trial.step !== "guest" || !Number.isInteger(trial.remainingMs) || trial.remainingMs < 0 || trial.remainingMs > maximumGuestMs) {
       throw new Error("Invalid guest trial");
@@ -107,6 +153,13 @@ export function createAccountSession(client, {
     get state() { return current; },
     initialize() {
       if (initializePromise) return initializePromise;
+      events?.addEventListener("storage",receiveStorage);
+      if (events && typeof events.BroadcastChannel==="function") {
+        try {
+          peers = new events.BroadcastChannel(logoutKey);
+          peers.onmessage = event => peerLogout(event.data);
+        } catch { /* Storage event fallback. */ }
+      }
       subscription = client.auth.onAuthStateChange((event, session) => {
         if (event === "INITIAL_SESSION") return;
         // setSession synchronously notifies this tab before it resolves. Keep
@@ -134,6 +187,7 @@ export function createAccountSession(client, {
 
     async verify(code, allowGuestImport) {
       const request = revision;
+      const markerAtVerify = marker();
       const result = await accountRequest({ step: "verify", code: code.trim() });
       if (disposed || request !== revision) throw new Error("account-changed");
       if (result.step === "signed-in") {
@@ -142,7 +196,7 @@ export function createAccountSession(client, {
           const data = requireData(await client.auth.setSession(result.session));
           if (disposed || request !== revision) throw new Error("account-changed");
           installing = null;
-          const state = await publishSession("SIGNED_IN", data.session, allowGuestImport);
+          const state = await publishSession("SIGNED_IN", data.session, allowGuestImport, true, markerAtVerify);
           if (state.status !== "signed-in") throw new Error("account-unavailable");
         } catch (error) {
           if (!disposed && request === revision) publish("ERROR", "unavailable");
@@ -186,14 +240,31 @@ export function createAccountSession(client, {
     async signOut() {
       ++revision;
       // Conceal private work before fallible provider cleanup, including offline logout.
-      publish("SIGNED_OUT", "account-required");
-      requireData(await client.auth.signOut({ scope: "local" }));
+      const id=crypto.randomUUID();
+      const pending="logout-pending-"+id;
+      denied=pending;
+      publish("SIGNING_OUT","account-required");
+      persistMarker(pending);
+      try { peers?.postMessage(pending); } catch { /* Continue remote cleanup. */ }
+      try {
+        requireData(await client.auth.signOut({ scope: "local" }));
+      } catch (error) {
+        if (denied===pending && !disposed) publish("LOGOUT_UNCONFIRMED","account-required");
+        throw error;
+      }
+      if (denied!==pending || disposed || (storage?.getItem && marker()!==pending)) return;
+      denied="logout-done-"+id;
+      persistMarker(denied);
+      try { peers?.postMessage(denied); } catch { /* Deny marker persists. */ }
+      publish("SIGNED_OUT","account-required");
     },
 
     dispose() {
       disposed = true;
       ++revision;
       clearTimeout(guestTimer);
+      events?.removeEventListener("storage",receiveStorage);
+      peers?.close();
       subscription?.unsubscribe?.();
       subscription = null;
     }
