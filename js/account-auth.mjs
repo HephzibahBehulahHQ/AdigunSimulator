@@ -47,6 +47,7 @@ export function createAccountSession(client, {
     try {
       const saved = storage?.getItem?.(logoutKey);
       if (saved?.startsWith("logout-")) return saved;
+      if (storage?.getItem?.(trialMarker)==="0") return "logout-unconfirmed";
     } catch { return "logout-unconfirmed"; }
     return null;
   }
@@ -58,7 +59,14 @@ export function createAccountSession(client, {
     try {
       if (value) storage?.setItem(logoutKey,value);
       else storage?.removeItem?.(logoutKey);
-    } catch { /* Keep the tab locked even if storage is full. */ }
+    } catch { /* A full store may still allow a same-size replacement below. */ }
+    // "0" and "1" are both nonempty: neither permits a second guest trial.
+    // Reuse the already allocated one-byte marker only if the new key and
+    // secure cookie could not be written. Only verified OTP may reset it.
+    try {
+      if (value && !marker()) storage?.setItem(trialMarker,"0");
+      if (!value && storage?.getItem?.(trialMarker)==="0") storage.setItem(trialMarker,"1");
+    } catch { /* The current tab stays locked. */ }
   }
   function lockEvent(value) {
     return value?.startsWith("logout-done-") ? "SIGNED_OUT" : "LOGOUT_UNCONFIRMED";
@@ -69,7 +77,10 @@ export function createAccountSession(client, {
     ++revision;
     publish(lockEvent(value),"account-required");
   }
-  const receiveStorage = event => { if (event.key===logoutKey) peerLogout(event.newValue); };
+  const receiveStorage = event => {
+    if (event.key===logoutKey) peerLogout(event.newValue);
+    if (event.key===trialMarker && event.newValue==="0") peerLogout("logout-unconfirmed");
+  };
   let resumePromise;
 
   const publish = (event, status, user = null) => {

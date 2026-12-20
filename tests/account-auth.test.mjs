@@ -245,3 +245,24 @@ test('offline logout survives peer refresh and reload until a new explicit verif
   assert.equal(reload.state.user.email,'owner@example.test');
   clients.forEach(account=>account.dispose());
 });
+
+test('without cookies a full store that only permits existing keys cannot resurrect the last member', async () => {
+  const values = new Map([['adigun-simulator.guest-started.v1','1']]);
+  const storage = {
+    getItem:key=>values.get(key)??null,
+    setItem(key,value){
+      if (!values.has(key)) throw new DOMException('Full','QuotaExceededError');
+      values.set(key,value);
+    },removeItem:key=>values.delete(key)
+  };
+  const {client}=mockClient({session:{user:{id:'A'}}});
+  client.rpc=async()=>({data:true});
+  client.auth.signOut=async()=>{throw new Error('offline')};
+  const first=createAccountSession(client,{storage});
+  await first.initialize();
+  assert.equal(first.state.status,'signed-in');
+  await assert.rejects(first.signOut(),/offline/);
+  const reopened=createAccountSession(client,{storage});
+  assert.equal((await reopened.initialize()).status,'account-required');
+  assert.equal(reopened.state.user,null);
+});
