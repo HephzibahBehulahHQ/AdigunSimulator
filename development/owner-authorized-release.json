@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner-directed shared-computer isolation. Guest work is confined to the originating document. Verified device projects retain their owner namespace.",
-  "sourceDigest": "8a29bbcb2418852de17478fa687b4cff59ff0bc45bb065eb63fd9e8feebcf644",
+  "instruction": "Owner-directed file picker and distinct browser storage choices. No full privacy certification.",
+  "sourceDigest": "becdb933200b88b04b6f693c3942acedfbf2d76dc3d5e8e76fe9ab6c294b02d3",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "All13 pending gates remain pending. Guest reload is deliberately quarantined; preserved member namespaces and current-document explicit guest import remain. No mail/provider changes/profile enablement. Controlled-provider browser tests do not certify actual hosted two-account privacy.",
+  "limits": "All13 pending gates remain pending. Actual native browser controlled-system-picker tests prove invocation/filename/content/cancel semantics, not an actual OS file dialog or hosted two-account privacy. No provider changes/emails/profile enablement. Current guest continuity hardening retained.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T10:18:48.910470+00:00",
-  "reviewedSourceCommit": "d4b837c1fcc4703b9b462886d1af0755152dcc2a",
-  "supersedesRecordBlob": "766062ec432be174e43b5e7ee27c8f896179dfdb"
+  "reviewedAt": "2026-12-20T10:27:11.507711+00:00",
+  "reviewedSourceCommit": "58007ea69a2aacd5b4a5ea34d09b9d9535122fc0",
+  "supersedesRecordBlob": "d1e7c287af0b2a1e46ba827e03c488e463521a3e"
 }
