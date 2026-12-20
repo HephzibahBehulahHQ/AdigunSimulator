@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner-directed account isolation and guest transfer at OTP sign-in. Report only valid provider retry delays.",
-  "sourceDigest": "32e9c5be3e186393c802c4433dec8edc09b17b4df3c63f5bc48a14c66f9a6314",
+  "instruction": "Owner-directed private browser isolation including logout failures.",
+  "sourceDigest": "04f0fecd84da90ea363497605a1177d027b9193683ef45a6b690e28732ed430e",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "962 local tests passing. SDK callback test uses controlled events. No changes to provider schema, profile activation, rate limits or pending privacy evidence.",
+  "limits": "21 current auth and UI checks plus three controlled Chromium two-tab cases passed. Earlier full local suite passed before the quota fallback. Full current CI and real provider privacy evidence required. No backend changes.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T12:07:33.239955+00:00",
-  "reviewedSourceCommit": "e7fe7fb7d67249305863dbf6bdf34c2f4cce259f",
-  "supersedesRecordBlob": "3731f451b7c2674e451113afc84a962768c8e6ff"
+  "reviewedAt": "2026-12-20T12:19:12.637897+00:00",
+  "reviewedSourceCommit": "515b94eb05d5a97db27e6083374087dd3fbcd1cf",
+  "supersedesRecordBlob": "735f9123ada2705d4487a57f83e0028a9efc6d5f"
 }

@@ -64,7 +64,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   }
 
   function renderSession(state) {
-    if (["SIGNED_IN", "ACCOUNT_SWITCH_CHECK", "SIGNED_OUT", "BFCACHE_REVALIDATE", "ERROR", "GUEST_EXPIRED"].includes(state.event)) cancelImport();
+    if (["SIGNING_OUT", "LOGOUT_UNCONFIRMED", "SIGNED_IN", "ACCOUNT_SWITCH_CHECK", "SIGNED_OUT", "BFCACHE_REVALIDATE", "ERROR", "GUEST_EXPIRED"].includes(state.event)) cancelImport();
     const signedIn = state.status === "signed-in";
     const nextUserId = signedIn ? state.user?.id ?? null : null;
     if (nextUserId !== renderedUserId) {
@@ -86,6 +86,10 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
     if (signedIn) {
       sessionEmail.textContent = state.user.email ?? "";
       setMessage("");
+    } else if (state.event === "LOGOUT_UNCONFIRMED") {
+      setMessage(t("accountLogoutUnconfirmed"));
+    } else if (state.event === "SIGNED_OUT") {
+      setMessage(t("accountSignedOut"));
     } else if (state.status === "unavailable") {
       setMessage(t("accountUnavailable"));
     }
@@ -118,9 +122,11 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
     try {
       if (!await beforeSignOut() || generation !== actionGeneration) return;
       await account.signOut();
-      selectMode("sign-in");
-      setMessage(t("accountSignedOut"));
-    } catch (error) { if (generation === actionGeneration) setMessage(error.message || t("accountAuthError")); }
+      if (account.state.event === "SIGNED_OUT") setMessage(t("accountSignedOut"));
+    } catch {
+      if (account.state.event === "LOGOUT_UNCONFIRMED") setMessage(t("accountLogoutUnconfirmed"));
+      else if (generation === actionGeneration) setMessage(t("accountAuthError"));
+    }
     finally { if (generation === actionGeneration) setBusy(false); }
   });
   document.querySelector("#account-device-draft")?.addEventListener("click", () => onDeviceDraft());

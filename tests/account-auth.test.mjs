@@ -209,3 +209,60 @@ test('retry delay is reported only when supplied by the account service', async 
       error=>error.message==='wait-and-retry'&&error.retryAfter===(value?45:undefined));
   }
 });
+
+test('offline logout survives peer refresh and reload until a new explicit verification', async () => {
+  const values = new Map(), events = new EventTarget();
+  const storage = {
+    getItem:key=>values.get(key)??null,
+    setItem(key,value){
+      values.set(key,value);
+      events.dispatchEvent(Object.assign(new Event('storage'),{key,newValue:value}));
+    },
+    removeItem:key=>values.delete(key)
+  };
+  const clients = [];
+  const start = async () => {
+    const {client}=mockClient({session:{user:{id:'A',email:'a@example.test'}}});
+    client.rpc=async()=>({data:true});
+    client.auth.signOut=async()=>{throw new Error('offline')};
+    const account=createAccountSession(client,{storage,events,fetchImpl:async()=>Response.json({
+      step:'signed-in',session:{access_token:'test',refresh_token:'test'}
+    })});
+    await account.initialize();
+    clients.push(account);
+    return account;
+  };
+  const first=await start(),peer=await start();
+  assert.equal(peer.state.status,'signed-in');
+  await assert.rejects(first.signOut(),/offline/);
+  assert.equal(peer.state.user,null);
+  await peer.resume();
+  assert.equal(peer.state.status,'account-required');
+  const reload=await start();
+  assert.equal(reload.state.status,'account-required');
+  assert.equal(reload.state.event,'LOGOUT_UNCONFIRMED');
+  assert.equal(await reload.verify('123456'),'signed-in');
+  assert.equal(reload.state.user.email,'owner@example.test');
+  clients.forEach(account=>account.dispose());
+});
+
+test('without cookies a full store that only permits existing keys cannot resurrect the last member', async () => {
+  const values = new Map([['adigun-simulator.guest-started.v1','1']]);
+  const storage = {
+    getItem:key=>values.get(key)??null,
+    setItem(key,value){
+      if (!values.has(key)) throw new DOMException('Full','QuotaExceededError');
+      values.set(key,value);
+    },removeItem:key=>values.delete(key)
+  };
+  const {client}=mockClient({session:{user:{id:'A'}}});
+  client.rpc=async()=>({data:true});
+  client.auth.signOut=async()=>{throw new Error('offline')};
+  const first=createAccountSession(client,{storage});
+  await first.initialize();
+  assert.equal(first.state.status,'signed-in');
+  await assert.rejects(first.signOut(),/offline/);
+  const reopened=createAccountSession(client,{storage});
+  assert.equal((await reopened.initialize()).status,'account-required');
+  assert.equal(reopened.state.user,null);
+});

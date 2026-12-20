@@ -43,3 +43,9 @@ Save destinations distinguish **Save in this browser** (browser storage), privat
 ## Guest circuit consent on sign-in
 
 Before signing in, tick the optional import box to offer this page’s guest circuit to the account you are verifying. Import still asks for confirmation. A successful sign-in on another tab, session restoration or signing in without that choice cannot claim the guest circuit. Closing the dialog, switching modes, a failed code or a ten-minute timeout cancels consent. Save a computer file before leaving the guest workspace if you need a lasting copy. The offer exists only in this tab until import or reload. No copy is written into account storage before confirmation.
+
+## Sign-out when the network is unavailable
+
+Sign-out locks the local workspace immediately. A random denial marker and a peer notification prevent a cached session from reopening the previous account after refresh. The marker contains no user, project or credential data. A fresh verified sign-in clears the denial. If server sign-out cannot be confirmed, the account panel states this explicitly. Closing the tab does not prove remote revocation.
+
+Local verification used two Chromium tabs with controlled provider failures, normal storage and a simulated quota failure. These tests do not establish hosted provider revocation or two-account cloud authorization.
