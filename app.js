@@ -2,6 +2,8 @@ import {readInterfacePreferences,saveInterfacePreference} from "./js/interface-p
 import { installShortStudioMenus, installShortOutputPanel } from "./js/studio-menu-viewport.mjs";
 import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
 import { dividerConservation, dividerConservationPresentation } from "./js/divider-conservation.mjs";
+import { createAccountProfileStore } from "./js/account-profile.mjs";
+import { createAccountProfileUi } from "./js/account-profile-ui.mjs";
 import { createAccountProjectScope } from "./js/account-project-scope.mjs";
 import { createStudioAccountLifecycle } from "./js/studio-account-lifecycle.mjs";
 import { mountStudioNavigation, studioRoute } from "./js/studio-navigation.mjs";
@@ -2777,6 +2779,7 @@ const componentPropertiesUi = createComponentPropertiesUi({
 render();
 
 let accountUi;
+let accountProfileUi;
 const workspaceAccessMessages = {
   loading: "workspaceAccessLoading",
   unavailable: "accountUnavailable",
@@ -2867,8 +2870,12 @@ accountUi = createAccountUi({
     }
     renderWorkspaceAccess(accountState);
     cloudProjectsUi.renderState(accountState);
+    accountProfileUi?.renderState(accountState);
   }
 });
+accountProfileUi = createAccountProfileUi({ document, account:accountSession,
+  store:createAccountProfileStore(accountClient, { getUserId:()=>accountSession.state.user?.id, verifyAccess:()=>accountSession.revalidate() }),
+  translate, getLocale:()=>state.project.metadata.locale });
 const studioAccountLifecycle = createStudioAccountLifecycle(accountSession);
 const refreshProductAccess = () => {
   void studioAccountLifecycle.refresh(studioRoute(location.hash).studio, document.visibilityState !== "hidden");
@@ -2876,7 +2883,7 @@ const refreshProductAccess = () => {
 window.addEventListener("focus", refreshProductAccess);
 document.addEventListener("visibilitychange", refreshProductAccess);
 window.addEventListener("pagehide", event => {
-  if (!event.persisted) { window.removeEventListener("focus", refreshProductAccess); document.removeEventListener("visibilitychange", refreshProductAccess); accountUi.dispose(); cloudProjectsUi.dispose(); }
+  if (!event.persisted) { window.removeEventListener("focus", refreshProductAccess); document.removeEventListener("visibilitychange", refreshProductAccess); accountUi.dispose(); cloudProjectsUi.dispose(); accountProfileUi?.dispose(); }
 });
 
 const disposeDrawMenu=attachDrawMenu($("#draw-menu"),beginComponentPlacement);

@@ -14,9 +14,11 @@ export async function validateAvatar(file) {
 }
 export function createAccountProfileStore(client, { getUserId, verifyAccess, randomId = () => crypto.randomUUID() } = {}) {
   async function access() {
-    if (!await verifyAccess()) throw new Error("profile-sign-in-required");
+    const initial=getUserId();
+    if (!initial || !await verifyAccess()) throw new Error("profile-sign-in-required");
     const userId=getUserId();
     if (typeof userId!=="string" || !userId) throw new Error("profile-sign-in-required");
+    if (userId!==initial) throw new Error("profile-account-changed");
     return userId;
   }
   const stillOwner=id=>{if(getUserId()!==id)throw new Error("profile-account-changed")};
@@ -40,8 +42,10 @@ export function createAccountProfileStore(client, { getUserId, verifyAccess, ran
     async save({displayName,avatarFile=null}) {
       const name=typeof displayName==="string"?displayName.trim():"";
       if(!name || name.length>80)throw new Error("profile-invalid-name");
+      const startingUserId=getUserId();
       const extension=avatarFile?await validateAvatar(avatarFile):null;
       const id=await access();
+      if(id!==startingUserId)throw new Error("profile-account-changed");
       const row={user_id:id,display_name:name};
       let uploaded=null;
       if(avatarFile){

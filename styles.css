@@ -916,3 +916,8 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 .account-dialog-header > div { min-width:0; }
 .account-dialog-header #account-identity { margin:.3rem 0 0; font-size:.7rem; overflow-wrap:anywhere; }
 .account-dialog-header [data-account-close] { flex-shrink:0; }
+
+#account-profile-panel[hidden] { display:none; }
+#account-profile-form { display:grid; gap:.6rem; }
+#account-profile-form input { width:100%; min-width:0; }
+#account-profile-preview { object-fit:cover; border-radius:50%; }

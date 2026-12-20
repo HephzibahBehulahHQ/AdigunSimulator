@@ -1,0 +1,25 @@
+# Independent profile/avatar candidate · not provisioned
+
+This separate follow-up prepares real product-owned profile services. It is **disabled by default** (`ACCOUNT_PROFILE_ENABLED=false`) and is not part of PR1100's live device-ownership correction. No database or provider write has been performed. Enabling controls before verified provisioning is prohibited.
+
+## Candidate implementation
+
+- `public.adigun_simulator_profiles`: stable user primary key, bounded display name, owner-prefixed avatar path and server timestamp. RLS requires the current authenticated stable user and this product's already verified session.
+- Private `adigun-simulator-avatars` bucket, 2 MiB limit, PNG/JPEG/WebP MIME allowlist. Object policies restrict current-user paths and verified product sessions. Restrictive member/anonymous policies protect this bucket even if another product has a broad permissive storage policy; they grant no access to other buckets.
+- Real SDK profile read/upsert, explicit private upload and 300-second signed preview URL. No generic provider metadata is overwritten. File type/size/header checks are applied; browser UI also decodes images before preview. This is not server-side antivirus/content certification.
+- Compact separate profile step inside the existing native account dialog, four interface locales, real pending/saved/unavailable states, explicit submit. Stale responses, chosen files and preview URLs are discarded on account change/close. No synthetic saved account or image is presented.
+- An account switch during file validation/upload cannot write the previous user's profile into the next user's record; stable IDs remain explicit in RLS-constrained requests.
+
+## Installation and verification gate
+
+1. Root reviews the **single new candidate migration**, target database/project and namespace absence. The transaction aborts if its table/bucket already exists or verified-session prerequisite is absent. Never blanket-push migrations or change another product/Admin object.
+2. Validate real SQL/Storage policy behaviour with two controlled verified accounts and anonymous requests: own read/write/upload/signed-preview succeeds; cross-user direct rows/object paths fail. Test existing other-product storage before/after; this candidate must not broaden or break their access.
+3. Test missing profile setup, rejected file, provider/storage failure, name-only edit preserving avatar, image replacement, account switching during requests, sign-out cleanup and keyboard/mobile behaviour on the actual native app.
+4. Review storage lifecycle: failed/interrupted uploads can leave private orphan objects; replaced objects are not automatically garbage-collected by this candidate. Define a scoped cleanup job/quota policy before enabling broad uploads. Signed URLs remain capabilities for up to five minutes even after UI sign-out; UI clears them but does not promise instant remote revocation.
+5. Only after these checks may root enable the feature flag and prepare a fresh exact-source owner-authorised release. Do not copy PR1100's narrow device-ownership release record as profile approval or certify backend privacy using unit mocks.
+
+The existing product repository has no Supabase migration deployment workflow or provider credentials in this environment. Provisioning is a separate, root-coordinated operation. Existing shared provider infrastructure does not imply shared repository/runtime dependency.
+
+## Tests
+
+Nine service checks cover owned paths, durable acknowledgement, rejected names/files, switched-account validation/upload races, missing-provider denial and the default-disabled gate. Four UI checks cover setup gating, honest save states, delayed foreign-account profile response and close cleanup. Additional original account/scope tests remain green. These are controlled local fixtures, **not two real accounts or a deployed database acceptance result**.
