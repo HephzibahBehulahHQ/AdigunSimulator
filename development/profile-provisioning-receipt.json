@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "product": "AdigunSimulator",
+  "reportedBy": "/root",
+  "reportedDate": "2026-12-20",
+  "providerProject": "vnckoocsookbaqalybje",
+  "migrationName": "adigun_simulator_private_profiles",
+  "migrationFile": "supabase/migrations/20261220000100_adigun_simulator_private_profiles.sql",
+  "sqlSHA256": "3ea186be896eb29b82735f3478a5d562d67c16b5620a3b21ab57a69087b0dad5",
+  "readOnlyPreflightBeforeApply": "passed",
+  "rootReportedPostconditions": {
+    "profileRLS": true,
+    "anonymousProfileSelect": false,
+    "avatarBucketPrivate": true,
+    "allowedMimeTypes": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "avatarMaxBytes": 2097152,
+    "restrictiveStoragePolicies": 2,
+    "existingAuthDataTouched": false
+  },
+  "featureFlagEnabled": false,
+  "actualProfileClientAcceptance": "pending",
+  "actualStorageHTTPAcceptance": "pending",
+  "realTwoAccountIsolationAcceptance": "pending",
+  "instruction": "Do not replay this collision-aborting migration or create fake Auth/session rows to complete acceptance."
+}

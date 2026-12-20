@@ -714,7 +714,21 @@
           <button id="account-guest-import" class="secondary-button" type="button" data-i18n="accountGuestImport">Import guest device draft</button>
         </div>
         <p data-i18n="accountDevicePrivacy">Device copies are separated by account in this browser, not encrypted against other people using the same browser profile.</p>
+        <button id="account-profile-open" class="secondary-button" type="button" data-i18n="accountProfileOpen" disabled>Profile</button>
+        <p id="account-profile-setup" data-i18n="accountProfileSetup">Profile editing is awaiting verified product setup.</p>
         <button id="account-sign-out" class="secondary-button" type="button" data-i18n="accountSignOut">Sign out</button>
+      </section>
+      <section id="account-profile-panel" hidden>
+        <form id="account-profile-form">
+          <label for="account-profile-name" data-i18n="accountProfileName">Display name</label>
+          <input id="account-profile-name" maxlength="80" required autocomplete="nickname" />
+          <label for="account-profile-image" data-i18n="accountProfileImage">Profile image: PNG, JPEG or WebP, up to 2 MB</label>
+          <input id="account-profile-image" type="file" accept="image/png,image/jpeg,image/webp" />
+          <img id="account-profile-preview" hidden alt="Profile image" data-i18n-alt="accountProfileImageAlt" width="64" height="64" />
+          <button id="account-profile-save" class="gold-button" type="submit" data-i18n="accountProfileSave">Save profile</button>
+          <button id="account-profile-back" class="secondary-button" type="button" data-i18n="accountBackToAccount">Back to account</button>
+          <p id="account-profile-status" role="status" aria-live="polite"></p>
+        </form>
       </section>
       <form id="account-form" class="account-form">
         <label for="account-email" data-i18n="accountEmailLabel">Email address</label>
