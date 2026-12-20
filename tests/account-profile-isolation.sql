@@ -57,6 +57,10 @@ do $$ begin
  begin insert into public.adigun_simulator_profiles(user_id,display_name) values(auth.uid(),'Unverified');raise exception 'unverified insert accepted';exception when insufficient_privilege then null;end;
 end $$;
 reset role;
+-- Exercise the optional root-only rollback script with the already-existing disposable actors.
+do $$ begin perform set_config('hb.acceptance.email_a','a@example.test',false);perform set_config('hb.acceptance.email_b','b@example.test',false);end $$;
+\i /work/tests/account-profile-existing-session-rollback.sql
+do $$ begin assert (select count(*)=1 from public.adigun_simulator_profiles),'Optional rollback must not retain B test profile';assert (select display_name='A profile' from public.adigun_simulator_profiles),'Optional rollback must preserve original A profile';end $$;
 delete from adigun_simulator_private.verified_sessions where user_id='11111111-1111-4111-a111-111111111111';
 set role authenticated;
 set request.jwt.claim.sub='11111111-1111-4111-a111-111111111111';

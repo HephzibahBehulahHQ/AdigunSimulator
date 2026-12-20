@@ -23,7 +23,7 @@ Status: bounded device-ownership release candidate, **not a completed account ro
 2. Coordinated real registration, fresh sign-in OTP, recovery/session restore and mail timing. Two controlled identities are available via the owner, but passwords/codes/tokens must stay outside chat/logs. No real mail was sent during this milestone.
 3. Two real accounts must prove cloud list/read/create/update/delete and object isolation, including direct IDs. Current source RLS is not proof of deployed schema behaviour.
 4. Provider retry metadata/expiry/resend UX still needs a measured product-specific change; no guessed cooldown or removed abuse limits.
-5. Actual display-name/avatar service remains absent from the existing Simulator UI/backend. A separate candidate must be reviewed and installed before enabling its controls; no fake profile success is added here.
+5. Root has now provisioned the reviewed profile/avatar database candidate (see `development/profile-provisioning-receipt.json`). The candidate UI remains OFF pending actual acceptance; the currently live core account experience has not gained a working profile editor merely because its tables exist.
 6. Existing native project/storage round trips and accessibility checks after any later changes; exact-head CI and normal publisher; verify actual live source. No deployment claim until all relevant gates pass.
 
 No existing save is deleted, no draft is automatically uploaded, and no other account's draft is automatically adopted. An explicit guest import is an explicit local copy into the current working canvas; it remains unsaved until the learner chooses a real save destination.

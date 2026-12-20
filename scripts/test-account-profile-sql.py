@@ -13,12 +13,17 @@ try:
  else:raise RuntimeError('PostgreSQL readiness timeout')
  for folder in ['supabase/migrations','tests']:run(['exec',name,'mkdir','-p','/work/'+folder])
  migration='supabase/migrations/20261220000100_adigun_simulator_private_profiles.sql'
- for p in ['supabase/migrations/20261122165339_adigun_simulator_product_accounts.sql',migration,'tests/account-profile-isolation.sql','supabase/profile-preflight.sql']:run(['cp',str(root/p),name+':/work/'+p])
+ for p in ['supabase/migrations/20261122165339_adigun_simulator_product_accounts.sql',migration,'tests/account-profile-isolation.sql','tests/account-profile-existing-session-rollback.sql','supabase/profile-preflight.sql']:run(['cp',str(root/p),name+':/work/'+p])
  run(['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/work/tests/account-profile-isolation.sql'])
  for target in [migration,'supabase/profile-preflight.sql']:
   collision=subprocess.run(base+['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/work/'+target],capture_output=True,text=True)
   assert collision.returncode!=0 and ('already exists' in collision.stderr or 'collision' in collision.stderr),'Repeated migration/preflight must abort without overwriting'
  kept=run(['exec',name,'psql','-U','postgres','-At','-c','select count(*)=1 from public.adigun_simulator_profiles'],capture_output=True,text=True)
  assert kept.stdout.strip()=='t','Collision failure must preserve existing profile'
- print('PASS: repeated migration collision abort preserves existing data')
+ missing=subprocess.run(base+['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/work/tests/account-profile-existing-session-rollback.sql'],capture_output=True,text=True)
+ assert missing.returncode!=0 and 'Missing private owner-email settings' in missing.stderr,'Missing actual-owner settings must stop safely'
+ settings="do $$ begin perform set_config('hb.acceptance.email_a','a@example.test',false);perform set_config('hb.acceptance.email_b','b@example.test',false);end $$;"
+ revoked=subprocess.run(base+['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-c',settings,'-f','/work/tests/account-profile-existing-session-rollback.sql'],capture_output=True,text=True)
+ assert revoked.returncode!=0 and 'Missing two existing registered owner accounts' in revoked.stderr,'Missing/revoked verified session must not be replaced or faked'
+ print('PASS: migration collision preserves data; optional rollback validates existing actors and rejects missing settings/revoked sessions')
 finally:run(['stop',name],stdout=subprocess.DEVNULL)

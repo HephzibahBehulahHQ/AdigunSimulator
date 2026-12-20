@@ -1,6 +1,6 @@
-# Independent profile/avatar candidate · not provisioned
+# Independent profile/avatar candidate · provisioned, acceptance pending
 
-This separate follow-up prepares real product-owned profile services. It is **disabled by default** (`ACCOUNT_PROFILE_ENABLED=false`) and is not part of PR1100's live device-ownership correction. No database or provider write has been performed. Enabling controls before verified provisioning is prohibited.
+This separate follow-up prepares real product-owned profile services. It is **disabled by default** (`ACCOUNT_PROFILE_ENABLED=false`) and is not part of PR1100's live device-ownership correction. Root applied the reviewed profile migration to `vnckoocsookbaqalybje` after read-only preflight passed. This agent did not replay it. Controls remain off until actual acceptance succeeds.
 
 ## Candidate implementation
 
@@ -10,7 +10,11 @@ This separate follow-up prepares real product-owned profile services. It is **di
 - Compact separate profile step inside the existing native account dialog, four interface locales, real pending/saved/unavailable states, explicit submit. Stale responses, chosen files and preview URLs are discarded on account change/close. No synthetic saved account or image is presented.
 - An account switch during file validation/upload cannot write the previous user's profile into the next user's record; stable IDs remain explicit in RLS-constrained requests.
 
-## Installation and verification gate
+## Provisioning receipt and remaining gate
+
+Root reports that migration `adigun_simulator_private_profiles` applied the exact reviewed SQL SHA256 `3ea186be896eb29b82735f3478a5d562d67c16b5620a3b21ab57a69087b0dad5`. Post-verification found profile RLS enabled, anonymous SELECT denied, the new private PNG/JPEG/WebP bucket limited to 2 MiB, and both restrictive Storage policies present. Existing Auth and customer data were not changed. This records root’s provisioning receipt, not a claim that real profile or Storage HTTP acceptance has passed. **Do not replay the collision-aborting migration or treat post-install preflight failure as a reason to reset anything.**
+
+Read [the live two-account acceptance guide](ACCOUNT_REAL_ACCEPTANCE.md).
 
 1. Root reviews the **single new candidate migration** on the exact runtime project `vnckoocsookbaqalybje`, using `supabase/profile-preflight.sql` (read-only) to verify account/Storage prerequisites, RLS and namespace absence. The transaction aborts if its table/bucket already exists or verified-session prerequisite is absent. Never blanket-push migrations or change another product/Admin object.
 2. Validate real SQL/Storage policy behaviour with two controlled verified accounts and anonymous requests: own read/write/upload/signed-preview succeeds; cross-user direct rows/object paths fail. Test existing other-product storage before/after; this candidate must not broaden or break their access.
