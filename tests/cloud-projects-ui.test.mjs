@@ -1,11 +1,16 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { runInNewContext } from "node:vm";
+import { createAccountUi } from "../js/account-ui.mjs";
 import { createCloudProjectsUi } from "../js/cloud-projects-ui.mjs";
 
 class Element {
   constructor() { this.hidden = false; this.disabled = false; this.open = false; this.value = ""; this.textContent = ""; this.dataset = {}; this.listeners = new Map(); this.options = []; }
   addEventListener(type, callback) { const callbacks = this.listeners.get(type) ?? []; callbacks.push(callback); this.listeners.set(type, callbacks); }
   async fire(type) { for (const callback of this.listeners.get(type) ?? []) await callback({ preventDefault() {} }); }
+  setAttribute(name,value) { this[name]=value; }
+  focus() {}
   showModal() { this.open = true; }
   close() { this.open = false; }
   replaceChildren(...items) { this.options = items; this.value = items[0]?.value ?? ""; }
@@ -108,3 +113,14 @@ test("cloud project results from a previous account cannot replace the current a
   assert.ok(!picker.options.some(option => option.textContent.startsWith("Account A project")));
   ui.dispose();
 });
+
+ test("the actual app account/cloud wiring performs only one list request per Manage click",async()=>{
+  const elements=new Map();const get=selector=>{if(!elements.has(selector))elements.set(selector,new Element());return elements.get(selector)};
+  get("#account-dialog").querySelector=()=>new Element();const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Element()};
+  const accountSession={state:{status:"signed-in",user:{id:"A",email:"a@example.test"}}};let lists=0;
+  const state={project:{metadata:{locale:"en",name:"A"},components:[]},dirty:false};const cloudProjectsUi=createCloudProjectsUi({document,account:accountSession,store:{async list(){lists++;return []}},translate:(_,key)=>key,getLocale:()=>"en",getProject:()=>state.project,onOpenDocument:async()=>{}});
+  const source=await readFile(new URL("../app.js",import.meta.url),"utf8");const start=source.indexOf("accountUi = createAccountUi({"),end=source.indexOf("accountProfileUi = createAccountProfileUi",start);
+  assert.ok(start>=0&&end>start);
+  runInNewContext(source.slice(start,end),{document,createAccountUi,accountSession,state,cloudProjectsUi,translate:(_,key)=>key,accountProjectScope:{transition:()=>({changed:false})},renderWorkspaceAccess(){},accountProfileUi:undefined,openAccountDeviceDraft(){},confirmDiscardChanges:async()=>true});
+  await get("#account-cloud-manage").fire("click");await sleepTurn();assert.equal(lists,1);
+ });

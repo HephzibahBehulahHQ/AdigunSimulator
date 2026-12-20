@@ -2851,11 +2851,9 @@ accountUi = createAccountUi({
   account: accountSession,
   translate,
   getLocale: () => state.project.metadata.locale,
-  onCloudSave: () => cloudProjectsUi.openSaveDialog?.(),
   onDeviceDraft: () => openAccountDeviceDraft(false),
   onGuestImport: () => openAccountDeviceDraft(true),
   beforeSignOut: () => confirmDiscardChanges(),
-  onCloudManage: () => cloudProjectsUi.openManager?.(),
   onAccountState: accountState => {
     const snapshot = state.dirty || state.project.components?.length || state.project.nodes?.length
       ? serializeProject(state.project) : null;
