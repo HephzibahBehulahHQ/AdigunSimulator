@@ -1,3 +1,4 @@
+import { readAccountSessionInfo } from "./account-session-proof.mjs";
 import { createClient } from "./vendor/supabase-sdk.mjs";
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "./supabase-public-config.mjs";
 
@@ -27,8 +28,10 @@ export function createAccountSession(client, {
   onState = () => {},
   fetchImpl = globalThis.fetch,
   events = globalThis.window,
-  storage = globalThis.localStorage
+  storage = globalThis.localStorage,
+  sessionInfo = readAccountSessionInfo
 } = {}) {
+  let verifiedSession = null;
   let current = { status: "loading", user: null, event: "INITIAL_SESSION" };
   let subscription;
   let initializePromise;
@@ -86,9 +89,10 @@ export function createAccountSession(client, {
   };
   let resumePromise;
 
-  const publish = (event, status, user = null) => {
+  const publish = (event, status, user = null, proof = null) => {
     clearTimeout(guestTimer);
-    current = { status, user, event };
+    if(status!=="signed-in")verifiedSession=null;
+    current = { status, user, event, sessionEpoch:proof?.sessionEpoch??null };
     onState(current);
     return current;
   };
@@ -105,9 +109,14 @@ export function createAccountSession(client, {
       const user = session?.user;
       if (!user) return publish(event, "account-required");
       if (user.is_anonymous) return publish(event, "account-required");
-      const verified = requireData(await client.rpc("adigun_simulator_has_verified_product_session")) === true;
-      if (request !== revision) return current;
-      if (!verified) return publish(event, "account-required");
+      const token=session.access_token;
+      const verified = await sessionInfo(session);
+      if (request !== revision || disposed) return current;
+      // The SDK may have changed principals before delivering its queued event.
+      const latest=requireData(await client.auth.getSession()).session;
+      if (request !== revision || disposed) return current;
+      if (!verified) return publish(event,"account-required");
+      if ((verified.deadline!==undefined && performance.now()>=verified.deadline) || !token || latest?.access_token!==token || latest?.user?.id!==verified.userId || verified.userId!==user.id) return publish("ACCOUNT_SWITCH_CHECK", "account-required");
       if (interactive) {
         if (marker()!==markerAtVerify) return publish("ACCOUNT_SWITCH_CHECK","account-required");
         persistMarker(null);
@@ -117,7 +126,10 @@ export function createAccountSession(client, {
       storage?.setItem(trialMarker, "1");
       // Only a directly verified, still-consenting sign-in may transfer this page's draft.
       const transfer = allowGuestImport?.(user) === true;
-      return publish(transfer ? "GUEST_IMPORT_VERIFIED" : event, "signed-in", user);
+      verifiedSession={session:{access_token:token,user:{id:verified.userId}},proof:verified};
+      const state=publish(transfer ? "GUEST_IMPORT_VERIFIED" : event, "signed-in", user, verified);
+      if(Number.isFinite(verified.deadline))guestTimer=setTimeout(()=>{++revision;publish("PRODUCT_SESSION_EXPIRED","account-required");},Math.max(0,Math.min(2147483647,verified.deadline-performance.now())));
+      return state;
     } catch {
       return request === revision ? publish("ERROR", "unavailable") : current;
     }
@@ -165,6 +177,21 @@ export function createAccountSession(client, {
 
   return Object.freeze({
     get state() { return current; },
+    captureAccess() {
+      const captured=verifiedSession;
+      if(current.status!=="signed-in"||!captured)throw new Error("account-changed");
+      const {session,proof}=captured;
+      const privateClient=createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{
+        accessToken:async()=>session.access_token,
+        auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}
+      });
+      return {client:privateClient,userId:proof.userId,sessionEpoch:proof.sessionEpoch,
+        isCurrent:async()=>{
+          if(disposed||verifiedSession!==captured||current.status!=="signed-in"||denied||marker()||(Number.isFinite(proof.deadline)&&performance.now()>=proof.deadline))return false;
+          const latest=requireData(await client.auth.getSession()).session;
+          return verifiedSession===captured&&latest?.access_token===session.access_token&&latest?.user?.id===proof.userId;
+        }};
+    },
     initialize() {
       if (initializePromise) return initializePromise;
       events?.addEventListener("storage",receiveStorage);

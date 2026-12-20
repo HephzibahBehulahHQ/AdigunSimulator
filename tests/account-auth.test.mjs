@@ -1,9 +1,24 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { createAccountClient, createAccountSession } from "../js/account-auth.mjs";
+import { createAccountClient, createAccountSession as realAccountSession } from "../js/account-auth.mjs";
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "../js/supabase-public-config.mjs";
 
+// Legacy lifecycle cases use an injected authoritative proof fixture. Captured HTTP
+// proof validation and principal/epoch races are covered in account-owner-proof.test.
+function createAccountSession(client, options={}) {
+  return realAccountSession(client,{sessionInfo:async session=>{
+    const result=await client.rpc("adigun_simulator_session_info");
+    if(result.error)throw result.error;
+    return result.data===true?{userId:session.user.id,sessionEpoch:"fixture-"+session.user.id,serverNow:1,expiresAt:1001}:null;
+  },...options});
+}
+function fixtureSession(session) {
+  if(!session)return null;
+  const user={id:"fixture-owner",...session.user};
+  return {...session,user,access_token:session.access_token??"fixture-token-"+user.id};
+}
 function mockClient({ session = null, getSessionError = null } = {}) {
+  session=fixtureSession(session);
   const calls = [];
   const auth = {
     onAuthStateChange() {
@@ -12,7 +27,7 @@ function mockClient({ session = null, getSessionError = null } = {}) {
     async getSession() {
       return { data: { session }, error: getSessionError };
     },
-    async setSession(tokens) { calls.push(["setSession", tokens]); return { data: { session: { user: { email: "owner@example.test" } } }, error: null }; },
+    async setSession(tokens) { calls.push(["setSession", tokens]); session=fixtureSession({...tokens,user:{id:"fixture-owner",email:"owner@example.test"}});return {data:{session},error:null}; },
     async signOut() { calls.push(["signOut"]); return { data: {}, error: null }; }
   };
   return { client: { auth, rpc: async () => ({ data: false, error: null }) }, calls };
@@ -59,7 +74,7 @@ test("a provider session alone cannot open Simulator cloud access", async () => 
 test("Simulator only exposes account state after the Worker completes a fresh OTP challenge", async () => {
   const mock = mockClient();
   const requests = [];
-  mock.client.rpc = async name => ({ data: name === "adigun_simulator_has_verified_product_session", error: null });
+  mock.client.rpc = async name => ({ data: name === "adigun_simulator_session_info", error: null });
   const account = createAccountSession(mock.client, { storage: { getItem: () => "1", setItem() {} }, fetchImpl: async (url, options) => {
     assert.equal(url, "/api/account");
     assert.equal(options.credentials, "same-origin");
@@ -171,7 +186,8 @@ test("an older RPC cannot overwrite or authorize work after a new successful sig
   const stale = account.revalidate();
   await new Promise(resolve => setTimeout(resolve, 0));
   mock.client.rpc = async () => ({ data: true, error: null });
-  mock.client.auth.setSession = async () => ({ data: { session: { user: { id:"new-user" } } }, error:null });
+  const newSession=fixtureSession({access_token:"new-test",user:{id:"new-user"}});
+  mock.client.auth.setSession = async () => {mock.client.auth.getSession=async()=>({data:{session:newSession},error:null});return {data:{session:newSession},error:null};};
   await account.verify("12345678");
   finishOld({ data: false, error: null });
   assert.equal(await stale, false);
