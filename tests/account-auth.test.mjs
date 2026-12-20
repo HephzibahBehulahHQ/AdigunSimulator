@@ -266,3 +266,21 @@ test('without cookies a full store that only permits existing keys cannot resurr
   assert.equal((await reopened.initialize()).status,'account-required');
   assert.equal(reopened.state.user,null);
 });
+
+test('successful offline-marker fallback reports completion and still prevents stale restoration', async () => {
+  const values = new Map([['adigun-simulator.guest-started.v1','1']]);
+  const storage = {
+    getItem:key=>values.get(key)??null,
+    setItem(key,value){
+      if (!values.has(key)) throw new DOMException('Full','QuotaExceededError');
+      values.set(key,value);
+    },removeItem:key=>values.delete(key)
+  };
+  const {client}=mockClient({session:{user:{id:'A'}}});
+  client.rpc=async()=>({data:true});
+  const first=createAccountSession(client,{storage});
+  await first.initialize();
+  await first.signOut();
+  assert.equal(first.state.event,'SIGNED_OUT');
+  assert.equal((await createAccountSession(client,{storage}).initialize()).user,null);
+});
