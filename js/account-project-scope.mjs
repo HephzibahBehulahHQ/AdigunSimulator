@@ -13,8 +13,10 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
   const read=key=>{try{return storage?.getItem(key)??null}catch{return null}};
   const write=(key,value)=>{memory.set(key,value);try{storage.setItem(key,value);return true}catch{return false}};
   function freshGuest(){const id=newGuestId();try{sessionStorage?.setItem(sessionKey,id)}catch{}return id;}
-  let guest;try{guest=sessionStorage?.getItem(sessionKey)}catch{};
-  if(!guest||read(prefix+'.guest-claimed.'+guest))guest=freshGuest();
+  // sessionStorage is copied when a tab is duplicated; its nonce is not proof
+  // of ownership. Every new document starts a fresh guest scope. Previous guest
+  // bytes remain quarantined, while verified member namespaces stay stable.
+  let guest=freshGuest();
   const namespace=(who=owner)=>who==='guest'?'guest:'+encodeURIComponent(guest):deviceProjectNamespace(who);
   const key=(kind,who=owner)=>`${prefix}.${kind}.${namespace(who)}.v2`;
   const priorUserKey=(kind,who=owner)=>`${prefix}.${kind}.${deviceProjectNamespace(who)}.v1`;
