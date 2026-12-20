@@ -12,7 +12,7 @@ try:
   time.sleep(0.5)
  else:raise RuntimeError('PostgreSQL readiness timeout')
  for folder in ['supabase/migrations','tests']:run(['exec',name,'mkdir','-p','/work/'+folder])
- migration='supabase/migrations/202612200001_adigun_simulator_private_profiles.sql'
+ migration='supabase/migrations/20261220000100_adigun_simulator_private_profiles.sql'
  for p in ['supabase/migrations/20261122165339_adigun_simulator_product_accounts.sql',migration,'tests/account-profile-isolation.sql','supabase/profile-preflight.sql']:run(['cp',str(root/p),name+':/work/'+p])
  run(['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/work/tests/account-profile-isolation.sql'])
  for target in [migration,'supabase/profile-preflight.sql']:
