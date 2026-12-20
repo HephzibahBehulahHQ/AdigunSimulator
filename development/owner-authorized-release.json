@@ -1,10 +1,8 @@
 {
   "product": "AdigunSimulator",
-  "authorization": "explicit-owner-approved-preview-release-2026-12-17",
-  "instruction": "Owner explicitly approved Simulator and Oscilloscope private previews and ordered merge/deploy exact reviewed versions. This release enables that reviewed entrance by default.",
-  "reviewedPrivateURL": "https://adigunsimulator-native-preview-20261217.balancedgnat256.chatgpt.site/",
-  "reviewedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f",
-  "sourceDigest": "78bf5263ee4bc530539d22c93a891609d943c532f09f172a9251b22eba0e61ff",
+  "authorization": "explicit-owner-progressive-account-release-2026-12-20",
+  "instruction": "New owner authority for bounded device/account ownership correction. This is not a claim that the owner reviewed the changed account UI or that pending privacy/profile/backend checks passed.",
+  "sourceDigest": "64eba3a05c9b0605313093972cbce2ce06dedf91fb3fb7a666f8c38e494b7d57",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -40,6 +38,10 @@
     "assets/media/simulator-native-studio-provenance.json",
     "cloudflare/account-worker.mjs",
     "cloudflare/product-worker.mjs",
+    "development/account-rollout-preview/create-account.png",
+    "development/account-rollout-preview/email-code.png",
+    "development/account-rollout-preview/mobile-signed-in.png",
+    "development/account-rollout-preview/sign-in.png",
     "development/cinematic-native-evidence.json",
     "development/cinematic-preview.md",
     "development/private-clean-verification.json",
@@ -47,6 +49,7 @@
     "development/private-reference-verification.json",
     "development/release-gate.json",
     "development/verify-cinematic-native.mjs",
+    "docs/ACCOUNT_ROLLOUT.md",
     "docs/CANVAS_CAMERA_ACCEPTANCE.md",
     "docs/CANVAS_SESSION_ACCEPTANCE.md",
     "docs/DELIVERY_GATES.md",
@@ -584,6 +587,7 @@
     "index.html",
     "js/access-strike-lock.mjs",
     "js/account-auth.mjs",
+    "js/account-project-scope.mjs",
     "js/account-ui.mjs",
     "js/analysis-dispatch.mjs",
     "js/analytical-dc-scope.mjs",
@@ -4497,6 +4501,7 @@
     "supabase/migrations/20261122165900_adigun_simulator_require_verified_cloud_session.sql",
     "supabase/migrations/20261206180000_simulator_admin_session_adapter.sql",
     "tests/account-auth.test.mjs",
+    "tests/account-project-scope.test.mjs",
     "tests/account-ui.test.mjs",
     "tests/actionable-diagnostics.test.mjs",
     "tests/active-low-pass-scope.test.mjs",
@@ -4607,5 +4612,12 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "All pending evidence remains pending. No account/member/two-user privacy/hardware/native-speaker result is claimed. No provider/auth flag/credential/schema/billing changes, users or emails. No unreviewed WebM/layout changes. Exact product-local source exception only; normal canonical validator unchanged."
+  "limits": "All pending evidence remains pending. No account/member/two-user privacy/hardware/native-speaker result is claimed. No provider/auth flag/credential/schema/billing changes, users or emails. No unreviewed WebM/layout changes. Exact product-local source exception only; normal canonical validator unchanged.",
+  "scope": "account-device-ownership",
+  "ownerInstruction": "every one should deploy and merge ans make live",
+  "previousApprovedEntrance": {
+    "reviewedPrivateURL": "https://adigunsimulator-native-preview-20261217.balancedgnat256.chatgpt.site/",
+    "reviewedPrivatePackage": "60307016bb52cc0755a4966f3f7636e5103f424f"
+  },
+  "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md"
 }

@@ -1,6 +1,6 @@
 # Account rollout · first ownership milestone
 
-Status: review candidate, **not a completed account rollout or live privacy certification**. Owner authorised the 24-product account proposal on 20 December 2026. This implements only Simulator's device ownership / account-switch milestone; other repositories are unchanged. `hallo/account-login-proposal` is read-only design reference, never a runtime dependency.
+Status: bounded device-ownership release candidate, **not a completed account rollout or live privacy certification**. Owner authorised the 24-product account proposal on 20 December 2026. This implements only Simulator's device ownership / account-switch milestone; other repositories are unchanged. `hallo/account-login-proposal` is read-only design reference, never a runtime dependency.
 
 ## Corrected
 
@@ -19,7 +19,7 @@ Status: review candidate, **not a completed account rollout or live privacy cert
 
 ## Still required before full completion / production release
 
-1. Owner review of the real account preview and exact candidate. Existing product-local exact-source release evidence is deliberately unchanged; it must not be rewritten to invent approval.
+1. The owner renewed explicit progressive merge/deploy authority on 20 December: “every one should deploy and merge ans make live”. A fresh exact-source account-device release record documents this narrow authority; it does not pretend the owner inspected this new account UI or certify pending privacy/profile gates. Original entrance preview approval is historical context only.
 2. Coordinated real registration, fresh sign-in OTP, recovery/session restore and mail timing. Two controlled identities are available via the owner, but passwords/codes/tokens must stay outside chat/logs. No real mail was sent during this milestone.
 3. Two real accounts must prove cloud list/read/create/update/delete and object isolation, including direct IDs. Current source RLS is not proof of deployed schema behaviour.
 4. Provider retry metadata/expiry/resend UX still needs a measured product-specific change; no guessed cooldown or removed abuse limits.
