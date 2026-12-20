@@ -199,3 +199,13 @@ test("only explicit consent for the verified owner signals a guest import", asyn
     assert.equal(account.state.event, email === "owner@example.test" ? "GUEST_IMPORT_VERIFIED" : "SIGNED_IN");
   }
 });
+
+test('retry delay is reported only when supplied by the account service', async () => {
+  for (const value of ['45',null]) {
+    const account=createAccountSession(mockClient().client,{fetchImpl:async()=>Response.json({},{
+      status:429,headers:value?{'Retry-After':value}:{}
+    })});
+    await assert.rejects(account.begin('sign-in','a@example.test','fixture-password'),
+      error=>error.message==='wait-and-retry'&&error.retryAfter===(value?45:undefined));
+  }
+});

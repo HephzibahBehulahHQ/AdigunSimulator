@@ -175,7 +175,9 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
         "invalid-product-credentials": "accountInvalidCredentials",
         "wait-and-retry": "accountRetryLater"
       }[error.message];
-      setMessage(t(messageKey || "accountAuthError"));
+      setMessage(messageKey === "accountRetryLater" && Number.isSafeInteger(error.retryAfter)
+        ? t("accountRetrySeconds").replace("{seconds}", String(error.retryAfter))
+        : t(messageKey || "accountAuthError"));
     }
     finally { if (generation === actionGeneration) setBusy(false); }
   });
