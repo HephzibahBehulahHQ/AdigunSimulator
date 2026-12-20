@@ -39,7 +39,16 @@ test('native account gate rechecks revoked synthetic membership on next auth eve
 });
 test('next protected cloud mutation maps native provider membership denial without discarding local work',async()=>{
  let membership=true;
- const client={from:()=>({delete:()=>({eq:()=>({select:()=>({maybeSingle:async()=>membership?{data:{id:'synthetic-cloud-project'},error:null}:{data:null,error:{code:'42501'}}})})})})};
+ const client={from:()=>({delete:()=>{
+   const filters={};
+   return {
+     eq(key,value){filters[key]=value;return this;},
+     select(){
+       assert.deepEqual(filters,{user_id:'synthetic-test-user',id:'synthetic-cloud-project'});
+       return {maybeSingle:async()=>membership?{data:{id:'synthetic-cloud-project'},error:null}:{data:null,error:{code:'42501'}}};
+     }
+   };
+ }})};
  const store=createCloudProjectStore(client,{getUserId:()=> 'synthetic-test-user'});
  assert.deepEqual(await store.remove('synthetic-cloud-project'),{id:'synthetic-cloud-project'});
  membership=false;
