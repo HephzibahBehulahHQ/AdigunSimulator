@@ -22,6 +22,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   let busy = false;
   let awaitingCode = false;
   let renderedUserId = null;
+  let actionGeneration = 0;
 
   const t = key => translate(getLocale(), key);
   const setMessage = value => { message.textContent = value; };
@@ -56,7 +57,9 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   function renderSession(state) {
     const signedIn = state.status === "signed-in";
     const nextUserId = signedIn ? state.user?.id ?? null : null;
-    if (renderedUserId && nextUserId !== renderedUserId) {
+    if (nextUserId !== renderedUserId) {
+      actionGeneration++;
+      setBusy(false);
       selectMode("sign-in");
       email.value = "";
     }
@@ -100,14 +103,15 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
   });
   signOut.addEventListener("click", async () => {
     if (busy) return;
+    const generation = actionGeneration;
     setBusy(true);
     try {
-      if (!await beforeSignOut()) return;
+      if (!await beforeSignOut() || generation !== actionGeneration) return;
       await account.signOut();
       selectMode("sign-in");
       setMessage(t("accountSignedOut"));
-    } catch (error) { setMessage(error.message || t("accountAuthError")); }
-    finally { setBusy(false); }
+    } catch (error) { if (generation === actionGeneration) setMessage(error.message || t("accountAuthError")); }
+    finally { if (generation === actionGeneration) setBusy(false); }
   });
   document.querySelector("#account-device-draft")?.addEventListener("click", () => onDeviceDraft());
   document.querySelector("#account-guest-import")?.addEventListener("click", () => onGuestImport());
@@ -123,11 +127,13 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
       confirmPassword.focus();
       return;
     }
+    const generation = actionGeneration;
     setBusy(true);
     setMessage("");
     try {
       if (awaitingCode) {
         const result = await account.verify(code.value);
+        if (generation !== actionGeneration) return;
         selectMode("sign-in");
         if (result === "signed-in") renderSession(account.state);
         else {
@@ -137,6 +143,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
       } else {
         const intent = mode === "sign-up" ? "register" : mode === "recovery" ? "reset-password" : "sign-in";
         await account.begin(intent, email.value, passwordValue);
+        if (generation !== actionGeneration) return;
         awaitingCode = true;
         password.value = "";
         confirmPassword.value = "";
@@ -145,6 +152,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
         code.focus();
       }
     } catch (error) {
+      if (generation !== actionGeneration) return;
       const messageKey = {
         "invalid-or-expired-email-code": "accountInvalidCode",
         "invalid-product-credentials": "accountInvalidCredentials",
@@ -152,7 +160,7 @@ export function createAccountUi({ document, account, translate, getLocale, onClo
       }[error.message];
       setMessage(t(messageKey || "accountAuthError"));
     }
-    finally { setBusy(false); }
+    finally { if (generation === actionGeneration) setBusy(false); }
   });
 
   function setBusy(value) {

@@ -1,3 +1,4 @@
+import { createProjectSaveUi, downloadNativeProject, namedProject } from "./js/project-save-ui.mjs";
 import {readInterfacePreferences,saveInterfacePreference} from "./js/interface-preferences.mjs";
 import { installShortStudioMenus, installShortOutputPanel } from "./js/studio-menu-viewport.mjs";
 import {bindMobileStudioPanels} from './js/mobile-studio-panels.mjs';
@@ -382,11 +383,12 @@ function confirmDiscardChanges() {
   return confirmProjectReplacement({ state, dialog: $("#unsaved-dialog") });
 }
 
-async function resetCanvas() {
+async function resetCanvas({ focusName = false } = {}) {
   // Invalidate earlier file/example requests even if this reset is later cancelled.
   projectSession.invalidateLoads();
   if (!await confirmDiscardChanges()) return;
   projectSession.reset();
+  if (focusName) { setInspector("project"); $("#project-name").focus(); $("#project-name").select(); }
   log("[NEW] Created a blank circuit project.");
 }
 
@@ -1985,13 +1987,13 @@ function handleAction(action) {
   if (pcbViaEditor.action(action)) return;
   if (action === "pcb-rotate-left") rotateSelectedPcbFootprint(-90);
   if (action === "pcb-rotate-right") rotateSelectedPcbFootprint(90);
-  if (action === "new-project" || action === "close-project") void resetCanvas();
+  if (action === "new-project" || action === "close-project") void resetCanvas({ focusName:action === "new-project" });
   if (action === "open-saved-project") void openSavedProject();
   if (action === "delete-saved-project") deleteSavedProject();
   if (action === "open-recent-project") void openRecentProjectsDialog();
   if (action === "import-project") $("#import-file").click();
-  if (action === "save") saveLocal();
-  if (action === "export") exportProject();
+  if (action === "save") projectSaveUi.open();
+  if (action === "export") projectSaveUi.open("download");
   if (action === "bom-export") exportBomCsvFile();
   if (action === "spice-export") exportSpiceNetlistFile();
   if (action === "verify-run-lock") verifyRunLockfile();
@@ -2206,7 +2208,10 @@ document.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (document.querySelector("dialog[open]") || $("#workspace").inert) return;
+  if (document.querySelector("dialog[open]") || $("#workspace").inert) {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "s") event.preventDefault();
+    return;
+  }
   if (isGlobalSearchShortcut(event)) {
     const editable = event.target.closest?.("input, textarea, select, [contenteditable='true']");
     if (!editable || event.target.id === "global-search") {
@@ -2294,7 +2299,7 @@ document.addEventListener("keydown", (event) => {
     return;
   }
   if (modifier && key === "y") { event.preventDefault(); redo(); return; }
-  if (modifier && key === "s") { event.preventDefault(); saveLocal(); return; }
+  if (modifier && key === "s") { event.preventDefault(); projectSaveUi.open(); return; }
   if (!editingText && (event.key === "Delete" || event.key === "Backspace")) {
     event.preventDefault(); deleteCanvasSelection();
   }
@@ -2644,8 +2649,11 @@ $("#net-list").addEventListener("click", (event) => {
 });
 $("#project-form").addEventListener("submit", (event) => {
   event.preventDefault();
+  let renamed;
+  try { renamed = namedProject(state.project, $("#project-name").value); }
+  catch { showDialog(t("projectName"), t("saveNameInvalid")); return; }
   captureHistory();
-  state.project = { ...state.project, metadata: { ...state.project.metadata, name: $("#project-name").value.trim(), updatedAt: new Date().toISOString() } };
+  state.project = renamed;
   state.dirty = true;
   render();
 });
@@ -2777,6 +2785,7 @@ const componentPropertiesUi = createComponentPropertiesUi({
 render();
 
 let accountUi;
+let projectSaveUi;
 const workspaceAccessMessages = {
   loading: "workspaceAccessLoading",
   unavailable: "accountUnavailable",
@@ -2817,10 +2826,48 @@ async function openAccountDeviceDraft(guestImport = false) {
     log("[DEVICE DRAFT] Explicitly opened a device draft; no cloud upload made.");
   } catch { showDialog(t("accountDeviceDraft"), t("cloudInvalidProject")); }
 }
+const cloudProjectStore = createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, verifyAccess: () => accountSession.revalidate() });
+projectSaveUi = createProjectSaveUi({
+  document, getProject:()=>state.project, translate, getLocale:()=>state.project.metadata.locale,
+  canCloud:()=>accountSession.state.status === "signed-in",
+  ownerLabel:()=>accountSession.state.status === "signed-in" ? accountSession.state.user.email : t("saveGuestOwner"),
+  captureContext:()=>{
+    const ownerCurrent=accountProjectScope.capture(),projectCurrent=projectSession.beginLoad();
+    return { project:parseProject(serializeProject(state.project)), owner:accountProjectScope.owner,
+      deviceKey:accountProjectScope.savedKey, recentStore:recentProjects,
+      isCurrent:()=>ownerCurrent() && projectCurrent() };
+  },
+  saveDevice:async(project,context)=>{
+    if(!context.isCurrent())throw new Error("save-context-changed");
+    const serialized=serializeProject(project);
+    localStorage.setItem(context.deviceKey,serialized);
+    if(localStorage.getItem(context.deviceKey)!==serialized)throw new Error("save-unconfirmed");
+    let recentUnavailable=false;
+    try{await context.recentStore.save(project,serialized);}catch{recentUnavailable=true;}
+    return {durable:true,recentUnavailable};
+  },
+  saveCloud:async(project,context)=>{
+    if(!context.isCurrent())throw new Error("save-context-changed");
+    const saved=await cloudProjectStore.save(project,{expectedUserId:context.owner});
+    if(!saved?.id || saved.name!==project.metadata.name || !Number.isInteger(saved.version))throw new Error("save-unconfirmed");
+    return {durable:true};
+  },
+  download:(project,context)=>downloadNativeProject(project,{window,document,isCurrent:context.isCurrent}),
+  onCommitted:(project,{destination,durable})=>{
+    if(serializeProject(state.project)!==serializeProject(project)){
+      state.history.push(serializeProject(state.project));if(state.history.length>30)state.history.shift();state.future=[];
+      state.project=project;state.dirty=true;
+    }
+    if(durable)projectSession.markSaved(destination==="device"?"local":destination==="cloud"?"cloud":"export");
+    else{state.dirty=true;projectSession.invalidateLoads();}
+    render();
+  }
+});
 const cloudProjectsUi = createCloudProjectsUi({
   document,
   account: accountSession,
-  store: createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, verifyAccess: () => accountSession.revalidate() }),
+  store: cloudProjectStore,
+  onSaveRequested:()=>projectSaveUi.open("cloud"),
   translate,
   getLocale: () => state.project.metadata.locale,
   getProject: () => state.project,
@@ -2848,11 +2895,9 @@ accountUi = createAccountUi({
   account: accountSession,
   translate,
   getLocale: () => state.project.metadata.locale,
-  onCloudSave: () => cloudProjectsUi.openSaveDialog?.(),
   onDeviceDraft: () => openAccountDeviceDraft(false),
   onGuestImport: () => openAccountDeviceDraft(true),
   beforeSignOut: () => confirmDiscardChanges(),
-  onCloudManage: () => cloudProjectsUi.openManager?.(),
   onAccountState: accountState => {
     const snapshot = state.dirty || state.project.components?.length || state.project.nodes?.length
       ? serializeProject(state.project) : null;
@@ -2865,6 +2910,7 @@ accountUi = createAccountUi({
       for (const dialog of document.querySelectorAll("dialog[open]:not(#account-dialog)")) dialog.close();
       if (!change.persisted) log("[DEVICE DRAFT] Browser storage unavailable; prior-owner draft retained only in this tab until it closes.");
     }
+    projectSaveUi?.renderAccount();
     renderWorkspaceAccess(accountState);
     cloudProjectsUi.renderState(accountState);
   }
@@ -2874,6 +2920,8 @@ const refreshProductAccess = () => {
   void studioAccountLifecycle.refresh(studioRoute(location.hash).studio, document.visibilityState !== "hidden");
 };
 window.addEventListener("focus", refreshProductAccess);
+window.addEventListener("pageshow", event => { if (event.persisted) void accountSession.resume(); });
+window.addEventListener("pagehide", () => { if (state.dirty || state.project.components.length) accountProjectScope.checkpoint(serializeProject(state.project)); });
 document.addEventListener("visibilitychange", refreshProductAccess);
 window.addEventListener("pagehide", event => {
   if (!event.persisted) { window.removeEventListener("focus", refreshProductAccess); document.removeEventListener("visibilitychange", refreshProductAccess); accountUi.dispose(); cloudProjectsUi.dispose(); }

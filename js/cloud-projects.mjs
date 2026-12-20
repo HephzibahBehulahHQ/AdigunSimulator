@@ -39,9 +39,12 @@ export function createCloudProjectStore(client, { getUserId, verifyAccess = asyn
     return response.data;
   }
 
-  async function requireAccess() {
+  async function requireAccess(expectedUserId = null) {
+    const initialUserId = requireUserId(getUserId);
     if (!await verifyAccess()) throw new Error("Sign in again to use Simulator cloud projects.");
-    return requireUserId(getUserId);
+    const userId = requireUserId(getUserId);
+    if (userId !== initialUserId || expectedUserId && userId !== expectedUserId) throw new Error("Account changed during cloud request.");
+    return userId;
   }
 
   return Object.freeze({
@@ -63,10 +66,11 @@ export function createCloudProjectStore(client, { getUserId, verifyAccess = asyn
         .eq("project_id", projectId).order("version", { ascending: false }).limit(CLOUD_REVISION_LIMIT));
     },
 
-    async save(project) {
-      const userId = await requireAccess();
+    async save(project, { expectedUserId = null } = {}) {
+      const userId = await requireAccess(expectedUserId);
       const { document, name } = checkedProject(project);
       const existing = await result(client.from(PROJECTS).select("id,version").eq("document_id", document.id).maybeSingle());
+      if (requireUserId(getUserId) !== userId) throw new Error("Account changed during cloud request.");
       if (existing) {
         return result(client.from(PROJECTS).update({ name, data: document })
           .eq("id", existing.id).select("id,name,version,updated_at").single());
