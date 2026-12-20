@@ -47,7 +47,9 @@ export function createAccountSession(client, {
     try {
       const saved = storage?.getItem?.(logoutKey);
       if (saved?.startsWith("logout-")) return saved;
-      if (storage?.getItem?.(trialMarker)==="0") return "logout-unconfirmed";
+      const compact = storage?.getItem?.(trialMarker);
+      if (compact==="0") return "logout-unconfirmed";
+      if (compact==="2") return "logout-done-compact";
     } catch { return "logout-unconfirmed"; }
     return null;
   }
@@ -60,12 +62,12 @@ export function createAccountSession(client, {
       if (value) storage?.setItem(logoutKey,value);
       else storage?.removeItem?.(logoutKey);
     } catch { /* A full store may still allow a same-size replacement below. */ }
-    // "0" and "1" are both nonempty: neither permits a second guest trial.
+    // All three one-byte values are nonempty and prevent another trial.
     // Reuse the already allocated one-byte marker only if the new key and
     // secure cookie could not be written. Only verified OTP may reset it.
     try {
       if (value && !marker()) storage?.setItem(trialMarker,"0");
-      if (!value && storage?.getItem?.(trialMarker)==="0") storage.setItem(trialMarker,"1");
+      if (!value && ["0","2"].includes(storage?.getItem?.(trialMarker))) storage.setItem(trialMarker,"1");
     } catch { /* The current tab stays locked. */ }
   }
   function lockEvent(value) {
@@ -80,6 +82,7 @@ export function createAccountSession(client, {
   const receiveStorage = event => {
     if (event.key===logoutKey) peerLogout(event.newValue);
     if (event.key===trialMarker && event.newValue==="0") peerLogout("logout-unconfirmed");
+    if (event.key===trialMarker && event.newValue==="2") peerLogout("logout-done-compact");
   };
   let resumePromise;
 
@@ -263,7 +266,18 @@ export function createAccountSession(client, {
         if (denied===pending && !disposed) publish("LOGOUT_UNCONFIRMED","account-required");
         throw error;
       }
-      if (denied!==pending || disposed || (storage?.getItem && marker()!==pending)) return;
+      if (denied!==pending || disposed) return;
+      if (storage?.getItem && marker()!==pending) {
+        // Only update our compact denial, never a later sign-in or another attempt.
+        if (marker()==="logout-unconfirmed") {
+          try {
+            if (storage.getItem(trialMarker)==="0") storage.setItem(trialMarker,"2");
+          } catch { /* Denial still applies. */ }
+          denied=marker() || pending;
+          publish(lockEvent(denied),"account-required");
+        }
+        return;
+      }
       denied="logout-done-"+id;
       persistMarker(denied);
       try { peers?.postMessage(denied); } catch { /* Deny marker persists. */ }
