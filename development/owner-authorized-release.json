@@ -1,8 +1,8 @@
 {
   "product": "AdigunSimulator",
   "authorization": "explicit-owner-progressive-account-release-2026-12-20",
-  "instruction": "Owner-requested account isolation. Permit offering a guest circuit only after explicit choice in this sign-in.",
-  "sourceDigest": "8ac116aaa259a4d93623ee4335bac5ade29dfd3b6d897424237c98d33152e954",
+  "instruction": "Owner-directed guest consent and private account boundaries. Pending guest offers stay in memory.",
+  "sourceDigest": "cf7d89070b915566224dbac27e477a8f3a81c25f0aacb27d813d49ce0080a1fc",
   "files": [
     ".github/workflows/avr-example-firmware.yml",
     ".github/workflows/ci.yml",
@@ -4614,13 +4614,13 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "limits": "958 local tests passed. No provider changes, avatar activation, or new privacy certification. All pending gates remain pending.",
+  "limits": "32 local account checks passed on this revision. Full final CI required. Account privacy, provider and owner checks remain pending. No new profile activation.",
   "scope": "account-device-ownership",
   "ownerInstruction": "every one should deploy and merge ans make live",
   "releaseEvidence": "docs/ACCOUNT_ROLLOUT.md",
   "additionalOwnerStandard": "20 December owner instruction: all products use consistent named destinations and no previous-user projects after logout on the same computer.",
   "reviewedBy": "/root",
-  "reviewedAt": "2026-12-20T11:52:23.810261+00:00",
-  "reviewedSourceCommit": "0dd3123d93b5b177ddbdf52c35b23fbde767c5c7",
-  "supersedesRecordBlob": "cae8f56592ab9e6f0844fb22b8e2523415a14b4f"
+  "reviewedAt": "2026-12-20T11:55:45.127588+00:00",
+  "reviewedSourceCommit": "5045896b5c4bbf07d56726b0578433e61a42a113",
+  "supersedesRecordBlob": "61b5d61378cb1324905794bc0ba035290a7f9bdf"
 }
