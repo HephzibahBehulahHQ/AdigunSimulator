@@ -35,9 +35,10 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
       if(owner==='guest'&&next!=='guest'){
         // Only a draft created in this tab's current anonymous continuity can be offered,
         // and it is bound to the FIRST verified owner before any preview/import.
-        const draft=typeof serializedDraft==='string'?serializedDraft:value(key('draft'))??value(key('project'));
+        const claimed=read(prefix+'.guest-claimed.'+guest);
+        const draft=claimed?null:typeof serializedDraft==='string'?serializedDraft:value(key('draft'))??value(key('project'));
         if(draft){const pending=key('pending-guest',next),old=value(pending);if(old&&old!==draft)write(pending+'.retained.'+newGuestId(),old);persisted=write(pending,draft)&&persisted;}
-        write(prefix+'.guest-claimed.'+guest,next);guest=freshGuest();
+        if(!claimed)write(prefix+'.guest-claimed.'+guest,next);guest=freshGuest();
       }else if(owner!=='guest'&&next==='guest')guest=freshGuest();
       owner=next;locked=lock;generation++;return {changed:true,persisted};
     },
