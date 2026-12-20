@@ -16,7 +16,7 @@ At c6502cb the account publisher combined the cached SDK user A with an unpinned
 
 ## Local verification
 
-49 focused tests passed across account lifecycle, proof races, owner-scoped device data and cloud operations. Tests include A→B before SDK event delivery, same UID/new epoch, late authoritative response after logout, captured cloud client and same-owner fresh-epoch result refusal. The isolated PGlite metadata fixture passed role, UID/session mismatch, expiry, unconfirmed/anonymous user, revoked-row and other-owner checks. No hosted writes, emails or actual owner session tests were performed.
+59 focused tests passed across account lifecycle, proof races, owner-scoped device data and cloud operations. Tests include A→B before SDK event delivery, same UID/new epoch, late authoritative response after logout, elapsed deadline before timer delivery, captured cloud client and same-owner fresh-epoch result refusal. The isolated PGlite metadata fixture passed role, UID/session mismatch, expiry, unconfirmed/anonymous user, revoked-row and other-owner checks. No hosted writes, emails or actual owner session tests were performed.
 
 The legacy lifecycle unit cases inject an explicit authoritative proof fixture; actual captured HTTP proof validation has separate maintained tests.
 

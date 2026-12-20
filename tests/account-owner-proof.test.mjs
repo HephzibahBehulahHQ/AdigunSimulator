@@ -28,3 +28,9 @@ test('same-browser logout blanks owner before cleanup and refuses late authorita
  const account=createAccountSession(f.client,{events:null,storage:storage(),sessionInfo:async s=>{if(delay)await new Promise(r=>release=r);return info(s)},onState:s=>scope.transition(s)});
  await account.initialize();assert.equal(scope.owner,'A');delay=true;const pending=account.revalidate();await new Promise(r=>setTimeout(r,0));await account.signOut();assert.equal(scope.owner,'guest');release();await pending;assert.equal(account.state.user,null);account.dispose();
 });
+
+test('device callbacks refuse an elapsed authoritative deadline even before timer delivery',()=>{
+ const scope=createAccountProjectScope({storage:storage(),sessionStorage:null});
+ scope.transition({status:'signed-in',user:{id:'A'},sessionEpoch:'first',deadline:performance.now()-1});
+ assert.equal(scope.capture()(),false);
+});

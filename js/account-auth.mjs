@@ -92,7 +92,7 @@ export function createAccountSession(client, {
   const publish = (event, status, user = null, proof = null) => {
     clearTimeout(guestTimer);
     if(status!=="signed-in")verifiedSession=null;
-    current = { status, user, event, sessionEpoch:proof?.sessionEpoch??null };
+    current = { status, user, event, sessionEpoch:proof?.sessionEpoch??null, deadline:proof?.deadline??null };
     onState(current);
     return current;
   };
