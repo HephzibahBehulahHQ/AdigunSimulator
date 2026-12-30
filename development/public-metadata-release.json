@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "simulator-public-metadata-release-2026-12-30",
+  "product": "AdigunSimulator",
+  "repository": "HephzibahBehulahHQ/AdigunSimulator",
+  "authorization": "owner-requested-public-search-chrome-install-2026-12-30",
+  "scope": "public-homepage-search-and-chrome-pwa",
+  "ownerInstruction": "finish all",
+  "baseCommit": "c42ffa08dcc73529d5e06336ebccb347ba723a6f",
+  "sourceHead": "8a0027186d6c06b5c6f40afeb6e797a8339f90a1",
+  "sourceFiles": [
+    "_headers",
+    "app-icon-192.png",
+    "app-icon-512.png",
+    "index.html",
+    "manifest.webmanifest",
+    "robots.txt",
+    "scripts/build-pages.mjs",
+    "sitemap.xml"
+  ],
+  "sourceBlobs": {
+    "_headers": "47f332424e0a999a3656f0147b5034854eee3ae8",
+    "app-icon-192.png": "0dc252c8861545ad57df98c4fb4c080b9962f8e6",
+    "app-icon-512.png": "ce3300268628118ba929a6a4506d26288eb290fd",
+    "index.html": "8c098bd41af010401727a6b022c208e74404d413",
+    "manifest.webmanifest": "4cbc41c72c64837f9fec7d2b09f96ea12938cf8e",
+    "robots.txt": "d56886ef90c0a98627a29449d3222a7c9e49b568",
+    "scripts/build-pages.mjs": "86dbd70315bf6bf32206332b01485e4cc7847ab0",
+    "sitemap.xml": "9d62f5a051c994c8e235e9c80e172264691d72c5"
+  },
+  "changedPaths": [
+    "development/public-metadata-release.json",
+    "robots.txt",
+    "scripts/build-pages.mjs",
+    "scripts/owner-authorized-release.mjs",
+    "scripts/public-metadata-release.mjs",
+    "sitemap.xml",
+    "tests/public-metadata-release.test.mjs"
+  ],
+  "canonicalReleaseGatePassed": false,
+  "pendingCanonicalGates": [
+    "backend-ownership",
+    "cinematic-clean",
+    "educational-product-truth",
+    "four-languages-themes",
+    "free-services",
+    "functional-controls",
+    "interactive-owner-review",
+    "licensed-media",
+    "native-learning",
+    "native-studio-data",
+    "privacy-auth",
+    "responsive-accessibility-motion",
+    "standalone-files-build"
+  ],
+  "allOriginalRequiredCIStillRequired": true
+}
