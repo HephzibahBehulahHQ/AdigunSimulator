@@ -8,7 +8,7 @@ export function deviceProjectNamespace(owner='guest') {
 export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=>globalThis.crypto.randomUUID()}={}) {
   if(storage===undefined)try{storage=globalThis.localStorage}catch{storage=null;}
   if(sessionStorage===undefined)try{sessionStorage=globalThis.sessionStorage}catch{sessionStorage=null;}
-  let owner='guest',generation=0,locked=false;
+  let owner='guest',epoch=null,deadline=null,generation=0,locked=false;
   // The offer lives only in this document. The original guest checkpoint
   // stays separate from every account until the user actually imports it.
   const offers=new Map();
@@ -28,13 +28,15 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
     get owner(){return owner},get generation(){return generation},
     get savedKey(){return owner==='guest'?key('project'):priorUserKey('project')},
     get recentDatabase(){return `${prefix}-recent-projects.${namespace()}`},
-    capture(){const ticket=generation;return ()=>ticket===generation},
+    capture(){const ticket=generation;return ()=>ticket===generation&&!locked&&(!Number.isFinite(deadline)||performance.now()<deadline)},
     transition(state,serializedDraft=null){
       const suspend=state.status==='loading'&&['ACCOUNT_SWITCH_CHECK','BFCACHE_REVALIDATE'].includes(state.event);
       if(state.status==='loading'&&!suspend)return {changed:false,persisted:true};
       const next=state.status==='signed-in'&&typeof state.user?.id==='string'&&state.user.id?state.user.id:'guest';
       const lock=suspend||['guest-expired','unavailable','account-required'].includes(state.status);
-      if(next===owner&&(!lock||locked)){if(!lock)locked=false;return {changed:false,persisted:true};}
+      const nextEpoch=next==='guest'?null:state.sessionEpoch??null;
+      deadline=next==='guest'?null:state.deadline??null;
+      if(next===owner&&nextEpoch===epoch&&(!lock||locked)){if(!lock)locked=false;return {changed:false,persisted:true};}
       let persisted=true;
       if(typeof serializedDraft==='string')persisted=write(key('draft'),serializedDraft);
       if(owner==='guest'&&next!=='guest'){
@@ -45,7 +47,7 @@ export function createAccountProjectScope({storage,sessionStorage,newGuestId=()=
         if(draft)offers.set(next,draft);
         if(!claimed)write(prefix+'.guest-claimed.'+guest,next);guest=freshGuest();
       }else if(owner!=='guest'&&next==='guest')guest=freshGuest();
-      owner=next;locked=lock;generation++;return {changed:true,persisted};
+      owner=next;epoch=nextEpoch;locked=lock;generation++;return {changed:true,persisted};
     },
     finishGuestImport(serialized){
       if(owner!=='guest' && offers.get(owner)===serialized)offers.delete(owner);

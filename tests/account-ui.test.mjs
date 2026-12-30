@@ -127,14 +127,15 @@ test('own SDK sign-in notification retains opt-in but a peer event cancels it', 
       return nodes.get(selector);
     };
     get('#account-dialog').querySelector = get;
-    let notify, ui;
+    let notify, ui, installed=null;
     const user = {id:'owner',email:'a@example.test'};
     const client = {
       auth:{
         onAuthStateChange(cb){notify=cb;return {data:{subscription:{}}};},
-        async getSession(){return {data:{session:null}};},
+        async getSession(){return {data:{session:installed}};},
         async setSession(session){
-          notify('SIGNED_IN',{...session,user});
+          installed={...session,user};
+          notify('SIGNED_IN',installed);
           if(peer) notify('SIGNED_OUT',null);
           return {data:{session:{...session,user}}};
         }
@@ -143,6 +144,7 @@ test('own SDK sign-in notification retains opt-in but a peer event cancels it', 
     };
     const account=createAccountSession(client,{
       storage:{getItem(){return '1'},setItem(){}},
+      sessionInfo:async()=>({userId:user.id,sessionEpoch:'fixture-session',serverNow:1,expiresAt:1001}),
       onState:state=>ui.renderState(state),
       fetchImpl:async(_,init)=>{
         const step=JSON.parse(init.body).step;

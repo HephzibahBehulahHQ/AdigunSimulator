@@ -2827,7 +2827,7 @@ async function openAccountDeviceDraft(guestImport = false) {
     log("[DEVICE DRAFT] Explicitly opened a device draft; no cloud upload made.");
   } catch { showDialog(t("accountDeviceDraft"), t("cloudInvalidProject")); }
 }
-const cloudProjectStore = createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, verifyAccess: () => accountSession.revalidate() });
+const cloudProjectStore = createCloudProjectStore(accountClient, { getUserId: () => accountSession.state.user?.id, captureAccess: () => accountSession.captureAccess(), verifyAccess: () => accountSession.revalidate() });
 projectSaveUi = createProjectSaveUi({
   document, getProject:()=>state.project, translate, getLocale:()=>state.project.metadata.locale,
   canCloud:()=>accountSession.state.status === "signed-in",

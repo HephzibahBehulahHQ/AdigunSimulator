@@ -30,12 +30,13 @@ function checkedProject(project) {
   return { document, name };
 }
 
-export function createCloudProjectStore(client, { getUserId, verifyAccess = async () => true, projectLimit = CLOUD_PROJECT_LIMIT } = {}) {
+export function createCloudProjectStore(client, { getUserId, captureAccess = null, verifyAccess = async () => true, projectLimit = CLOUD_PROJECT_LIMIT } = {}) {
   if (!client?.from) throw new TypeError("A Supabase database client is required.");
 
-  async function result(userId, promise) {
+  async function result(authority, promise) {
+    const {userId}=authority;
     const response = await promise;
-    if (requireUserId(getUserId) !== userId) throw new Error("Account changed during cloud request.");
+    if (requireUserId(getUserId) !== userId || !await authority.isCurrent()) throw new Error("Account changed during cloud request.");
     if (response.error) throw safeError(response.error);
     return response.data;
   }
@@ -45,43 +46,50 @@ export function createCloudProjectStore(client, { getUserId, verifyAccess = asyn
     if (!await verifyAccess()) throw new Error("Sign in again to use Simulator cloud projects.");
     const userId = requireUserId(getUserId);
     if (userId !== initialUserId || expectedUserId && userId !== expectedUserId) throw new Error("Account changed during cloud request.");
-    return userId;
+    const authority=captureAccess?captureAccess():{userId,client,isCurrent:()=>requireUserId(getUserId)===userId};
+    if(authority.userId!==userId||!await authority.isCurrent())throw new Error("Account changed during cloud request.");
+    return authority;
   }
 
   return Object.freeze({
     async list() {
-      const userId = await requireAccess();
-      return result(userId, client.from(PROJECTS).select("id,name,version,created_at,updated_at")
+      const authority = await requireAccess();
+      const {userId,client}=authority;
+      return result(authority, client.from(PROJECTS).select("id,name,version,created_at,updated_at")
         .eq("user_id", userId).order("updated_at", { ascending: false }).limit(projectLimit));
     },
 
     async get(id) {
-      const userId = await requireAccess();
-      return result(userId, client.from(PROJECTS).select("id,name,data,version,created_at,updated_at")
+      const authority = await requireAccess();
+      const {userId,client}=authority;
+      return result(authority, client.from(PROJECTS).select("id,name,data,version,created_at,updated_at")
         .eq("user_id", userId).eq("id", id).maybeSingle());
     },
 
     async revisions(projectId) {
-      const userId = await requireAccess();
-      return result(userId, client.from(REVISIONS).select("id,project_id,version,name,data,created_at")
+      const authority = await requireAccess();
+      const {userId,client}=authority;
+      return result(authority, client.from(REVISIONS).select("id,project_id,version,name,data,created_at")
         .eq("user_id", userId).eq("project_id", projectId).order("version", { ascending: false }).limit(CLOUD_REVISION_LIMIT));
     },
 
     async save(project, { expectedUserId = null } = {}) {
-      const userId = await requireAccess(expectedUserId);
+      const authority = await requireAccess(expectedUserId);
+      const {userId,client}=authority;
       const { document, name } = checkedProject(project);
-      const existing = await result(userId, client.from(PROJECTS).select("id,version").eq("user_id", userId).eq("document_id", document.id).maybeSingle());
+      const existing = await result(authority, client.from(PROJECTS).select("id,version").eq("user_id", userId).eq("document_id", document.id).maybeSingle());
       if (existing) {
-        return result(userId, client.from(PROJECTS).update({ name, data: document })
+        return result(authority, client.from(PROJECTS).update({ name, data: document })
           .eq("user_id", userId).eq("id", existing.id).select("id,name,version,updated_at").single());
       }
-      return result(userId, client.from(PROJECTS).insert({ user_id: userId, document_id: document.id, name, data: document, version: 1 })
+      return result(authority, client.from(PROJECTS).insert({ user_id: userId, document_id: document.id, name, data: document, version: 1 })
         .select("id,name,version,updated_at").single());
     },
 
     async remove(projectId) {
-      const userId = await requireAccess();
-      const removed = await result(userId, client.from(PROJECTS).delete().eq("user_id", userId).eq("id", projectId).select("id").maybeSingle());
+      const authority = await requireAccess();
+      const {userId,client}=authority;
+      const removed = await result(authority, client.from(PROJECTS).delete().eq("user_id", userId).eq("id", projectId).select("id").maybeSingle());
       if (!removed) throw new Error("Cloud project was not found. Refresh the list and retry.");
       return removed;
     }

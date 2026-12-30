@@ -166,3 +166,14 @@ test("late cloud results never reach the next signed-in user", async () => {
     assert.equal(queries.length, 1);
   }
 });
+
+test('captured cloud authority pins its client and refuses same-owner fresh-epoch answers',async()=>{
+  let epoch='A-first',finish;
+  const shared=createClient(async()=>{throw new Error('Shared mutable SDK must not issue private requests');});
+  const pinned=createClient(()=>new Promise(resolve=>finish=resolve));
+  const store=createCloudProjectStore(shared.client,{getUserId:()=> 'A',captureAccess:()=>{
+    const opening=epoch;return {userId:'A',sessionEpoch:opening,client:pinned.client,isCurrent:()=>epoch===opening};
+  }});
+  const pending=store.list();await new Promise(r=>setTimeout(r,0));epoch='A-second';finish({data:[{id:'old-private-row'}],error:null});
+  await assert.rejects(pending,/Account changed/);assert.equal(shared.queries.length,0);assert.equal(pinned.queries.length,1);
+});
