@@ -918,6 +918,10 @@ body.light { color-scheme: light; --navy: #f4f7fb; --navy-2: #ffffff; --navy-3: 
 .account-dialog-header #account-identity { margin:.3rem 0 0; font-size:.7rem; overflow-wrap:anywhere; }
 .account-dialog-header [data-account-close] { flex-shrink:0; }
 
+#account-profile-panel[hidden] { display:none; }
+#account-profile-form { display:grid; gap:.6rem; }
+#account-profile-form input { width:100%; min-width:0; }
+#account-profile-preview { object-fit:cover; border-radius:50%; }
 .project-save-dialog { width:min(28rem,calc(100vw - 2rem)); max-height:calc(100dvh - 2rem); overflow:auto; background:var(--navy-2); color:var(--ivory); }
 #project-save-form { display:grid; gap:.6rem; }
 .project-save-heading { display:flex; align-items:center; justify-content:space-between; gap:.5rem; position:sticky; top:-1rem; background:var(--navy-2); z-index:1; padding:.3rem 0; }
