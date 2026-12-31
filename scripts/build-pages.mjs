@@ -9,7 +9,7 @@ const inventoryJson = "library/component-inventory.json";
 const maxAssetBytes = 25 * 1024 * 1024;
 
 const ownedWorkflowMedia = ["assets/media/chicago-aerial.mp4", "assets/media/simulator-native-canvas-background.mp4", "assets/media/simulator-native-studio-18ccb67f96c0.mp4", "assets/media/simulator-native-studio-b4e1249d7b44.en.vtt"];
-const publicFile = path => ownedWorkflowMedia.includes(path) || ["index.html", "app.js", "styles.css", "product-shell.css", "manifest.webmanifest", "app-icon-192.png", "app-icon-512.png", "_headers", "CNAME", ".well-known/hb-product.json"].includes(path)
+const publicFile = path => ownedWorkflowMedia.includes(path) || ["index.html", "app.js", "styles.css", "product-shell.css", "manifest.webmanifest", "app-icon-192.png", "app-icon-512.png", "robots.txt", "sitemap.xml", "_headers", "CNAME", ".well-known/hb-product.json"].includes(path)
   || /^(assets|js|library|examples)\//.test(path)
     && !path.split("/").some(part => part.startsWith("."))
     && /\.(m?js|json|svg|png|jpe?g|webp|ico|woff2?|ttf|md|txt|csv|gbr|drl|ino|asm|c|cpp|h|hex|bin|pdf)$/i.test(path);
